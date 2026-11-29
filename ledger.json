@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792647083.8178465,
-   "fb_id": "736504959542737_122190567656935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Ty Jerome explodes for career-high 45 points, sets Grizzlies opening-night record in win over Jazz",
-   "url": "https://sports.yahoo.com/nba/article/ty-jerome-explodes-for-career-high-45-points-sets-grizzlies-opening-night-record-in-win-over-jazz-051852721.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 461,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793149509.284937
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793324806.2331293
-   }
-  },
-  {
    "ts": 1792648278.3171496,
    "fb_id": "736504959542737_122190572030935957",
    "ig_id": "",
@@ -13157,6 +13129,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 591
+  },
+  {
+   "ts": 1795963273.4206815,
+   "fb_id": "736504959542737_122196034544935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "mn_basketball",
+   "source": "Asia-Basket Mongolia",
+   "title": "Pongsakorn Jaimsawad (ex Big Lions) is a newcomer at Metal",
+   "url": "https://www.asia-basket.com/Mongolia/news/1044395/Pongsakorn-Jaimsawad-ex-Big-Lions-is-a-newcomer-at-Metal",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 848
   }
  ]
 }
