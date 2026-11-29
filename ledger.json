@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792666907.6034217,
-   "fb_id": "736504959542737_122190613322935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Yaxel Lendeborg rips Luka Dončić after debut: 'I lost all respect'",
-   "url": "https://sports.yahoo.com/articles/yaxel-lendeborg-rips-luka-don-104642854.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 528,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793324810.1517978
-   }
-  },
-  {
    "ts": 1792668822.9254246,
    "fb_id": "736504959542737_122190616856935957",
    "ig_id": "",
@@ -13067,6 +13045,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 395
+  },
+  {
+   "ts": 1795994477.4604316,
+   "fb_id": "122196100046935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Checking in on the Blazers after they bounced the Warriors from the Cup",
+   "url": "https://sports.yahoo.com/nba/articles/checking-blazers-bounced-warriors-cup-210040983.html",
+   "scheduled_for": 1796122800,
+   "slot": "2026-12-01 19:00",
+   "chars": 258
   }
  ]
 }
