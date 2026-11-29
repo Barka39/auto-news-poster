@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792662716.5569975,
-   "fb_id": "1878288270006089",
-   "ig_id": "",
-   "kind": "game_recap",
-   "card": "recap",
-   "video": true,
-   "score": 0,
-   "category": "basketball",
-   "source": "ESPN Scoreboard",
-   "title": "Indiana Pacers beat New Orleans Pelicans 123-120",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909839/pacers-pelicans",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 550
-  },
-  {
    "ts": 1792662731.0423107,
    "fb_id": "736504959542737_122190596432935957",
    "ig_id": "",
@@ -13097,6 +13081,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 388
+  },
+  {
+   "ts": 1795983074.4162877,
+   "fb_id": "122196084164935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers assign Bronny James to G League affiliate again for Sunday's Tip-Off Tournament opener",
+   "url": "https://sports.yahoo.com/nba/article/lakers-assign-bronny-james-to-g-league-affiliate-again-for-sundays-tip-off-tournament-opener-200810186.html",
+   "scheduled_for": 1796112000,
+   "slot": "2026-12-01 16:00",
+   "chars": 262
   }
  ]
 }
