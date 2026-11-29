@@ -8776,6 +8776,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795400744.003586
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1795920911.9115303
    }
   },
   {
@@ -8797,6 +8801,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795400744.3210976
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1795920912.4323013
    }
   },
   {
@@ -8818,6 +8826,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795400744.696679
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1795920912.8798256
    }
   },
   {
@@ -8840,6 +8852,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795400745.0207224
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920913.3556488
    }
   },
   {
@@ -8877,6 +8895,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795400745.3085113
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1795920913.8029883
    }
   },
   {
@@ -12093,7 +12115,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1145,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1795920914.091164
+   }
   },
   {
    "ts": 1795754491.5775342,
@@ -12126,7 +12152,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1211,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1795920914.524979
+   }
   },
   {
    "ts": 1795758700.0681984,
@@ -12158,7 +12188,13 @@
    "url": "https://ikon.mn/n/3ryr",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 748
+   "chars": 748,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920914.7848735
+   }
   },
   {
    "ts": 1795777887.8472767,
@@ -12174,7 +12210,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lights-luka-contagious-chemistry-lakers-110022468.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 434
+   "chars": 434,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920915.0520139
+   }
   },
   {
    "ts": 1795784497.534351,
@@ -12191,7 +12233,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1363,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1795920915.494219
+   }
   },
   {
    "ts": 1795785682.3721116,
@@ -12207,7 +12253,13 @@
    "url": "https://ikon.mn/n/3rz3",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 641
+   "chars": 641,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920915.8264334
+   }
   },
   {
    "ts": 1795786327.4654322,
@@ -12224,7 +12276,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 2121,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1795920916.0892267
+   }
   },
   {
    "ts": 1795789277.5609865,
@@ -12240,7 +12296,13 @@
    "url": "https://basketball.realgm.com/wiretap/288258/DeAaron-Fox-Dylan-Harper-Upgraded-To-Questionable-For-Fridays-Game-Against-Lakers",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 539
+   "chars": 539,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920916.3470254
+   }
   },
   {
    "ts": 1795789813.9897115,
@@ -12256,7 +12318,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 331
+   "chars": 331,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920916.8889687
+   }
   },
   {
    "ts": 1795792287.2476058,
@@ -12272,7 +12340,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50597465/austin-reaves-rejoins-lakers-full-practice-tbd-face-spurs",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 360
+   "chars": 360,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920917.1756825
+   }
   },
   {
    "ts": 1795792874.2550297,
@@ -12288,7 +12362,13 @@
    "url": "https://basketball.realgm.com/wiretap/288261/Canada-Australia-Qualify-For-2027-FIBA-World-Cup",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 786
+   "chars": 786,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920917.5440066
+   }
   },
   {
    "ts": 1795792886.8992543,
@@ -12304,7 +12384,13 @@
    "url": "https://basketball.realgm.com/wiretap/288260/Jabari-Parker-Set-To-Sign-With-Shenzhen-In-China",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 529
+   "chars": 529,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920917.8379934
+   }
   },
   {
    "ts": 1795794671.2412384,
@@ -12320,7 +12406,13 @@
    "url": "https://sports.yahoo.com/nba/articles/embiid-questionable-brown-sixers-visit-133627651.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 404
+   "chars": 404,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920918.2078764
+   }
   },
   {
    "ts": 1795797713.1500287,
@@ -12384,7 +12476,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50613102/timberwolves-downgrade-lamelo-ball-ankle-sprain",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 253
+   "chars": 253,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920918.4838574
+   }
   },
   {
    "ts": 1795809144.3904426,
@@ -12400,7 +12498,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 142
+   "chars": 142,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920919.2476633
+   }
   },
   {
    "ts": 1795809690.1131628,
@@ -12432,7 +12536,13 @@
    "url": "https://sports.yahoo.com/nba/article/luka-doncic-says-he-asked-lakers-front-office-to-acquire-walker-kessler-i-went-to-them-and-said-i-want-walker-195955095.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 361
+   "chars": 361,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920919.5084734
+   }
   },
   {
    "ts": 1795810290.8588445,
@@ -12448,7 +12558,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50613364/lakers-reaves-available-missing-5-games-heel-bruise",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 276
+   "chars": 276,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920919.7575254
+   }
   },
   {
    "ts": 1795810878.1582913,
@@ -12464,7 +12580,13 @@
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/yaxel-lendeborg-barks-girlfriend-tacarra-194504763.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 601
+   "chars": 601,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920920.2738156
+   }
   },
   {
    "ts": 1795813294.857962,
@@ -12480,7 +12602,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-must-aggressive-plug-biggest-204630955.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 415
+   "chars": 415,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920920.5425441
+   }
   },
   {
    "ts": 1795813883.023195,
@@ -12496,7 +12624,13 @@
    "url": "https://ikon.mn/n/3rz3",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 819
+   "chars": 819,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920920.82587
+   }
   },
   {
    "ts": 1795819877.8985517,
@@ -12512,7 +12646,13 @@
    "url": "https://sports.yahoo.com/nba/articles/warriors-won-t-face-damian-200808222.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 393
+   "chars": 393,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920921.0795095
+   }
   },
   {
    "ts": 1795819892.7628698,
@@ -12528,7 +12668,13 @@
    "url": "https://www.cbssports.com/nba/news/rob-dillingham-punched-ejected-g-league-game-felix-okpara/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 829
+   "chars": 829,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920921.322684
+   }
   },
   {
    "ts": 1795822896.234597,
@@ -12561,7 +12707,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1729,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1795920921.6757271
+   }
   },
   {
    "ts": 1795827690.5606935,
@@ -12577,7 +12727,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 393
+   "chars": 393,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1795920921.9367552
+   }
   },
   {
    "ts": 1795830112.304006,
