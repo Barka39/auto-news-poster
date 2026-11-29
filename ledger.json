@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792639284.690874,
-   "fb_id": "736504959542737_122190552926935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Rockets' Tari Eason ejected after shoving Mavericks' P.J. Washington in back",
-   "url": "https://www.espn.com/nba/story/_/id/50244737/rockets-tari-eason-ejected-shoving-mavericks-pj-washington-back",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 361,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793149506.0742493
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793324804.6085398
-   }
-  },
-  {
-   "ts": 1792640962.4788797,
-   "fb_id": "736504959542737_122190555488935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Andre Drummond sat out Knicks’ banner moment before showing how he can help earn his own",
-   "url": "https://sports.yahoo.com/articles/andre-drummond-sat-knicks-banner-233340906.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 451,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793149506.683814
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793324804.9163933
-   }
-  },
-  {
    "ts": 1792642280.381829,
    "fb_id": "736504959542737_122190557072935957",
    "ig_id": "",
@@ -13221,6 +13165,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 390
+  },
+  {
+   "ts": 1795953085.741713,
+   "fb_id": "736504959542737_122196015716935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Thunder falter vs. Bucks, continue freefall with 4th straight loss",
+   "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 215
+  },
+  {
+   "ts": 1795953100.718561,
+   "fb_id": "736504959542737_122196015812935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Sixers Bell Ringer: Shorthanded Sixers just can’t keep up with red-hot Rockets",
+   "url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-shorthanded-sixers-044500964.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 392
   }
  ]
 }
