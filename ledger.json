@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792686109.3742964,
-   "fb_id": "122190664322935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Kawhi Leonard was itching to play more in Raptors return but has no timeline on reaching midseason form: 'You can't rush",
-   "url": "https://sports.yahoo.com/nba/article/kawhi-leonard-was-itching-to-play-more-in-raptors-return-but-has-no-timeline-on-reaching-midseason-form-you-cant-rush-greatness-160623143.html",
-   "scheduled_for": 1792810800,
-   "slot": "2026-10-24 11:00",
-   "chars": 412
-  },
-  {
    "ts": 1792688516.0608165,
    "fb_id": "122190669548935957",
    "ig_id": "",
@@ -13158,6 +13142,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 302
+  },
+  {
+   "ts": 1796012474.2519686,
+   "fb_id": "736504959542737_122196130406935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater over Clippers",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-over-clippers-035921477.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 480
   }
  ]
 }
