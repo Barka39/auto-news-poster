@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792746850.1567376,
-   "fb_id": "736504959542737_122190784928935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 245,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410104.5882218
-   }
-  },
-  {
    "ts": 1792750635.3445396,
    "fb_id": "736504959542737_122190790046935957",
    "ig_id": "",
@@ -13045,6 +13023,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 329
+  },
+  {
+   "ts": 1796069479.4784095,
+   "fb_id": "122196214604935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Cavs' Evan Mobley cleared, expected to return in 1-2 weeks",
+   "url": "https://www.espn.com/nba/story/_/id/50647075/cavs-evan-mobley-cleared-expected-return-1-2-weeks",
+   "scheduled_for": 1796198400,
+   "slot": "2026-12-02 16:00",
+   "chars": 243
   }
  ]
 }
