@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792672497.972296,
-   "fb_id": "736504959542737_122190623030935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Draymond Green Plans To Play Next Season, Even If Not With Warriors",
-   "url": "https://basketball.realgm.com/wiretap/287809/Draymond-Green-Plans-To-Play-Next-Season-Even-If-Not-With-Warriors",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 758,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793324811.3352995
-   }
-  },
-  {
    "ts": 1792674102.9459116,
    "fb_id": "736504959542737_122190625910935957",
    "ig_id": "",
@@ -13044,6 +13022,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 358
+  },
+  {
+   "ts": 1796002870.4947278,
+   "fb_id": "122196112142935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "JJ Redick calls Luka Doncic ‘the best player in the world’ after late-game heroics",
+   "url": "https://sports.yahoo.com/nba/articles/jj-redick-calls-luka-doncic-012155611.html",
+   "scheduled_for": 1796131800,
+   "slot": "2026-12-01 21:30",
+   "chars": 308
   }
  ]
 }
