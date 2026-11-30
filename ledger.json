@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792750635.3445396,
-   "fb_id": "736504959542737_122190790046935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "digest",
-   "video": false,
-   "score": 0,
-   "category": "basketball",
-   "source": "ESPN Scoreboard",
-   "title": "Morning NBA 2026.10.23: 2 games",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 390,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410104.8140757
-   }
-  },
-  {
    "ts": 1792753876.5581324,
    "fb_id": "736504959542737_122190796982935957",
    "ig_id": "",
@@ -13039,6 +13017,22 @@
    "scheduled_for": 1796198400,
    "slot": "2026-12-02 16:00",
    "chars": 243
+  },
+  {
+   "ts": 1796070071.8151414,
+   "fb_id": "736504959542737_122196215564935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
+   "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 599
   }
  ]
 }
