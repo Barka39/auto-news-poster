@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792762857.7082622,
-   "fb_id": "736504959542737_122190839774935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "CBS Sports NBA",
-   "title": "Knicks reportedly duped employees with championship ring email that was actually a phishing test",
-   "url": "https://www.cbssports.com/nba/news/knicks-duped-employees-championship-ring-email-phishing-test/",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 726,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410106.5571272
-   }
-  },
-  {
    "ts": 1792763001.452905,
    "fb_id": "828746100324372_122151815901084055",
    "ig_id": "",
@@ -13004,6 +12982,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 301
+  },
+  {
+   "ts": 1796083147.281977,
+   "fb_id": "736504959542737_122196247052935957",
+   "ig_id": "",
+   "kind": "digest",
+   "card": "",
+   "video": false,
+   "score": 0,
+   "category": "",
+   "source": "",
+   "title": "",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 312
   }
  ]
 }
