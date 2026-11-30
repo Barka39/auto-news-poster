@@ -1,44 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792699089.1898546,
-   "fb_id": "736504959542737_122190696236935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "President Trump criticizes 76ers' LeBron James for actions amid national anthem",
-   "url": "https://www.espn.com/nba/story/_/id/50251603/president-trump-criticizes-lebron-james-anthem-actions",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 340,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410099.412579
-   }
-  },
-  {
-   "ts": 1792701601.220283,
-   "fb_id": "122190700064935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Paul George draws NBA season's first fine for flopping after league reviews Celtics-Pistons game",
-   "url": "https://sports.yahoo.com/nba/article/paul-george-draws-nba-seasons-first-fine-for-flopping-after-league-reviews-celtics-pistons-game-200222934.html",
-   "scheduled_for": 1792828800,
-   "slot": "2026-10-24 16:00",
-   "chars": 491
-  },
-  {
    "ts": 1792703485.1073291,
    "fb_id": "736504959542737_122190703514935957",
    "ig_id": "",
@@ -13142,6 +13104,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 312
+  },
+  {
+   "ts": 1796019685.7190483,
+   "fb_id": "736504959542737_122196139562935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Kings Believed To Be Willing To Trade Zach LaVine",
+   "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 656
+  },
+  {
+   "ts": 1796019698.8909733,
+   "fb_id": "736504959542737_122196139652935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Taylor Jenkins To Take Larger Role Within Bucks If They Get Punished For Circumventing Salary Cap",
+   "url": "https://basketball.realgm.com/wiretap/288282/Taylor-Jenkins-To-Take-Larger-Role-Within-Bucks-If-They-Get-Punished-For-Circumventing-Salary-Cap",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 785
   }
  ]
 }
