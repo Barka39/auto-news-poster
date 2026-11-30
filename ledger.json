@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792762843.0742486,
-   "fb_id": "736504959542737_122190839606935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "CBS Sports NBA",
-   "title": "Shai Gilgeous-Alexander's 20-point streak is over, and it's a record that may never be broken",
-   "url": "https://www.cbssports.com/nba/news/shai-gilgeous-alexander-20-point-streak-record-may-never-be-broken/",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 900,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410106.2747536
-   }
-  },
-  {
    "ts": 1792762857.7082622,
    "fb_id": "736504959542737_122190839774935957",
    "ig_id": "",
@@ -13010,6 +12988,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 376
+  },
+  {
+   "ts": 1796082076.043111,
+   "fb_id": "736504959542737_122196245366935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Timberwolves rule LaMelo Ball (ankle) out for third straight game",
+   "url": "https://www.espn.com/nba/story/_/id/50648379/timberwolves-rule-ball-ankle-3rd-straight-game",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 301
   }
  ]
 }
