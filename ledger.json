@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792762828.1317196,
-   "fb_id": "736504959542737_122190839480935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 10.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "LeBron James Considered Cavaliers Before Signing With Sixers",
-   "url": "https://basketball.realgm.com/wiretap/287846/LeBron-James-Considered-Cavaliers-Before-Signing-With-Sixers",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 745,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410105.9905598
-   }
-  },
-  {
    "ts": 1792762843.0742486,
    "fb_id": "736504959542737_122190839606935957",
    "ig_id": "",
@@ -13016,6 +12994,22 @@
    "scheduled_for": 1796209200,
    "slot": "2026-12-02 19:00",
    "chars": 427
+  },
+  {
+   "ts": 1796080285.9551852,
+   "fb_id": "736504959542737_122196242966935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers’ Luka Doncic wristband flap draws ‘slapped the s–t out of him’ take from Cousins",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-wristband-flap-225659655.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 376
   }
  ]
 }
