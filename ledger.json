@@ -8103,6 +8103,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499377.4130628
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796008545.160093
    }
   },
   {
@@ -8124,6 +8128,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499377.9717731
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796008545.4167926
    }
   },
   {
@@ -8146,6 +8154,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795499378.3573081
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008545.8756444
    }
   },
   {
@@ -8184,6 +8198,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795499378.6589885
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008546.170341
    }
   },
   {
@@ -8205,6 +8225,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499379.0013154
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796008546.424596
    }
   },
   {
@@ -8226,6 +8250,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499379.3145208
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796008546.6794488
    }
   },
   {
@@ -8247,6 +8275,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499379.6139677
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796008546.9438815
    }
   },
   {
@@ -11964,7 +11996,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-pistons-and-sixers-join-mavericks-in-clinching-spot-in-knockout-round-030208714.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 342
+   "chars": 342,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008547.5672636
+   }
   },
   {
    "ts": 1795840319.6260192,
@@ -11981,7 +12019,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 888,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796008547.8312495
+   }
   },
   {
    "ts": 1795842127.6813302,
@@ -12014,7 +12056,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1141,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796008548.290879
+   }
   },
   {
    "ts": 1795843280.369923,
@@ -12030,7 +12076,13 @@
    "url": "https://sports.yahoo.com/nba/articles/got-cup-fever-sixers-dominate-025937720.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 379
+   "chars": 379,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008548.5627487
+   }
   },
   {
    "ts": 1795843888.6663063,
@@ -12046,7 +12098,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 301
+   "chars": 301,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008548.826705
+   }
   },
   {
    "ts": 1795843903.32924,
@@ -12062,7 +12120,13 @@
    "url": "https://sports.yahoo.com/nba/articles/inconsistent-nets-crushed-lousy-raptors-032818744.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 484
+   "chars": 484,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008549.2107127
+   }
   },
   {
    "ts": 1795848836.7820349,
@@ -12078,7 +12142,13 @@
    "url": "https://sports.yahoo.com/nba/articles/rapid-recap-pistons-113-bucks-031950916.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 315
+   "chars": 315,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008549.48441
+   }
   },
   {
    "ts": 1795860094.273154,
@@ -12094,7 +12164,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-real-deal-even-victor-094109093.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 467
+   "chars": 467,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008549.7508452
+   }
   },
   {
    "ts": 1795870212.216574,
@@ -12110,7 +12186,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 282
+   "chars": 282,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008550.0121017
+   }
   },
   {
    "ts": 1795870276.6407278,
@@ -12126,7 +12208,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-cup-bracket-watch-whos-073913609.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 360
+   "chars": 360,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008550.2786803
+   }
   },
   {
    "ts": 1795870890.814119,
@@ -12143,7 +12231,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1460,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796008550.5472171
+   }
   },
   {
    "ts": 1795872697.3695476,
@@ -12160,7 +12252,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1785,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796008550.7969885
+   }
   },
   {
    "ts": 1795873557.3833814,
@@ -12176,7 +12272,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 913
+   "chars": 913,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008551.0607386
+   }
   },
   {
    "ts": 1795875089.5005598,
@@ -12192,7 +12294,13 @@
    "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 339
+   "chars": 339,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008551.339281
+   }
   },
   {
    "ts": 1795875706.126622,
@@ -12208,7 +12316,13 @@
    "url": "https://sports.yahoo.com/nba/article/victor-wembanyama-delivers-message-against-luka-doncic-and-the-lakers-in-mvp-showdown-141026388.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 444
+   "chars": 444,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008551.615788
+   }
   },
   {
    "ts": 1795875719.4413836,
@@ -12224,7 +12338,13 @@
    "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 802
+   "chars": 802,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008552.2254412
+   }
   },
   {
    "ts": 1795883490.3483708,
@@ -12288,7 +12408,13 @@
    "url": "https://sports.yahoo.com/nba/articles/celtics-offense-collapses-again-loss-110000936.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 413
+   "chars": 413,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008552.5026517
+   }
   },
   {
    "ts": 1795887677.285377,
@@ -12304,7 +12430,13 @@
    "url": "https://sports.yahoo.com/wnba/articles/westchester-knicks-guard-gets-sucker-163639363.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 437
+   "chars": 437,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008552.777085
+   }
   },
   {
    "ts": 1795891359.171224,
@@ -12320,7 +12452,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-things-did-tonight-153000050.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 450
+   "chars": 450,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008553.0728576
+   }
   },
   {
    "ts": 1795891372.27864,
@@ -12336,7 +12474,13 @@
    "url": "https://sports.yahoo.com/nba/articles/final-five-breaking-down-clutch-161839187.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 402
+   "chars": 402,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008553.3587275
+   }
   },
   {
    "ts": 1795891874.4761965,
@@ -12352,7 +12496,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-reviewing-fan-shoving-luka-182453266.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 351
+   "chars": 351,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008553.608206
+   }
   },
   {
    "ts": 1795901486.0733736,
@@ -12385,7 +12535,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1650,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796008553.8664103
+   }
   },
   {
    "ts": 1795914091.849613,
@@ -12417,7 +12571,13 @@
    "url": "https://basketball.realgm.com/wiretap/288269/Zach-LaVine-Shoots-Down-Report-Hes-Unhappy-In-Sacramento",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 724
+   "chars": 724,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796008554.1408193
+   }
   },
   {
    "ts": 1795916531.4561493,
