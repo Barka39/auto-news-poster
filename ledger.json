@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792719350.4738908,
-   "fb_id": "122190730472935957",
-   "ig_id": "",
-   "kind": "mn",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "mn_basketball",
-   "source": "ikon.mn",
-   "title": "АНУ-ын төрийн дуулалд хүндэтгэл үзүүлээгүй сагсан бөмбөгийн од Леброн Жэймсийг ерөнхийлөгч Трамп шүүмжлэв",
-   "url": "https://ikon.mn/n/3r8a",
-   "scheduled_for": 1792848600,
-   "slot": "2026-10-24 21:30",
-   "chars": 875
-  },
-  {
    "ts": 1792720282.7447827,
    "fb_id": "736504959542737_122190732968935957",
    "ig_id": "",
@@ -13097,6 +13081,22 @@
    "scheduled_for": 1796169600,
    "slot": "2026-12-02 08:00",
    "chars": 379
+  },
+  {
+   "ts": 1796056897.860679,
+   "fb_id": "122196196640935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Stephen Curry IDs target date for Warriors return from oblique injury",
+   "url": "https://sports.yahoo.com/nba/articles/stephen-curry-ids-target-date-163204747.html",
+   "scheduled_for": 1796180400,
+   "slot": "2026-12-02 11:00",
+   "chars": 359
   }
  ]
 }
