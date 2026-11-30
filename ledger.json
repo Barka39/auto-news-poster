@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792753876.5581324,
-   "fb_id": "736504959542737_122190796982935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "The Knicks finally got their rings, the coaches got boxes",
-   "url": "https://sports.yahoo.com/articles/knicks-finally-got-rings-coaches-085720696.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 307,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410105.098152
-   }
-  },
-  {
    "ts": 1792754473.4538167,
    "fb_id": "736504959542737_122190805484935957",
    "ig_id": "",
@@ -13033,6 +13011,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 599
+  },
+  {
+   "ts": 1796070706.41374,
+   "fb_id": "736504959542737_122196216830935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Cade Cunningham (knee) to miss fourth straight game vs. Nuggets, Victor Wembanyama (back) out vs. Bucks",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/cade-cunningham-knee-to-miss-fourth-straight-game-vs-nuggets-victor-wembanyama-back-out-vs-bucks-203007939.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 332
   }
  ]
 }
