@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792846927.3760679,
-   "fb_id": "846498595210295_122149434753086375",
-   "ig_id": "",
-   "kind": "page_numerology",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өдрийн тоо 8 · 2026.10.24",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1272,
-   "page": "suns",
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1793494380.7371216
-   }
-  },
-  {
    "ts": 1792847484.9871378,
    "fb_id": "736504959542737_122190996716935957",
    "ig_id": "",
@@ -13027,6 +13006,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 447
+  },
+  {
+   "ts": 1796145171.5609787,
+   "fb_id": "122196368348935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Sixers’ ultimate goals far more important than Embiid-Jokic matchup",
+   "url": "https://sports.yahoo.com/nba/articles/sixers-ultimate-goals-far-more-144358536.html",
+   "scheduled_for": 1796274000,
+   "slot": "2026-12-03 13:00",
+   "chars": 408
   }
  ]
 }
