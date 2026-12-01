@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792851685.0475469,
-   "fb_id": "736504959542737_122191004684935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Jalen Duren Misses Second Half Of Pistons Victory Due To Right Thigh Injury",
-   "url": "https://basketball.realgm.com/wiretap/287864/Jalen-Duren-Misses-Second-Half-Of-Pistons-Victory-Due-To-Right-Thigh-Injury",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 471,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494383.1321812
-   }
-  },
-  {
    "ts": 1792851702.2859488,
    "fb_id": "736504959542737_122191004774935957",
    "ig_id": "",
@@ -12987,6 +12965,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 538
+  },
+  {
+   "ts": 1796160077.821951,
+   "fb_id": "736504959542737_122196391196935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Yaxel Lendeborg, AJ Dybantsa Named NBA Rookies Of October/November",
+   "url": "https://basketball.realgm.com/wiretap/288374/Yaxel-Lendeborg-AJ-Dybantsa-Named-NBA-Rookies-Of-October-November",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 502
   }
  ]
 }
