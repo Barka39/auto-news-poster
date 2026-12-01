@@ -6900,6 +6900,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499379.9165018
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121207.0327053
    }
   },
   {
@@ -6921,6 +6925,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795499380.2119403
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121207.5464032
    }
   },
   {
@@ -6942,6 +6950,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795582225.0694027
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121208.052511
    }
   },
   {
@@ -6963,6 +6975,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795582225.7335038
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121208.5710125
    }
   },
   {
@@ -6985,6 +7001,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582226.3560457
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121208.8361971
    }
   },
   {
@@ -7071,6 +7093,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582226.817083
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121209.3112729
    }
   },
   {
@@ -7109,6 +7137,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582227.6322763
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121209.5636477
    }
   },
   {
@@ -7131,6 +7165,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582228.1369624
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121209.8316793
    }
   },
   {
@@ -7249,6 +7289,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582228.719182
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121210.2903042
    }
   },
   {
@@ -7271,6 +7317,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582229.2533963
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121210.5820293
    }
   },
   {
@@ -7293,6 +7345,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582229.8141491
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121210.8237727
    }
   },
   {
@@ -7314,6 +7372,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795582230.2898495
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121211.3354986
    }
   },
   {
@@ -7336,6 +7398,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582230.8542209
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121211.5996478
    }
   },
   {
@@ -7358,6 +7426,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582231.3693542
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121211.8530645
    }
   },
   {
@@ -7396,6 +7470,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582231.9177234
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121212.1169755
    }
   },
   {
@@ -7434,6 +7514,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582232.477368
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121212.3699129
    }
   },
   {
@@ -7456,6 +7542,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582233.0467224
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121212.6380937
    }
   },
   {
@@ -7478,6 +7570,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582233.6395237
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121212.8937283
    }
   },
   {
@@ -7500,6 +7598,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582234.1589937
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121213.1482
    }
   },
   {
@@ -7521,6 +7625,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795582234.6003778
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121213.6759357
    }
   },
   {
@@ -7543,6 +7651,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795582235.1840825
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121213.938811
    }
   },
   {
@@ -7564,6 +7678,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795665731.031011
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796121214.466595
    }
   },
   {
@@ -7586,6 +7704,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795665731.481318
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121214.8269763
    }
   },
   {
@@ -7608,6 +7732,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795665731.905854
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121215.0635884
    }
   },
   {
@@ -7630,6 +7760,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795665732.3752003
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121215.331315
    }
   },
   {
@@ -7652,6 +7788,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795665732.8605359
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121215.597117
    }
   },
   {
@@ -7674,6 +7816,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795665733.2659051
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121215.8394835
    }
   },
   {
@@ -11241,7 +11389,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 306
+   "chars": 306,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121216.0938356
+   }
   },
   {
    "ts": 1795926677.1176193,
@@ -11257,7 +11411,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-last-2-minute-report-011550894.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 351
+   "chars": 351,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121216.350326
+   }
   },
   {
    "ts": 1795926697.8223932,
@@ -11274,7 +11434,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1112,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796121216.886868
+   }
   },
   {
    "ts": 1795928489.3224356,
@@ -11291,7 +11455,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1013,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796121217.4092877
+   }
   },
   {
    "ts": 1795937481.7169092,
@@ -11307,7 +11475,13 @@
    "url": "https://sports.yahoo.com/nba/articles/wait-dwight-howard-turned-down-050759245.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 390
+   "chars": 390,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121217.648236
+   }
   },
   {
    "ts": 1795953085.741713,
@@ -11323,7 +11497,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 215
+   "chars": 215,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121217.910759
+   }
   },
   {
    "ts": 1795953100.718561,
@@ -11339,7 +11519,13 @@
    "url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-shorthanded-sixers-044500964.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 392
+   "chars": 392,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121218.1741102
+   }
   },
   {
    "ts": 1795957284.2338161,
@@ -11356,7 +11542,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1159,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796121218.6482847
+   }
   },
   {
    "ts": 1795959084.136893,
@@ -11372,7 +11562,13 @@
    "url": "https://sports.yahoo.com/nba/articles/process-process-process-110000544.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 399
+   "chars": 399,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121218.9018428
+   }
   },
   {
    "ts": 1795959139.8348043,
@@ -11389,7 +11585,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1549,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796121219.344375
+   }
   },
   {
    "ts": 1795960377.5573964,
@@ -11405,7 +11605,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 591
+   "chars": 591,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121219.5844333
+   }
   },
   {
    "ts": 1795963273.4206815,
@@ -11421,7 +11627,13 @@
    "url": "https://www.asia-basket.com/Mongolia/news/1044395/Pongsakorn-Jaimsawad-ex-Big-Lions-is-a-newcomer-at-Metal",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 848
+   "chars": 848,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121219.8723052
+   }
   },
   {
    "ts": 1795963877.6098993,
@@ -11437,7 +11649,13 @@
    "url": "https://www.cbssports.com/nba/news/wizards-coaching-candidates-brian-keefe-fired/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 743
+   "chars": 743,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796121220.1169481
+   }
   },
   {
    "ts": 1795967478.8895102,
