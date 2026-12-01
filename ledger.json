@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792794096.7891796,
-   "fb_id": "736504959542737_122190892628935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "What to expect from Booker at 30",
-   "url": "https://sports.yahoo.com/articles/expect-booker-30-190000556.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 435,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410108.7863867
-   }
-  },
-  {
-   "ts": 1792794109.262284,
-   "fb_id": "736504959542737_122190892724935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "The Credits: “The Arrival”",
-   "url": "https://sports.yahoo.com/articles/credits-arrival-191426530.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 356,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410109.0828493
-   }
-  },
-  {
    "ts": 1792794691.8867817,
    "fb_id": "736504959542737_122190893744935957",
    "ig_id": "",
@@ -12958,6 +12914,38 @@
    "scheduled_for": 1796218200,
    "slot": "2026-12-02 21:30",
    "chars": 409
+  },
+  {
+   "ts": 1796091674.750003,
+   "fb_id": "736504959542737_122196263648935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 10.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Adam Silver 'Open-Minded' About Shortening NBA Games To Reduce Injuries",
+   "url": "https://basketball.realgm.com/wiretap/288294/Adam-Silver-Open-Minded-About-Shortening-NBA-Games-To-Reduce-Injuries",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 782
+  },
+  {
+   "ts": 1796091687.9967225,
+   "fb_id": "736504959542737_122196263768935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Michael Winger Called Wizards 'Soft' In Speech To Team Before Brian Keefe Firing",
+   "url": "https://basketball.realgm.com/wiretap/288292/Michael-Winger-Called-Wizards-Soft-In-Speech-To-Team-Before-Brian-Keefe-Firing",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 831
   }
  ]
 }
