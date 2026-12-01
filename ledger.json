@@ -1,56 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792807299.632846,
-   "fb_id": "736504959542737_122190918380935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Knicks become first defending NBA champions to begin season 0-2 in 15 years, lose 107-103 to Celtics",
-   "url": "https://sports.yahoo.com/nba/article/knicks-become-first-defending-nba-champions-to-begin-season-0-2-in-15-years-lose-107-103-to-celtics-015214731.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 284,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793410110.3976655
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494373.5017633
-   }
-  },
-  {
-   "ts": 1792807891.838006,
-   "fb_id": "736504959542737_122190919538935957",
-   "ig_id": "",
-   "kind": "mn",
-   "card": "news",
-   "video": false,
-   "score": 10.0,
-   "category": "mn_basketball",
-   "source": "24tsag Спорт",
-   "title": "NBA-ийн сонин хачин: Энтони Эдвардс 45 оноо авч, Лейкерс Лебронгүй эхний ялалтаа авлаа",
-   "url": "https://24tsag.mn/a/248929",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 949,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494373.8905878
-   }
-  },
-  {
    "ts": 1792807905.6975875,
    "fb_id": "736504959542737_122190919646935957",
    "ig_id": "",
@@ -12923,6 +12873,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 380
+  },
+  {
+   "ts": 1796097079.3392916,
+   "fb_id": "736504959542737_122196270842935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Timberwolves rule LaMelo Ball (ankle) out for third straight game",
+   "url": "https://www.espn.com/nba/story/_/id/50648379/timberwolves-rule-ball-ankle-3rd-straight-game",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 288
+  },
+  {
+   "ts": 1796097095.007044,
+   "fb_id": "736504959542737_122196270926935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "What's wrong with the Celtics? Inside Boston's ugly skid and why things might be getting better soon",
+   "url": "https://www.cbssports.com/nba/news/celtics-whats-wrong-tatum-white-pritchard/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 922
   }
  ]
 }
