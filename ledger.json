@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792849277.725478,
-   "fb_id": "736504959542737_122191000472935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Ben Sheppard To Miss Time Due To Torn Meniscus In Left Knee",
-   "url": "https://basketball.realgm.com/wiretap/287861/Ben-Sheppard-To-Miss-Time-Due-To-Torn-Meniscus-In-Left-Knee",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 783,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494382.448743
-   }
-  },
-  {
-   "ts": 1792851431.5445635,
-   "fb_id": "736504959542737_122191004186935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Ex-NBA player Malik Beasley negotiating plea deal in gambling case",
-   "url": "https://www.espn.com/nba/story/_/id/50265720/ex-nba-player-malik-beasley-negotiating-plea-deal-gambling-case",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 365,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494382.7818074
-   }
-  },
-  {
    "ts": 1792851685.0475469,
    "fb_id": "736504959542737_122191004684935957",
    "ig_id": "",
@@ -12999,6 +12955,38 @@
    "scheduled_for": 1796284800,
    "slot": "2026-12-03 16:00",
    "chars": 813
+  },
+  {
+   "ts": 1796156493.9826982,
+   "fb_id": "736504959542737_122196386276935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Mavericks vs. Celtics Quoteboard: ‘We played frustrated … we played a little bit panicked’",
+   "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-celtics-quoteboard-played-175923546.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 420
+  },
+  {
+   "ts": 1796156508.6256273,
+   "fb_id": "736504959542737_122196386378935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "The Lakers can build 20-point leads. How do they keep them?",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-build-20-point-leads-193913394.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 538
   }
  ]
 }
