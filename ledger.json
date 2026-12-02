@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792984875.470379,
-   "fb_id": "736504959542737_122191229060935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Luka Doncic Scores 52 In Win At Jazz",
-   "url": "https://basketball.realgm.com/wiretap/287885/Luka-Doncic-Scores-52-In-Win-At-Jazz",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 895,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582678.4939215
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793676282.9097795
-   }
-  },
-  {
-   "ts": 1792986083.3948357,
-   "fb_id": "736504959542737_122191230878935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Walker Kessler makes Utah return in LA Lakers' win over Jazz",
-   "url": "https://sports.yahoo.com/articles/walker-kessler-makes-utah-return-022755362.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 260,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582678.8667934
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793676283.2476175
-   }
-  },
-  {
    "ts": 1792989092.9811814,
    "fb_id": "828746100324372_122152081335084055",
    "ig_id": "",
@@ -12998,6 +12942,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 507
+  },
+  {
+   "ts": 1796250087.253613,
+   "fb_id": "736504959542737_122196561008935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers just went through Western Conference gauntlet — and proved they belong",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-just-went-western-conference-220636434.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 556
+  },
+  {
+   "ts": 1796250100.527738,
+   "fb_id": "736504959542737_122196561104935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "The Cavs haven’t constructed the right roster around Donovan Mitchell",
+   "url": "https://sports.yahoo.com/nba/articles/cavs-haven-t-built-roster-190000140.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 355
   }
  ]
 }
