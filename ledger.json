@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792938134.9067197,
-   "fb_id": "736504959542737_122191153976935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Jaylen Brown Denies Beef With Jayson Tatum, Credits Tatum's 'PR Team'",
-   "url": "https://basketball.realgm.com/wiretap/287880/Jaylen-Brown-Denies-Beef-With-Jayson-Tatum-Credits-Tatums-PR-Team",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 724,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582675.8151767
-   }
-  },
-  {
    "ts": 1792941333.9313405,
    "fb_id": "736504959542737_122191158662935957",
    "ig_id": "",
@@ -12811,6 +12789,22 @@
    "scheduled_for": 1796353200,
    "slot": "2026-12-04 11:00",
    "chars": 311
+  },
+  {
+   "ts": 1796230851.572783,
+   "fb_id": "122196513434935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Should the Sixers try to trade for Anthony Davis?",
+   "url": "https://sports.yahoo.com/nba/articles/sixers-try-trade-anthony-davis-143350881.html",
+   "scheduled_for": 1796360400,
+   "slot": "2026-12-04 13:00",
+   "chars": 348
   }
  ]
 }
