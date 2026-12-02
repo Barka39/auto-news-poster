@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792884070.6737382,
-   "fb_id": "122191053146935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Nuggets, Bucks Talked Trade Of Zeke Nnaji For Kevin Porter Jr",
-   "url": "https://basketball.realgm.com/wiretap/287877/Nuggets-Bucks-Talked-Trade-Of-Zeke-Nnaji-For-Kevin-Porter-Jr",
-   "scheduled_for": 1793012400,
-   "slot": "2026-10-26 19:00",
-   "chars": 823
-  },
-  {
    "ts": 1792884084.0923195,
    "fb_id": "736504959542737_122191053218935957",
    "ig_id": "",
@@ -12928,6 +12912,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 272
+  },
+  {
+   "ts": 1796185889.8953671,
+   "fb_id": "828746100324372_122156708235084055",
+   "ig_id": "",
+   "kind": "page_confession",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "udesh",
+   "source": "Үдшийн шивнээ",
+   "title": "Хүсэлд хөтөлсөн ганц мессеж",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 977,
+   "page": "udesh"
   }
  ]
 }
