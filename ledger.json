@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792900279.063164,
-   "fb_id": "736504959542737_122191076078935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Nets' late push not enough in 125-121 loss to Cavaliers",
-   "url": "https://sports.yahoo.com/articles/nets-push-not-enough-125-025754409.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 378,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582669.6344886
-   }
-  },
-  {
    "ts": 1792900292.0820382,
    "fb_id": "736504959542737_122191076162935957",
    "ig_id": "",
@@ -12895,6 +12873,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 541
+  },
+  {
+   "ts": 1796200834.653007,
+   "fb_id": "736504959542737_122196451136935957",
+   "ig_id": "",
+   "kind": "digest",
+   "card": "",
+   "video": false,
+   "score": 0,
+   "category": "",
+   "source": "",
+   "title": "",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 648
   }
  ]
 }
