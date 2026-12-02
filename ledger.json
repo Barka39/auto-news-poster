@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792865505.14255,
-   "fb_id": "736504959542737_122191028384935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Mavericks' Cooper Flagg out for home opener with mild left shoulder sprain",
-   "url": "https://www.espn.com/nba/story/_/id/50267528/mavericks-flagg-home-opener-mild-left-shoulder-sprain",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 293,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494385.0578039
-   }
-  },
-  {
-   "ts": 1792869204.8395765,
-   "fb_id": "736504959542737_122191033148935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Warriors rookie Yaxel Lendeborg doubles down on jawing with Luka Dončić: 'He's not Michael Jordan'",
-   "url": "https://sports.yahoo.com/nba/article/warriors-rookie-yaxel-lendeborg-doubles-down-on-jawing-with-luka-doncic-hes-not-michael-jordan-190346171.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 537,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793494385.411742
-   }
-  },
-  {
    "ts": 1792875083.6690176,
    "fb_id": "122191041200935957",
    "ig_id": "",
@@ -12958,6 +12914,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 337
+  },
+  {
+   "ts": 1796178683.093981,
+   "fb_id": "122196417254935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Mavericks reverse plans, will build new arena in downtown Dallas",
+   "url": "https://www.espn.com/nba/story/_/id/50659018/mavericks-reverse-plans-build-new-arena-downtown-dallas",
+   "scheduled_for": 1796304600,
+   "slot": "2026-12-03 21:30",
+   "chars": 340
+  },
+  {
+   "ts": 1796178697.4399295,
+   "fb_id": "736504959542737_122196417314935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Tyrese Haliburton has quiet return from 16-game absence, but Pacers hand reeling Cavs another loss",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-has-quiet-return-from-16-game-absence-but-pacers-hand-reeling-cavs-another-loss-022523002.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 458
   }
  ]
 }
