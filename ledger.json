@@ -1,44 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792892485.87718,
-   "fb_id": "122191064666935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Mike Brown calls out Knicks’ lack of physicality amid ugly 0-2 start",
-   "url": "https://sports.yahoo.com/articles/mike-brown-calls-knicks-lack-212459268.html",
-   "scheduled_for": 1793021400,
-   "slot": "2026-10-26 21:30",
-   "chars": 452
-  },
-  {
-   "ts": 1792896081.3949661,
-   "fb_id": "736504959542737_122191070828935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Embiid posts triple-double as LeBron-less Sixers stay unbeaten",
-   "url": "https://www.espn.com/nba/story/_/id/50272945/embiid-posts-triple-double-james-less-76ers-stay-unbeaten",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 395,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582669.2318537
-   }
-  },
-  {
    "ts": 1792900279.063164,
    "fb_id": "736504959542737_122191076078935957",
    "ig_id": "",
@@ -12901,6 +12863,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 479
+  },
+  {
+   "ts": 1796196091.0797703,
+   "fb_id": "736504959542737_122196443492935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Luka Doncic Says Hot Start To Season Is 'Very Sustainable'",
+   "url": "https://basketball.realgm.com/wiretap/288377/Luka-Doncic-Says-Hot-Start-To-Season-Is-Very-Sustainable",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 824
+  },
+  {
+   "ts": 1796196107.9297488,
+   "fb_id": "736504959542737_122196443594935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "NBA Thanksgiving Eve Tripleheader Averages 1.57M Viewers, Down 25% From Last Year",
+   "url": "https://basketball.realgm.com/wiretap/288378/NBA-Thanksgiving-Eve-Tripleheader-Averages-157M-Viewers-Down-25-perc-From-Last-Year",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 541
   }
  ]
 }
