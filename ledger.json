@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1792903284.8982894,
-   "fb_id": "736504959542737_122191080428935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "76ers' Brown claims no beef, but says Tatum should 'stay ready at all times'",
-   "url": "https://www.espn.com/nba/story/_/id/50273329/76ers-brown-claims-no-beef-says-tatum-stay-ready-all-s",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 339,
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582670.9410107
-   }
-  },
-  {
    "ts": 1792904509.154974,
    "fb_id": "736504959542737_122191082576935957",
    "ig_id": "",
@@ -12878,6 +12856,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 383
+  },
+  {
+   "ts": 1796211102.549948,
+   "fb_id": "736504959542737_122196466958935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "YouTube Gold: Cooper Flagg Raves",
+   "url": "https://sports.yahoo.com/nba/articles/youtube-gold-cooper-flagg-raves-111600396.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 284
   }
  ]
 }
