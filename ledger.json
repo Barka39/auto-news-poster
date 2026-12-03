@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793059366.0518906,
-   "fb_id": "846498595210295_122149719333086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.10.27",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1670,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793583868.849363
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1793676292.3651853
-   }
-  },
-  {
    "ts": 1793065873.6379495,
    "fb_id": "122191373372935957",
    "ig_id": "",
@@ -12677,6 +12652,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 470
+  },
+  {
+   "ts": 1796287293.7657804,
+   "fb_id": "736504959542737_122196619874935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Bones Hyland game-winner? Bones Hyland game-winner!",
+   "url": "https://sports.yahoo.com/nba/articles/bones-hyland-game-winner-bones-082947104.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 261
   }
  ]
 }
