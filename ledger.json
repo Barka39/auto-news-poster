@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793092273.469409,
-   "fb_id": "736504959542737_122191417064935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Flawless Stephen Curry finally gives Warriors a win after Dubs’ ugly start to season",
-   "url": "https://sports.yahoo.com/articles/flawless-stephen-curry-finally-gives-045202453.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 484,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793583872.5701163
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793757836.789081
-   }
-  },
-  {
    "ts": 1793096713.1896465,
    "fb_id": "736504959542737_122191424090935957",
    "ig_id": "",
@@ -12568,6 +12540,22 @@
    "scheduled_for": 1796439600,
    "slot": "2026-12-05 11:00",
    "chars": 257
+  },
+  {
+   "ts": 1796321103.3150277,
+   "fb_id": "122196694328935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Banned NBA player Jontay Porter opens up about gambling addiction in '60 Minutes'",
+   "url": "https://sports.yahoo.com/betting/articles/banned-nba-player-jontay-porter-173651029.html",
+   "scheduled_for": 1796446800,
+   "slot": "2026-12-05 13:00",
+   "chars": 577
   }
  ]
 }
