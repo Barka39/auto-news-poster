@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793008910.5672235,
-   "fb_id": "736504959542737_122191271732935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Amid three-game losing streak to start season, Mike Brown implores Knicks to 'focus on the details'",
-   "url": "https://sports.yahoo.com/articles/amid-three-game-losing-streak-030810028.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 411,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582683.112081
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793676286.6718564
-   }
-  },
-  {
    "ts": 1793011085.1016126,
    "fb_id": "736504959542737_122191275542935957",
    "ig_id": "",
@@ -12873,6 +12845,22 @@
    "scheduled_for": 1796391000,
    "slot": "2026-12-04 21:30",
    "chars": 235
+  },
+  {
+   "ts": 1796271679.1200125,
+   "fb_id": "736504959542737_122196592226935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Formerly 2-win Bucks top Knicks for third straight after beating Spurs, Thunder",
+   "url": "https://sports.yahoo.com/nba/article/formerly-2-win-bucks-top-knicks-for-third-straight-after-beating-spurs-thunder-041006619.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 398
   }
  ]
 }
