@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793008705.5462093,
-   "fb_id": "736504959542737_122191271342935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 284,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793582682.3253434
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793676285.9292307
-   }
-  },
-  {
    "ts": 1793008896.9177008,
    "fb_id": "736504959542737_122191271642935957",
    "ig_id": "",
@@ -12897,6 +12869,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 878
+  },
+  {
+   "ts": 1796269063.5800836,
+   "fb_id": "736504959542737_122196588026935957",
+   "ig_id": "",
+   "kind": "digest",
+   "card": "",
+   "video": false,
+   "score": 0,
+   "category": "",
+   "source": "",
+   "title": "",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 186
   }
  ]
 }
