@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793075492.7082381,
-   "fb_id": "828746100324372_122152217937084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "ХУУЧИН ДУРСАМЖИЙН ГАШУУН ТӨӨРӨГДӨЛ",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1125,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793583870.3689377
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1793757834.259357
-   }
-  },
-  {
    "ts": 1793077290.2422163,
    "fb_id": "846498595210295_122149747305086375",
    "ig_id": "",
@@ -12634,6 +12609,22 @@
    "slot": "",
    "chars": 2121,
    "page": "udesh"
+  },
+  {
+   "ts": 1796306504.3327317,
+   "fb_id": "736504959542737_122196662600935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Paul George’s temperature check on Joe Mazzulla: ‘It’s been a great relationship’",
+   "url": "https://sports.yahoo.com/nba/articles/paul-george-temperature-check-joe-115200264.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 337
   }
  ]
 }
