@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793110284.5358155,
-   "fb_id": "736504959542737_122191452944935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Keegan Murray Out 10-14 Days Due To Ankle Soreness; Maxime Raynaud, Dylan Cardwell Out 1-2 Weeks",
-   "url": "https://basketball.realgm.com/wiretap/287915/Keegan-Murray-Out-10-14-Days-Due-To-Ankle-Soreness;-Maxime-Raynaud-Dylan-Cardwell-Out-1-2-Weeks",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 668,
-   "m24": {
-    "comments": 1,
-    "shares": 0,
-    "engagement": 3.0,
-    "fetched_at": 1793583874.4687462
-   },
-   "m7d": {
-    "comments": 1,
-    "shares": 0,
-    "engagement": 3.0,
-    "fetched_at": 1793757838.8072975
-   }
-  },
-  {
    "ts": 1793110345.744281,
    "fb_id": "828746100324372_122152254285084055",
    "ig_id": "",
@@ -12511,6 +12483,22 @@
    "scheduled_for": 1796457600,
    "slot": "2026-12-05 16:00",
    "chars": 380
+  },
+  {
+   "ts": 1796328677.3180656,
+   "fb_id": "736504959542737_122196708440935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Sixers’ present and future are in great hands with VJ-Maxx",
+   "url": "https://sports.yahoo.com/nba/articles/sixers-present-future-great-hands-171814627.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 418
   }
  ]
 }
