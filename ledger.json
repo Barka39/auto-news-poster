@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793072504.6845996,
-   "fb_id": "736504959542737_122191386938935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Austin Reaves is shooting the lights out — and making NBA history along the way",
-   "url": "https://sports.yahoo.com/articles/austin-reaves-shooting-lights-making-232120892.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 302,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793583869.6215584
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793757833.07466
-   }
-  },
-  {
    "ts": 1793072517.924893,
    "fb_id": "736504959542737_122191387034935957",
    "ig_id": "",
@@ -12657,6 +12629,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 316
+  },
+  {
+   "ts": 1796304094.7289052,
+   "fb_id": "736504959542737_122196658484935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers’ JJ Redick draws first after timeout play for Ziaire Williams: ‘S–t, I was excited’",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-draws-first-071712097.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 471
   }
  ]
 }
