@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793793530.950027,
-   "fb_id": "736504959542737_122192762606935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 219,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793930910.382479
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1794451699.2838287
-   }
-  },
-  {
    "ts": 1793797322.4321046,
    "fb_id": "846498595210295_122150848677086375",
    "ig_id": "",
@@ -12538,6 +12510,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 266
+  },
+  {
+   "ts": 1796426468.3393047,
+   "fb_id": "122196867566935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Collin Sexton on his predawn shooting session: ‘Tried to get my feel back’",
+   "url": "https://sports.yahoo.com/nba/articles/collin-sexton-predawn-shooting-session-230343805.html",
+   "scheduled_for": 1796554800,
+   "slot": "2026-12-06 19:00",
+   "chars": 348
   }
  ]
 }
