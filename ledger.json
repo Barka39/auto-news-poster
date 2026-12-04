@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793232674.9906814,
-   "fb_id": "846498595210295_122149962501086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.10.29",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1345,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793583877.8425696
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1793930906.8485632
-   }
-  },
-  {
    "ts": 1793249715.872992,
    "fb_id": "828746100324372_122152460793084055",
    "ig_id": "",
@@ -12650,6 +12625,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 340
+  },
+  {
+   "ts": 1796348478.3952482,
+   "fb_id": "736504959542737_122196734954935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 10,
+   "category": "mn_basketball",
+   "source": "ikon.mn",
+   "title": "Монголын эрэгтэй шигшээ баг дэлхийн чансаагаар зургаан байр ахиж, 99-д бичигдэх боллоо",
+   "url": "https://ikon.mn/opinion/3s3y",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 687
   }
  ]
 }
