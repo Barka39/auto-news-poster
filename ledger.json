@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793750523.1679125,
-   "fb_id": "846498595210295_122150792793086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.04",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1529,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793930909.581418
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794361678.6277337
-   }
-  },
-  {
    "ts": 1793767312.5460153,
    "fb_id": "828746100324372_122153270313084055",
    "ig_id": "",
@@ -12565,6 +12540,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 209
+  },
+  {
+   "ts": 1796421682.7636318,
+   "fb_id": "122196861734935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "One of the new Lakers owners spotted at practice with JJ Redick, Rob Pelinka",
+   "url": "https://sports.yahoo.com/nba/articles/one-lakers-owners-spotted-practice-213428867.html",
+   "scheduled_for": 1796544000,
+   "slot": "2026-12-06 16:00",
+   "chars": 323
   }
  ]
 }
