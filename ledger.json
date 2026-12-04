@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793664116.008281,
-   "fb_id": "846498595210295_122150681121086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.03",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1531,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793757844.3687117
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794283224.9315753
-   }
-  },
-  {
    "ts": 1793682674.1631768,
    "fb_id": "846498595210295_122150707557086375",
    "ig_id": "",
@@ -12613,6 +12588,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 364
+  },
+  {
+   "ts": 1796406676.214848,
+   "fb_id": "736504959542737_122196842606935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Knicks Bulletin: ‘I’ll tell you what’",
+   "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ll-tell-153500526.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 381
   }
  ]
 }
