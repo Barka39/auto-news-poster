@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793184846.5311599,
-   "fb_id": "736504959542737_122191617548935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "digest",
-   "video": false,
-   "score": 0,
-   "category": "basketball",
-   "source": "ESPN Scoreboard",
-   "title": "Morning NBA 2026.10.28: 4 games",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 329,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793583876.6582253
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1793930905.9667068
-   }
-  },
-  {
    "ts": 1793193090.7748473,
    "fb_id": "846498595210295_122149912071086375",
    "ig_id": "",
@@ -12679,6 +12651,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 676
+  },
+  {
+   "ts": 1796342503.3386376,
+   "fb_id": "846498595210295_122153790483086375",
+   "ig_id": "",
+   "kind": "page_zurhai",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өнөөдрийн зурхай 2026.12.04",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1560,
+   "page": "suns"
   }
  ]
 }
