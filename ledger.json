@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793367733.2243836,
-   "fb_id": "828746100324372_122152627713084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Ойрын нарны гүүр — 2-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1272,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793676294.4264944
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794015878.837477
-   }
-  },
-  {
    "ts": 1793405474.1335347,
    "fb_id": "846498595210295_122150185293086375",
    "ig_id": "",
@@ -12556,6 +12531,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 772
+  },
+  {
+   "ts": 1796365299.3153088,
+   "fb_id": "736504959542737_122196755882935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Klay Thompson Passes Ray Allen In Career 3s, Moves Into Third Place All-Time",
+   "url": "https://basketball.realgm.com/wiretap/288490/Klay-Thompson-Passes-Ray-Allen-In-Career-3s-Moves-Into-Third-Place-All-Time",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 725
   }
  ]
 }
