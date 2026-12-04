@@ -6997,6 +6997,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837698.1439674
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381911.5937707
    }
   },
   {
@@ -7019,6 +7025,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837698.364874
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381912.2834742
    }
   },
   {
@@ -7041,6 +7053,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837698.8089538
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381913.0306847
    }
   },
   {
@@ -7111,6 +7129,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837699.0184042
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381913.5271056
    }
   },
   {
@@ -7133,6 +7157,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837699.4916565
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381914.0718255
    }
   },
   {
@@ -7155,6 +7185,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837699.8048568
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381914.6780362
    }
   },
   {
@@ -7193,6 +7229,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837700.0104783
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381915.2026706
    }
   },
   {
@@ -7215,6 +7257,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837700.2194033
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381915.75574
    }
   },
   {
@@ -7237,6 +7285,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795837700.4646142
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381916.4422655
    }
   },
   {
@@ -7258,6 +7312,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795837700.9110599
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796381917.0776863
    }
   },
   {
@@ -7279,6 +7337,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795920914.091164
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796381917.7344031
    }
   },
   {
@@ -7316,6 +7378,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1795920914.524979
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796381918.4059277
    }
   },
   {
@@ -7354,6 +7420,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1795920914.7848735
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381919.047444
    }
   },
   {
@@ -8868,7 +8940,13 @@
    "url": "https://sports.yahoo.com/nba/articles/rockets-blow-shorthanded-76ers-131-125221041.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 605
+   "chars": 605,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381919.5869863
+   }
   },
   {
    "ts": 1795969272.9327195,
@@ -8932,7 +9010,13 @@
    "url": "https://basketball.realgm.com/wiretap/288276/Wizards-Unlikely-To-Pursue-Tom-Thibodeau-This-Season",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 798
+   "chars": 798,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381920.1433294
+   }
   },
   {
    "ts": 1795980073.9772725,
@@ -8948,7 +9032,13 @@
    "url": "https://sports.yahoo.com/nba/articles/timberwolves-balling-without-edwards-thanks-165137904.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 388
+   "chars": 388,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381920.73928
+   }
   },
   {
    "ts": 1795983074.4162877,
@@ -8980,7 +9070,13 @@
    "url": "https://basketball.realgm.com/wiretap/288277/Wizards-President-Michael-Winger-Expresses-Belief-In-Trae-Young",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 702
+   "chars": 702,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381921.266302
+   }
   },
   {
    "ts": 1795987885.4227824,
@@ -8996,7 +9092,13 @@
    "url": "https://sports.yahoo.com/nba/articles/dwight-howard-reveals-biggest-regret-212045122.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 484
+   "chars": 484,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381921.8209217
+   }
   },
   {
    "ts": 1795989691.0645092,
@@ -9012,7 +9114,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 215
+   "chars": 215,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381922.4430242
+   }
   },
   {
    "ts": 1795990275.5234983,
@@ -9028,7 +9136,13 @@
    "url": "https://sports.yahoo.com/nba/articles/checking-thunder-bad-injury-luck-195053817.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 429
+   "chars": 429,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381922.9745748
+   }
   },
   {
    "ts": 1795990872.294159,
@@ -9044,7 +9158,13 @@
    "url": "https://basketball.realgm.com/wiretap/288279/Giannis-Antetokounmpo-Battling-Achilles-Discomfort-Comes-Off-Bench-For-Heat",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 395
+   "chars": 395,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381923.4944873
+   }
   },
   {
    "ts": 1795994477.4604316,
@@ -9076,7 +9196,13 @@
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/lakers-star-gets-simpsons-treatment-231629242.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 728
+   "chars": 728,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381924.0919576
+   }
   },
   {
    "ts": 1795996893.8420727,
@@ -9093,7 +9219,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1647,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796381924.7474766
+   }
   },
   {
    "ts": 1795997495.6037579,
@@ -9109,7 +9239,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 358
+   "chars": 358,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381925.3394876
+   }
   },
   {
    "ts": 1796002870.4947278,
@@ -9141,7 +9277,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 362
+   "chars": 362,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381925.8248606
+   }
   },
   {
    "ts": 1796005303.167003,
@@ -9157,7 +9299,13 @@
    "url": "https://basketball.realgm.com/wiretap/288280/Cam-Thomas-Jazz-Signing-Two-Year-Deal;-Utah-Waiving-Tony-Bradley",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 640
+   "chars": 640,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381926.595834
+   }
   },
   {
    "ts": 1796005314.8784695,
@@ -9173,7 +9321,13 @@
    "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-boston-final-234101361.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 413
+   "chars": 413,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381927.135618
+   }
   },
   {
    "ts": 1796005902.196815,
@@ -9189,7 +9343,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 349
+   "chars": 349,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381928.3180168
+   }
   },
   {
    "ts": 1796008878.6410527,
@@ -9205,7 +9365,13 @@
    "url": "https://basketball.realgm.com/wiretap/288281/Stephen-Curry-Eyes-Early-December-Return-Once-Oblique-Is-Bulletproof",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 900
+   "chars": 900,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381928.9470596
+   }
   },
   {
    "ts": 1796008892.4055843,
@@ -9221,7 +9387,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 452
+   "chars": 452,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381929.5865288
+   }
   },
   {
    "ts": 1796010700.0140507,
@@ -9253,7 +9425,13 @@
    "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 302
+   "chars": 302,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381930.183951
+   }
   },
   {
    "ts": 1796012474.2519686,
@@ -9269,7 +9447,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-over-clippers-035921477.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 480
+   "chars": 480,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381930.74135
+   }
   },
   {
    "ts": 1796013127.34031,
@@ -9286,7 +9470,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1223,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796381931.4327362
+   }
   },
   {
    "ts": 1796014902.298033,
@@ -9302,7 +9490,13 @@
    "url": "https://ikon.mn/n/3s09",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 849
+   "chars": 849,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381931.9847453
+   }
   },
   {
    "ts": 1796014915.4262664,
@@ -9319,7 +9513,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1249,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796381932.651001
+   }
   },
   {
    "ts": 1796019078.9952714,
@@ -9335,7 +9533,13 @@
    "url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 312
+   "chars": 312,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381933.222
+   }
   },
   {
    "ts": 1796019685.7190483,
@@ -9351,7 +9555,13 @@
    "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 656
+   "chars": 656,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381933.7675009
+   }
   },
   {
    "ts": 1796019698.8909733,
@@ -9367,7 +9577,13 @@
    "url": "https://basketball.realgm.com/wiretap/288282/Taylor-Jenkins-To-Take-Larger-Role-Within-Bucks-If-They-Get-Punished-For-Circumventing-Salary-Cap",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 785
+   "chars": 785,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381934.2839065
+   }
   },
   {
    "ts": 1796043689.010328,
@@ -9384,7 +9600,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1246,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796381934.8731325
+   }
   },
   {
    "ts": 1796045486.5364847,
@@ -9400,7 +9620,13 @@
    "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 292
+   "chars": 292,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796381935.417157
+   }
   },
   {
    "ts": 1796045544.218819,
