@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793770281.0052266,
-   "fb_id": "846498595210295_122150815221086375",
-   "ig_id": "",
-   "kind": "page_spirit",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Хүн бүр өөрийн замыг өөрөө сонгодог",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 591,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1793930910.1826968
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794451698.9207652
-   }
-  },
-  {
    "ts": 1793793530.950027,
    "fb_id": "736504959542737_122192762606935957",
    "ig_id": "",
@@ -12547,6 +12522,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 737
+  },
+  {
+   "ts": 1796424125.9139733,
+   "fb_id": "736504959542737_122196864938935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Stephen Curry back at Warriors practice as he nears return",
+   "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 266
   }
  ]
 }
