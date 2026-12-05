@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794096095.8119562,
-   "fb_id": "846498595210295_122151190629086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.08",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1484,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794188037.8467157
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794706810.1571405
-   }
-  },
-  {
    "ts": 1794114306.86518,
    "fb_id": "846498595210295_122151217089086375",
    "ig_id": "",
@@ -12592,6 +12567,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 667
+  },
+  {
+   "ts": 1796482274.9000154,
+   "fb_id": "736504959542737_122196977330935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Derrick White is finding his rhythm",
+   "url": "https://sports.yahoo.com/nba/articles/derrick-white-finding-rhythm-120000815.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 386
   }
  ]
 }
