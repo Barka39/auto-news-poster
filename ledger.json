@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794058918.3505435,
-   "fb_id": "828746100324372_122153666211084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хөршийн хөдөлгөөн — 1-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1581,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794188037.6535394
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794706809.480779
-   }
-  },
-  {
    "ts": 1794096095.8119562,
    "fb_id": "846498595210295_122151190629086375",
    "ig_id": "",
@@ -12601,6 +12576,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 383
+  },
+  {
+   "ts": 1796480479.6232157,
+   "fb_id": "736504959542737_122196962468935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Victor Wembanyama Claims Spurs Have Best Starting Five In NBA",
+   "url": "https://basketball.realgm.com/wiretap/288506/Victor-Wembanyama-Claims-Spurs-Have-Best-Starting-Five-In-NBA",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 667
   }
  ]
 }
