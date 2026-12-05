@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793925166.572906,
-   "fb_id": "846498595210295_122150991513086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.06",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1554,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794015882.333555
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794536982.1048756
-   }
-  },
-  {
    "ts": 1793940717.4604492,
    "fb_id": "828746100324372_122153509275084055",
    "ig_id": "",
@@ -12693,6 +12668,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 370
+  },
+  {
+   "ts": 1796445095.0144336,
+   "fb_id": "828746100324372_122157105453084055",
+   "ig_id": "",
+   "kind": "page_confession",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "udesh",
+   "source": "Үдшийн шивнээ",
+   "title": "Үнсэлтээс үлдсэн гашуун ул мөр",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 978,
+   "page": "udesh"
   }
  ]
 }
