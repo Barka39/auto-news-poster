@@ -1,59 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1793941289.653922,
-   "fb_id": "846498595210295_122151011493086375",
-   "ig_id": "",
-   "kind": "page_spirit",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Сарны гэрэл, сэтгэлийн урсгал",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 542,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794100416.922123
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794622151.6694076
-   }
-  },
-  {
-   "ts": 1793966264.3722818,
-   "fb_id": "736504959542737_122193059108935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 237,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1794100417.1502252
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1794622151.9944568
-   }
-  },
-  {
    "ts": 1793970177.495236,
    "fb_id": "846498595210295_122151051189086375",
    "ig_id": "",
@@ -12677,6 +12624,38 @@
    "slot": "",
    "chars": 1080,
    "page": "suns"
+  },
+  {
+   "ts": 1796455273.9175875,
+   "fb_id": "736504959542737_122196920108935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Mikel Brown Jr.’s strong play has given boost to Nets’ roster",
+   "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-strong-play-065234160.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 412
+  },
+  {
+   "ts": 1796455287.0497735,
+   "fb_id": "736504959542737_122196920204935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Struggling Knicks are starting to see signs of life from Josh Hart",
+   "url": "https://sports.yahoo.com/nba/articles/struggling-knicks-starting-see-signs-041020802.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 210
   }
  ]
 }
