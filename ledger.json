@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794355308.6157668,
-   "fb_id": "846498595210295_122151524019086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.11",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1495,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794451702.0159824
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794972691.083502
-   }
-  },
-  {
    "ts": 1794376903.6190255,
    "fb_id": "846498595210295_122151548181086375",
    "ig_id": "",
@@ -12639,6 +12614,22 @@
    "scheduled_for": 1796688000,
    "slot": "2026-12-08 08:00",
    "chars": 415
+  },
+  {
+   "ts": 1796578320.1238506,
+   "fb_id": "122197201700935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
+   "url": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
+   "scheduled_for": 1796698800,
+   "slot": "2026-12-08 11:00",
+   "chars": 822
   }
  ]
 }
