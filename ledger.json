@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794285126.2908533,
-   "fb_id": "828746100324372_122153952111084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Эцэг эхийнхээ нүдний өмнө хуурмаг инээмсэглэлээ хадгалахын тулд би өөрийн сэтгэл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 925,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794451700.5462863
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1794972689.346087
-   }
-  },
-  {
    "ts": 1794288077.88897,
    "fb_id": "846498595210295_122151443511086375",
    "ig_id": "",
@@ -12686,6 +12661,22 @@
    "slot": "",
    "chars": 1206,
    "page": "suns"
+  },
+  {
+   "ts": 1796563272.2017007,
+   "fb_id": "736504959542737_122197167260935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Luka Doncic mural turns heads in LA: ‘Becoming a Laker legend’",
+   "url": "https://sports.yahoo.com/nba/articles/luka-doncic-mural-turns-heads-130000515.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 424
   }
  ]
 }
