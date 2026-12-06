@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794417720.7197168,
-   "fb_id": "122193721478935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Jaylen Brown Only Asked Celtics To Be Involved In Trade Process",
-   "url": "https://basketball.realgm.com/wiretap/288091/Jaylen-Brown-Only-Asked-Celtics-To-Be-Involved-In-Trade-Process",
-   "scheduled_for": 1794452400,
-   "slot": "2026-11-12 11:00",
-   "chars": 557
-  },
-  {
    "ts": 1794430726.414613,
    "fb_id": "122193740030935957",
    "ig_id": "",
@@ -12591,6 +12575,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 219
+  },
+  {
+   "ts": 1796590279.384563,
+   "fb_id": "122197217048935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Paul George gets into heated exchange with courtside fan: ‘Watch your mouth’",
+   "url": "https://sports.yahoo.com/nba/articles/paul-george-gets-heated-exchange-204048311.html",
+   "scheduled_for": 1796716800,
+   "slot": "2026-12-08 16:00",
+   "chars": 463
   }
  ]
 }
