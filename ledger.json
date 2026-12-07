@@ -7866,6 +7866,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796381928.9470596
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615137.3165758
    }
   },
   {
@@ -7888,6 +7894,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796381929.5865288
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615137.9781458
    }
   },
   {
@@ -9286,7 +9298,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1487,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615138.7471213
+   }
   },
   {
    "ts": 1796131899.0539992,
@@ -9303,7 +9319,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 2367,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615139.9434247
+   }
   },
   {
    "ts": 1796134255.646126,
@@ -9319,7 +9339,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 367
+   "chars": 367,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615140.629359
+   }
   },
   {
    "ts": 1796135490.9695833,
@@ -9335,7 +9361,13 @@
    "url": "https://sports.yahoo.com/nba/articles/behind-klay-thompson-resurgence-miami-121300092.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 328
+   "chars": 328,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615141.2632995
+   }
   },
   {
    "ts": 1796137123.5817392,
@@ -9351,7 +9383,13 @@
    "url": "https://sports.yahoo.com/nba/articles/stephen-curry-still-expanding-range-091847265.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 492
+   "chars": 492,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615142.11731
+   }
   },
   {
    "ts": 1796142220.2580585,
@@ -9399,7 +9437,13 @@
    "url": "https://sports.yahoo.com/nba/articles/quickley-using-criticism-quiet-doubters-131900357.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 447
+   "chars": 447,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615142.8094351
+   }
   },
   {
    "ts": 1796145171.5609787,
@@ -9431,7 +9475,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 421
+   "chars": 421,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615144.2902675
+   }
   },
   {
    "ts": 1796146879.168822,
@@ -9447,7 +9497,13 @@
    "url": "https://sports.yahoo.com/nba/articles/highlights-shorthanded-spurs-drain-24-150308583.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 324
+   "chars": 324,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615145.1041682
+   }
   },
   {
    "ts": 1796148108.728102,
@@ -9463,7 +9519,13 @@
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/steph-curry-wife-ayesha-claps-173441678.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 678
+   "chars": 678,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615145.913035
+   }
   },
   {
    "ts": 1796155901.1355548,
@@ -9495,7 +9557,13 @@
    "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-celtics-quoteboard-played-175923546.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 420
+   "chars": 420,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615146.6380987
+   }
   },
   {
    "ts": 1796156508.6256273,
@@ -9511,7 +9579,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-build-20-point-leads-193913394.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 538
+   "chars": 538,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615147.279851
+   }
   },
   {
    "ts": 1796160077.821951,
@@ -9527,7 +9601,13 @@
    "url": "https://basketball.realgm.com/wiretap/288374/Yaxel-Lendeborg-AJ-Dybantsa-Named-NBA-Rookies-Of-October-November",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 502
+   "chars": 502,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615147.972548
+   }
   },
   {
    "ts": 1796167099.5085428,
@@ -9543,7 +9623,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 718
+   "chars": 718,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615148.8970995
+   }
   },
   {
    "ts": 1796167284.5527632,
@@ -9575,7 +9661,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50657850/cavaliers-james-harden-vs-pacers-illness",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 295
+   "chars": 295,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615149.739844
+   }
   },
   {
    "ts": 1796169699.427853,
@@ -9591,7 +9683,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-stars-address-unpunished-increased-234626449.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 482
+   "chars": 482,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615152.6814506
+   }
   },
   {
    "ts": 1796169712.794549,
@@ -9608,7 +9706,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1770,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615153.3440554
+   }
   },
   {
    "ts": 1796172675.7014272,
@@ -9624,7 +9726,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lebron-james-2011-nba-finals-003055557.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 377
+   "chars": 377,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615154.0257437
+   }
   },
   {
    "ts": 1796173295.2962592,
@@ -9640,7 +9748,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 337
+   "chars": 337,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615154.7267725
+   }
   },
   {
    "ts": 1796178683.093981,
@@ -9672,7 +9786,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-has-quiet-return-from-16-game-absence-but-pacers-hand-reeling-cavs-another-loss-022523002.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 458
+   "chars": 458,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615155.5111516
+   }
   },
   {
    "ts": 1796179882.0268455,
@@ -9688,7 +9808,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-starter-lands-injury-report-022618510.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 344
+   "chars": 344,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615156.3014145
+   }
   },
   {
    "ts": 1796179896.1838791,
@@ -9704,7 +9830,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nets-crunch-time-woes-becoming-022403036.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 490
+   "chars": 490,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615157.0216646
+   }
   },
   {
    "ts": 1796182281.864225,
@@ -9720,7 +9852,13 @@
    "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-named-western-conference-004259641.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 202
+   "chars": 202,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615157.8087885
+   }
   },
   {
    "ts": 1796185271.4495878,
@@ -9736,7 +9874,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 272
+   "chars": 272,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615158.6779482
+   }
   },
   {
    "ts": 1796185889.8953671,
@@ -9753,7 +9897,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 977,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615159.468523
+   }
   },
   {
    "ts": 1796187708.711856,
@@ -9769,7 +9917,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 398
+   "chars": 398,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615160.2458632
+   }
   },
   {
    "ts": 1796187724.623994,
@@ -9785,7 +9939,13 @@
    "url": "https://sports.yahoo.com/nba/articles/sixers-finally-turn-defense-another-022335013.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 369
+   "chars": 369,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615160.9401631
+   }
   },
   {
    "ts": 1796187738.1002002,
@@ -9802,7 +9962,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1282,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615161.7099705
+   }
   },
   {
    "ts": 1796188277.9476552,
@@ -9818,7 +9982,13 @@
    "url": "https://sports.yahoo.com/nba/articles/warriors-roll-steph-curry-nears-045341449.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 470
+   "chars": 470,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615162.400327
+   }
   },
   {
    "ts": 1796191303.4701247,
@@ -9834,7 +10004,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50660787/76ers-improve-13-0-clutch-latest-double-digit-comeback-vs-grizzlies",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 479
+   "chars": 479,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615163.107504
+   }
   },
   {
    "ts": 1796196091.0797703,
@@ -9850,7 +10026,13 @@
    "url": "https://basketball.realgm.com/wiretap/288377/Luka-Doncic-Says-Hot-Start-To-Season-Is-Very-Sustainable",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 824
+   "chars": 824,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615163.9467952
+   }
   },
   {
    "ts": 1796196107.9297488,
@@ -9866,7 +10048,13 @@
    "url": "https://basketball.realgm.com/wiretap/288378/NBA-Thanksgiving-Eve-Tripleheader-Averages-157M-Viewers-Down-25-perc-From-Last-Year",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 541
+   "chars": 541,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615164.702503
+   }
   },
   {
    "ts": 1796200834.653007,
@@ -9882,7 +10070,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 648
+   "chars": 648,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615165.5283396
+   }
   },
   {
    "ts": 1796202346.9250665,
@@ -9898,7 +10092,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50659339/tyrese-haliburton-returns-pacers-win-vs-cavs",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 397
+   "chars": 397,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615166.538906
+   }
   },
   {
    "ts": 1796209907.937063,
@@ -9914,7 +10114,13 @@
    "url": "https://www.espn.com/nba/in-season-tournament/bracket",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 250
+   "chars": 250,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615167.3123562
+   }
   },
   {
    "ts": 1796209925.450339,
@@ -9930,7 +10136,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-final-score-wolves-113-073747399.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 383
+   "chars": 383,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615168.0013258
+   }
   },
   {
    "ts": 1796211102.549948,
@@ -9946,7 +10158,13 @@
    "url": "https://sports.yahoo.com/nba/articles/youtube-gold-cooper-flagg-raves-111600396.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 284
+   "chars": 284,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615168.7654037
+   }
   },
   {
    "ts": 1796214128.7489884,
@@ -9962,7 +10180,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 441
+   "chars": 441,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796615169.5000062
+   }
   },
   {
    "ts": 1796216460.7249887,
@@ -9979,7 +10203,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1315,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1796615170.2151587
+   }
   },
   {
    "ts": 1796218309.076973,
