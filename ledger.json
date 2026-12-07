@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794490357.101503,
-   "fb_id": "828746100324372_122154249915084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хөршийн хөдөлгөөн — Төгсгөл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1544,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794622153.9140475
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795143316.193617
-   }
-  },
-  {
    "ts": 1794528089.7130036,
    "fb_id": "846498595210295_122151724887086375",
    "ig_id": "",
@@ -12998,6 +12973,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 298
+  },
+  {
+   "ts": 1796616673.3275995,
+   "fb_id": "736504959542737_122197252700935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Timberwolves stun Clippers again, this time without Jaden McDaniels, LaMelo Ball or Anthony Edwards",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-stun-clippers-again-this-time-without-jaden-mcdaniels-lamelo-ball-or-anthony-edwards-040458400.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 398
   }
  ]
 }
