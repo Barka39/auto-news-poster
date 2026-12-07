@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794751331.3046484,
-   "fb_id": "828746100324372_122154593169084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Ухаангүй сэтгэл, хуучин цаг — 3-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1259,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794889433.3716655
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795400743.3614562
-   }
-  },
-  {
    "ts": 1794787310.3614254,
    "fb_id": "846498595210295_122152010847086375",
    "ig_id": "",
@@ -12855,6 +12830,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 333
+  },
+  {
+   "ts": 1796674278.138421,
+   "fb_id": "122197339166935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Knicks owner James Dolan presenting President Donald Trump with championship ring and jersey Monday",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-owner-james-dolan-presenting-president-donald-trump-with-championship-ring-and-jersey-monday-200742595.html",
+   "scheduled_for": 1796803200,
+   "slot": "2026-12-09 16:00",
+   "chars": 247
   }
  ]
 }
