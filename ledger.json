@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795266101.0593002,
-   "fb_id": "846498595210295_122152545381086375",
-   "ig_id": "",
-   "kind": "page_numerology",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өдрийн тоо 6 · 2026.11.21",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 602,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795400744.696679
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795920912.8798256
-   }
-  },
-  {
    "ts": 1795266489.9953558,
    "fb_id": "736504959542737_122194954880935957",
    "ig_id": "",
@@ -12745,6 +12720,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 630
+  },
+  {
+   "ts": 1796767887.574583,
+   "fb_id": "736504959542737_122197494284935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers provide injury updates on key players who missed practice",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-injury-updates-key-players-215028816.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 259
   }
  ]
 }
