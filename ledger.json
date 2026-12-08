@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794840115.710451,
-   "fb_id": "828746100324372_122154696285084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Ухаангүй сэтгэл, хуучин цаг — Төгсгөл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 916,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794972693.2865164
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795499375.344706
-   }
-  },
-  {
    "ts": 1794873717.416063,
    "fb_id": "846498595210295_122152107789086375",
    "ig_id": "",
@@ -12775,6 +12750,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 312
+  },
+  {
+   "ts": 1796692913.9046197,
+   "fb_id": "736504959542737_122197361912935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Stephen Curry returns from injury as Warriors visit Pelicans",
+   "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-injury-warriors-011146894.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 370
   }
  ]
 }
