@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794839356.3074462,
-   "fb_id": "736504959542737_122194328402935957",
-   "ig_id": "",
-   "kind": "standings",
-   "card": "standings",
-   "video": false,
-   "score": 0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "NBA standings БАРУУН БҮС 2026.11.16",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 182,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1794972692.9882026
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795499374.814691
-   }
-  },
-  {
    "ts": 1794840115.710451,
    "fb_id": "828746100324372_122154696285084055",
    "ig_id": "",
@@ -12787,6 +12759,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 400
+  },
+  {
+   "ts": 1796690479.5386667,
+   "fb_id": "736504959542737_122197358564935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Bulls without Josh Giddey vs. Nets due to hamstring",
+   "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 312
   }
  ]
 }
