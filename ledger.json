@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795097513.5149674,
-   "fb_id": "828746100324372_122155089711084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хориотой харц — 3-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1183,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795230208.5064974
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795752029.8609815
-   }
-  },
-  {
    "ts": 1795117075.805898,
    "fb_id": "736504959542737_122194745624935957",
    "ig_id": "",
@@ -12838,6 +12813,22 @@
    "scheduled_for": 1796871600,
    "slot": "2026-12-10 11:00",
    "chars": 487
+  },
+  {
+   "ts": 1796747498.6129391,
+   "fb_id": "736504959542737_122197458482935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Jayson Tatum's playmaking is the secret weapon to Mazzulla Ball that has kept the Celtics humming",
+   "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 453
   }
  ]
 }
