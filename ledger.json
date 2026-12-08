@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794873717.416063,
-   "fb_id": "846498595210295_122152107789086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.17",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1523,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1794972693.5504048
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795499375.7673037
-   }
-  },
-  {
    "ts": 1794891686.6665757,
    "fb_id": "846498595210295_122152129059086375",
    "ig_id": "",
@@ -12766,6 +12741,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 370
+  },
+  {
+   "ts": 1796694672.33765,
+   "fb_id": "122197364420935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "NBA trade rumors 2026-27: In a market with teams looking for big men, will Anthony Davis be available?",
+   "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-012942249.html",
+   "scheduled_for": 1796823000,
+   "slot": "2026-12-09 21:30",
+   "chars": 359
   }
  ]
 }
