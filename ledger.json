@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794892324.078557,
-   "fb_id": "828746100324372_122154782259084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Салсны дараах таарал, утасан зовлон",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1027,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795057433.8051054
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795499376.8969762
-   }
-  },
-  {
    "ts": 1794920501.6615736,
    "fb_id": "846498595210295_122152165173086375",
    "ig_id": "",
@@ -12748,6 +12723,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 891
+  },
+  {
+   "ts": 1796701274.1126933,
+   "fb_id": "736504959542737_122197375262935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Buss family drama nears stunning conclusion with Jeanie Buss’ Lakers ownership twist",
+   "url": "https://sports.yahoo.com/sports-business/articles/buss-family-drama-nears-stunning-033209578.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 424
   }
  ]
 }
