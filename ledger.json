@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795236717.8550837,
-   "fb_id": "828746100324372_122155313751084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Харц хийх эрхгүй, амьсгал",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 799,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795400744.003586
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795920911.9115303
-   }
-  },
-  {
    "ts": 1795239103.6839836,
    "fb_id": "846498595210295_122152513053086375",
    "ig_id": "",
@@ -12763,6 +12738,22 @@
    "scheduled_for": 1796889600,
    "slot": "2026-12-10 16:00",
    "chars": 591
+  },
+  {
+   "ts": 1796761890.8586187,
+   "fb_id": "736504959542737_122197486352935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Georgia Lands A.J. Williams, Highest-Ranked Recruit Since Anthony Edwards",
+   "url": "https://basketball.realgm.com/wiretap/288658/Georgia-Lands-AJ-Williams-Highest-Ranked-Recruit-Since-Anthony-Edwards",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 771
   }
  ]
 }
