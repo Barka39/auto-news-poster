@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795150885.596275,
-   "fb_id": "846498595210295_122152419711086375",
-   "ig_id": "",
-   "kind": "page_spirit",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Гарагийн урсгал өнөөдөр өөрчлөгдөнө",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 505,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795312807.5496266
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795837690.2824793
-   }
-  },
-  {
    "ts": 1795155187.2262766,
    "fb_id": "828746100324372_122155185867084055",
    "ig_id": "",
@@ -12808,6 +12783,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 589
+  },
+  {
+   "ts": 1796752534.6368887,
+   "fb_id": "736504959542737_122197472312935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Celtics have good injury news ahead of game vs. Hawks",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-news-ahead-154433951.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 380
   }
  ]
 }
