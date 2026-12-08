@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795008731.091526,
-   "fb_id": "828746100324372_122154952125084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хориотой харц — 2-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1565,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795143319.5797312
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795665729.727828
-   }
-  },
-  {
    "ts": 1795008791.9142716,
    "fb_id": "736504959542737_122194580678935957",
    "ig_id": "",
@@ -12905,6 +12880,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 301
+  },
+  {
+   "ts": 1796727085.0569692,
+   "fb_id": "736504959542737_122197414202935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Zion Williamson has become the big kid living a very messy, modern life",
+   "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 463
   }
  ]
 }
