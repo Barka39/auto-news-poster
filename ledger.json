@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1794970282.65322,
-   "fb_id": "122194525736935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Knicks’ Karl-Anthony Towns acting like ‘second coach’ sign of fixed Mike Brown partnership",
-   "url": "https://sports.yahoo.com/articles/knicks-karl-anthony-towns-acting-015455340.html",
-   "scheduled_for": 1794978000,
-   "slot": "2026-11-18 13:00",
-   "chars": 292
-  },
-  {
    "ts": 1794976324.2883809,
    "fb_id": "828746100324372_122154909057084055",
    "ig_id": "",
@@ -12702,6 +12686,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 363
+  },
+  {
+   "ts": 1796714483.5402362,
+   "fb_id": "736504959542737_122197394552935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Steve Kerr Calls Steph Curry A 'National Treasure' After Scoring 47 Points In Return",
+   "url": "https://basketball.realgm.com/wiretap/288642/Steve-Kerr-Calls-Steph-Curry-A-National-Treasure-After-Scoring-47-Points-In-Return",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 698
   }
  ]
 }
