@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795117075.805898,
-   "fb_id": "736504959542737_122194745624935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 120,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795230208.8492668
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795752030.2966168
-   }
-  },
-  {
    "ts": 1795132904.4463155,
    "fb_id": "846498595210295_122152401681086375",
    "ig_id": "",
@@ -12829,6 +12801,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 453
+  },
+  {
+   "ts": 1796749872.3458636,
+   "fb_id": "122197465490935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers legend exposes harsh reality of LeBron James era in Los Angeles",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-legend-exposes-harsh-reality-164902278.html",
+   "scheduled_for": 1796878800,
+   "slot": "2026-12-10 13:00",
+   "chars": 371
   }
  ]
 }
