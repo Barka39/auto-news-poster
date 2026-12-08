@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795047088.6187665,
-   "fb_id": "846498595210295_122152305459086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.19",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1421,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795143320.8180935
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1795665730.6102185
-   }
-  },
-  {
    "ts": 1795064534.110378,
    "fb_id": "846498595210295_122152322859086375",
    "ig_id": "",
@@ -12884,6 +12859,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 311
+  },
+  {
+   "ts": 1796734914.5214965,
+   "fb_id": "846498595210295_122154243447086375",
+   "ig_id": "",
+   "kind": "page_numerology",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өдрийн тоо 3 · 2026.12.08",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1507,
+   "page": "suns"
   }
  ]
 }
