@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795480872.8422525,
-   "fb_id": "736504959542737_122195296226935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "One of Walker Kessler’s greatest skills? Helping the Lakers’ build chemistry",
-   "url": "https://sports.yahoo.com/articles/one-walker-kessler-greatest-skills-002235558.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 431,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795582230.8542209
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796121211.5996478
-   }
-  },
-  {
    "ts": 1795483290.408426,
    "fb_id": "736504959542737_122195299862935957",
    "ig_id": "",
@@ -12752,6 +12724,22 @@
    "scheduled_for": 1796976000,
    "slot": "2026-12-11 16:00",
    "chars": 724
+  },
+  {
+   "ts": 1796849489.2811403,
+   "fb_id": "736504959542737_122197641548935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
+   "url": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1034
   }
  ]
 }
