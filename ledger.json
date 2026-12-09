@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795441333.7772028,
-   "fb_id": "828746100324372_122155568547084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Цахилгаан соронзон хорио — 2-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1577,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795582225.7335038
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796121208.5710125
-   }
-  },
-  {
    "ts": 1795443418.8503256,
    "fb_id": "736504959542737_122195244074935957",
    "ig_id": "",
@@ -12620,6 +12595,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 319
+  },
+  {
+   "ts": 1796789475.7524562,
+   "fb_id": "736504959542737_122197526642935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
+   "url": "https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 240
   }
  ]
 }
