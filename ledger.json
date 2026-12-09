@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795328537.1875212,
-   "fb_id": "828746100324372_122155436985084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Цагийн урсгалд алдсан нэг мөч",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1625,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795499377.9717731
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796008545.4167926
-   }
-  },
-  {
    "ts": 1795350291.0919607,
    "fb_id": "736504959542737_122195076692935957",
    "ig_id": "",
@@ -12706,6 +12681,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 475
+  },
+  {
+   "ts": 1796774500.0441751,
+   "fb_id": "846498595210295_122154288015086375",
+   "ig_id": "",
+   "kind": "page_zurhai",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өнөөдрийн зурхай 2026.12.09",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1689,
+   "page": "suns"
   }
  ]
 }
