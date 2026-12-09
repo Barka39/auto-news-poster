@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795475489.1859574,
-   "fb_id": "122195289746935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "NBA Cup 2026: Standings, schedule, stakes and clinching scenarios for final week of group play",
-   "url": "https://sports.yahoo.com/nba/article/nba-cup-2026-standings-schedule-stakes-and-clinching-scenarios-for-final-week-of-group-play-225143666.html",
-   "scheduled_for": 1795604400,
-   "slot": "2026-11-25 19:00",
-   "chars": 340
-  },
-  {
    "ts": 1795476076.4256585,
    "fb_id": "736504959542737_122195290280935957",
    "ig_id": "",
@@ -12797,6 +12781,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 308
+  },
+  {
+   "ts": 1796840489.524523,
+   "fb_id": "122197628582935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "ESPN Exec Says 'Inside The NBA' Not Possible If Charles Barkley, Ernie Johnson Exit",
+   "url": "https://basketball.realgm.com/wiretap/288671/ESPN-Exec-Says-Inside-The-NBA-Not-Possible-If-Charles-Barkley-Ernie-Johnson-Exit",
+   "scheduled_for": 1796965200,
+   "slot": "2026-12-11 13:00",
+   "chars": 680
   }
  ]
 }
