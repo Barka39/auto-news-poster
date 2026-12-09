@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795478498.3075218,
-   "fb_id": "846498595210295_122152812099086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.24",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1625,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795582230.2898495
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796121211.3354986
-   }
-  },
-  {
    "ts": 1795480872.8422525,
    "fb_id": "736504959542737_122195296226935957",
    "ig_id": "",
@@ -12761,6 +12736,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 782
+  },
+  {
+   "ts": 1796846498.2777877,
+   "fb_id": "122197638434935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Kings’ Darius Acuff Jr. confirms romance with Gamecocks star: ‘My whole world’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/kings-darius-acuff-jr-confirms-192727102.html",
+   "scheduled_for": 1796976000,
+   "slot": "2026-12-11 16:00",
+   "chars": 724
   }
  ]
 }
