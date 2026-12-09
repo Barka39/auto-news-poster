@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795350291.0919607,
-   "fb_id": "736504959542737_122195076692935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 295,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795499378.3573081
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796008545.8756444
-   }
-  },
-  {
    "ts": 1795351881.5074477,
    "fb_id": "122195078714935957",
    "ig_id": "",
@@ -12698,6 +12670,22 @@
    "slot": "",
    "chars": 1689,
    "page": "suns"
+  },
+  {
+   "ts": 1796775672.3349621,
+   "fb_id": "736504959542737_122197504460935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 9.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Steph Curry’s glorious return made one Warriors teammate ‘nervous’",
+   "url": "https://sports.yahoo.com/nba/articles/steph-curry-glorious-return-made-235941328.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 306
   }
  ]
 }
