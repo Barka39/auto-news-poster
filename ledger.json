@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795468874.5237408,
-   "fb_id": "122195283224935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Anthony Davis, Nikola Jokic Named NBA's Players Of The Week",
-   "url": "https://basketball.realgm.com/wiretap/288224/Anthony-Davis-Nikola-Jokic-Named-NBAs-Players-Of-The-Week",
-   "scheduled_for": 1795582800,
-   "slot": "2026-11-25 13:00",
-   "chars": 452
-  },
-  {
    "ts": 1795472512.4043787,
    "fb_id": "122195286278935957",
    "ig_id": "",
@@ -12797,6 +12781,22 @@
    "scheduled_for": 1796947200,
    "slot": "2026-12-11 08:00",
    "chars": 452
+  },
+  {
+   "ts": 1796838112.745267,
+   "fb_id": "122197624904935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Why Jalen Brunson isn't as mad at Victor Wembanyama over that Finals Game 3 as Knicks fans are",
+   "url": "https://www.cbssports.com/nba/news/jalen-brunson-victor-wembanyama-knicks-spurs-finals-game-3/",
+   "scheduled_for": 1796958000,
+   "slot": "2026-12-11 11:00",
+   "chars": 913
   }
  ]
 }
