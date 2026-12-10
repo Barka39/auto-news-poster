@@ -7658,6 +7658,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615158.6779482
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897748.397814
    }
   },
   {
@@ -7679,6 +7685,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1796615159.468523
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796897748.7521856
    }
   },
   {
@@ -7701,6 +7711,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615160.2458632
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897749.1583257
    }
   },
   {
@@ -7723,6 +7739,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615160.9401631
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897749.5572622
    }
   },
   {
@@ -7744,6 +7766,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1796615161.7099705
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796897749.934091
    }
   },
   {
@@ -7766,6 +7792,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615162.400327
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897750.3056867
    }
   },
   {
@@ -7788,6 +7820,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615163.107504
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897750.728068
    }
   },
   {
@@ -7810,6 +7848,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615163.9467952
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897751.1082702
    }
   },
   {
@@ -7832,6 +7876,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615164.702503
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897751.473835
    }
   },
   {
@@ -7854,6 +7904,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615165.5283396
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897751.8435063
    }
   },
   {
@@ -7876,6 +7932,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615166.538906
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897752.2913277
    }
   },
   {
@@ -7898,6 +7960,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615167.3123562
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897752.681912
    }
   },
   {
@@ -7920,6 +7988,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615168.0013258
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897753.1507354
    }
   },
   {
@@ -7942,6 +8016,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615168.7654037
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897753.5412207
    }
   },
   {
@@ -7964,6 +8044,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1796615169.5000062
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897753.9737124
    }
   },
   {
@@ -7985,6 +8071,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1796615170.2151587
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796897754.3655508
    }
   },
   {
@@ -8001,7 +8091,13 @@
    "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 369
+   "chars": 369,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897754.754575
+   }
   },
   {
    "ts": 1796218334.1941664,
@@ -8018,7 +8114,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1999,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796897755.0768926
+   }
   },
   {
    "ts": 1796222227.5869093,
@@ -8034,7 +8134,13 @@
    "url": "https://basketball.realgm.com/wiretap/288424/Jonathan-Isaac-Working-Towards-Return-From-Knee-Sprain-Nerve-Issue",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 643
+   "chars": 643,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897755.4502
+   }
   },
   {
    "ts": 1796223748.9257264,
@@ -8050,7 +8156,13 @@
    "url": "https://basketball.realgm.com/wiretap/288422/Darko-Rajakovic-Rips-Officiating-After-Raptors-Loss-To-Rockets",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 590
+   "chars": 590,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897755.8388975
+   }
   },
   {
    "ts": 1796223766.135354,
@@ -8066,7 +8178,13 @@
    "url": "https://basketball.realgm.com/wiretap/288423/Peyton-Watson-Says-Cavs-Dont-Consistently-Do-The-Things-That-Lead-To-Winning",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 655
+   "chars": 655,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897756.2338557
+   }
   },
   {
    "ts": 1796224886.516285,
@@ -8082,7 +8200,13 @@
    "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-good-spurs-feel-145837113.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 546
+   "chars": 546,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897756.620948
+   }
   },
   {
    "ts": 1796225491.2353055,
@@ -8098,7 +8222,13 @@
    "url": "https://sports.yahoo.com/nba/articles/comparing-2016-17-derozan-scottie-132300864.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 510
+   "chars": 510,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897757.042155
+   }
   },
   {
    "ts": 1796229805.437225,
@@ -8162,7 +8292,13 @@
    "url": "https://sports.yahoo.com/nba/articles/sixers-likely-without-embiid-lebron-152606149.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 355
+   "chars": 355,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897757.4391758
+   }
   },
   {
    "ts": 1796233885.1793442,
@@ -8178,7 +8314,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-wanna-try-outscore-153000452.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 682
+   "chars": 682,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897757.8237922
+   }
   },
   {
    "ts": 1796237487.9950473,
@@ -8194,7 +8336,13 @@
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/inside-celtics-most-important-tradition-163335565.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 536
+   "chars": 536,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897758.191571
+   }
   },
   {
    "ts": 1796238112.93653,
@@ -8210,7 +8358,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-players-reportedly-decided-over-184553161.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 320
+   "chars": 320,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897758.585216
+   }
   },
   {
    "ts": 1796238712.0239635,
@@ -8226,7 +8380,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 475
+   "chars": 475,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897758.976021
+   }
   },
   {
    "ts": 1796240011.499219,
@@ -8242,7 +8402,13 @@
    "url": "https://basketball.realgm.com/wiretap/288429/Nuggets-Seek-Athletes-Ballhandling-Help-With-Lone-Tradable-First-Round-Pick",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 720
+   "chars": 720,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897759.3752542
+   }
   },
   {
    "ts": 1796240028.2135794,
@@ -8258,7 +8424,13 @@
    "url": "https://basketball.realgm.com/wiretap/288426/Nuggets-Back-David-Adelman-Despite-Slow-Start",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 1002
+   "chars": 1002,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897759.7569218
+   }
   },
   {
    "ts": 1796240932.247131,
@@ -8274,7 +8446,13 @@
    "url": "https://basketball.realgm.com/wiretap/288427/Jamal-Murray-Arrived-To-Camp-Extremely-Motivated-And-In-Shape",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 994
+   "chars": 994,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897760.1517854
+   }
   },
   {
    "ts": 1796241717.6179564,
@@ -8306,7 +8484,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/pistons-jalen-duren-injures-ankle-during-hamstring-rehab-cade-cunningham-knee-to-miss-another-game-200904135.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 398
+   "chars": 398,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897760.5236542
+   }
   },
   {
    "ts": 1796247080.3476233,
@@ -8322,7 +8506,13 @@
    "url": "https://sports.yahoo.com/nba/article/jontay-porter-opens-up-about-gambling-addiction-after-nba-lifetime-ban-in-new-60-minutes-interview-i-was-risking-everything-212016498.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 507
+   "chars": 507,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897760.9238887
+   }
   },
   {
    "ts": 1796250087.253613,
@@ -8338,7 +8528,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-just-went-western-conference-220636434.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 556
+   "chars": 556,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897761.2910905
+   }
   },
   {
    "ts": 1796250100.527738,
@@ -8354,7 +8550,13 @@
    "url": "https://sports.yahoo.com/nba/articles/cavs-haven-t-built-roster-190000140.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 355
+   "chars": 355,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897761.6797915
+   }
   },
   {
    "ts": 1796253315.6096845,
@@ -8386,7 +8588,13 @@
    "url": "https://sports.yahoo.com/nba/articles/steph-curry-looming-warriors-return-225354192.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 374
+   "chars": 374,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897762.0668826
+   }
   },
   {
    "ts": 1796256103.5719326,
@@ -8402,7 +8610,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 438
+   "chars": 438,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897762.4369757
+   }
   },
   {
    "ts": 1796256117.2913296,
@@ -8419,7 +8633,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1698,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796897762.8580997
+   }
   },
   {
    "ts": 1796257280.2431238,
@@ -8435,7 +8653,13 @@
    "url": "https://basketball.realgm.com/wiretap/288378/NBA-Thanksgiving-Eve-Tripleheader-Averages-157M-Viewers-Down-25-perc-From-Last-Year",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 567
+   "chars": 567,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897763.254314
+   }
   },
   {
    "ts": 1796257939.1895902,
@@ -8451,7 +8675,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 248
+   "chars": 248,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796897763.603654
+   }
   },
   {
    "ts": 1796260878.0581155,
