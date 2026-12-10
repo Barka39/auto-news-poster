@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795493480.3124242,
-   "fb_id": "736504959542737_122195316410935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Lakers 'optimistic' Austin Reaves will play this week",
-   "url": "https://sports.yahoo.com/articles/lakers-optimistic-austin-reaves-play-035806821.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 256,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795582233.0467224
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796121212.6380937
-   }
-  },
-  {
    "ts": 1795493492.9904568,
    "fb_id": "736504959542737_122195316590935957",
    "ig_id": "",
@@ -12704,6 +12676,23 @@
    "scheduled_for": 1796986800,
    "slot": "2026-12-11 19:00",
    "chars": 399
+  },
+  {
+   "ts": 1796860891.7307296,
+   "fb_id": "846498595210295_122154384747086375",
+   "ig_id": "",
+   "kind": "page_zurhai",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өнөөдрийн зурхай 2026.12.10",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1701,
+   "page": "suns"
   }
  ]
 }
