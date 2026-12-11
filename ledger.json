@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795668678.0918496,
-   "fb_id": "736504959542737_122195579498935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Dillon Brooks gets ejected with 23 seconds left vs. Rockets after getting into it with Kevin Durant",
-   "url": "https://sports.yahoo.com/nba/breaking-news/article/dillon-brooks-gets-ejected-with-23-seconds-left-vs-rockets-after-getting-into-it-with-kevin-durant-044033904.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 270,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795837694.6638963
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796333150.8088417
-   }
-  },
-  {
    "ts": 1795669306.786706,
    "fb_id": "846498595210295_122153035323086375",
    "ig_id": "",
@@ -12249,6 +12221,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 404
+  },
+  {
+   "ts": 1797031272.0097723,
+   "fb_id": "736504959542737_122197936862935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "NBA Cup final brings basketball history full circle at Hinkle Fieldhouse",
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-final-brings-basketball-224346867.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 322
   }
  ]
 }
