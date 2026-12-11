@@ -1,38 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795659107.386652,
-   "fb_id": "122195564720935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "2026 NBA Cup: Schedule, format, groups, updates and more",
-   "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-   "scheduled_for": 1795786200,
-   "slot": "2026-11-27 21:30",
-   "chars": 361
-  },
-  {
-   "ts": 1795660311.729041,
-   "fb_id": "40195242750123278",
-   "ig_id": "",
-   "kind": "game_recap",
-   "card": "recap",
-   "video": true,
-   "score": 0,
-   "category": "basketball",
-   "source": "ESPN Scoreboard",
-   "title": "Chicago Bulls beat Charlotte Hornets 107-105",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909318/bulls-hornets",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 500
-  },
-  {
    "ts": 1795662100.9961665,
    "fb_id": "736504959542737_122195569166935957",
    "ig_id": "",
@@ -12306,6 +12274,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1094
+  },
+  {
+   "ts": 1797025879.0831282,
+   "fb_id": "736504959542737_122197926266935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Magic Johnson denies report he's seeking investors to bid on Seattle NBA expansion franchise",
+   "url": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 793
+  },
+  {
+   "ts": 1797025893.0705078,
+   "fb_id": "736504959542737_122197926356935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Could new NBA Slam Dunk Contest incentive finally draw stars back? Here are some ideas that might do the trick",
+   "url": "https://www.cbssports.com/nba/news/nba-slam-dunk-contest-incentive-draw-stars-back/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 770
   }
  ]
 }
