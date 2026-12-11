@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795615883.5969555,
-   "fb_id": "736504959542737_122195496554935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "NBA reveals $11B arena initiative to boost efforts for Europe league",
-   "url": "https://www.espn.com/nba/story/_/id/50592672/nba-reveals-11b-initiative-arena-development-europe",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 422,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795752036.60941
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796333139.8918903
-   }
-  },
-  {
    "ts": 1795616477.0233936,
    "fb_id": "736504959542737_122195497496935957",
    "ig_id": "",
@@ -12321,6 +12293,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 359
+  },
+  {
+   "ts": 1796987498.1003015,
+   "fb_id": "736504959542737_122197857548935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "",
+   "video": false,
+   "score": 10,
+   "category": "mn_basketball",
+   "source": "Asia-Basket Mongolia",
+   "title": "MBL Round 18 (Regular Season): Leader Apes lose to Xac Broncos",
+   "url": "https://www.asia-basket.com/Mongolia/news/1046447/MBL-Round-18-Regular-Season-Leader-Apes-lose-to-Xac-Broncos",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 766
   }
  ]
 }
