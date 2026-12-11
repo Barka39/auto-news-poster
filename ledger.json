@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795613533.114495,
-   "fb_id": "828746100324372_122155859715084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Цахилгаан соронзон хорио — 4-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1605,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795752035.816434
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796333139.0942538
-   }
-  },
-  {
    "ts": 1795615444.961227,
    "fb_id": "736504959542737_122195495864935957",
    "ig_id": "",
@@ -12342,6 +12317,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 352
+  },
+  {
+   "ts": 1796973688.713225,
+   "fb_id": "736504959542737_122197838600935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Pelicans Entertaining Offers For Herb Jones, Bennedict Mathurin",
+   "url": "https://basketball.realgm.com/wiretap/288695/Pelicans-Entertaining-Offers-For-Herb-Jones-Bennedict-Mathurin",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 600
   }
  ]
 }
