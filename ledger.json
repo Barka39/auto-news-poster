@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795564894.7601552,
-   "fb_id": "736504959542737_122195422082935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Kawhi Leonard's return from knee swelling still at least week away",
-   "url": "https://www.espn.com/nba/story/_/id/50587249/kawhi-leonard-return-knee-swelling-least-week-away",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 228,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795665744.0215156
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796232024.1336653
-   }
-  },
-  {
    "ts": 1795564907.0989885,
    "fb_id": "846498595210295_122152920075086375",
    "ig_id": "",
@@ -12567,6 +12539,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 377
+  },
+  {
+   "ts": 1796947335.1209278,
+   "fb_id": "846498595210295_122154479031086375",
+   "ig_id": "",
+   "kind": "page_zurhai",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өнөөдрийн зурхай 2026.12.11",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1719,
+   "page": "suns"
   }
  ]
 }
