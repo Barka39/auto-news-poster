@@ -7418,7 +7418,13 @@
    "url": "https://basketball.realgm.com/wiretap/288430/Suns-Pelicans-Revisit-Jalen-Green-Dejounte-Murray-Trade-Talks",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 878
+   "chars": 878,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988512.384693
+   }
   },
   {
    "ts": 1796269063.5800836,
@@ -7434,7 +7440,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 186
+   "chars": 186,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988513.3097863
+   }
   },
   {
    "ts": 1796269868.6003206,
@@ -7466,7 +7478,13 @@
    "url": "https://sports.yahoo.com/nba/article/formerly-2-win-bucks-top-knicks-for-third-straight-after-beating-spurs-thunder-041006619.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 398
+   "chars": 398,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988513.9417267
+   }
   },
   {
    "ts": 1796272031.9178913,
@@ -7482,7 +7500,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 1423
+   "chars": 1423,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988514.4422624
+   }
   },
   {
    "ts": 1796272288.2883656,
@@ -7498,7 +7522,13 @@
    "url": "https://sports.yahoo.com/nba/articles/luka-doncics-triple-double-helps-035950304.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 312
+   "chars": 312,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988514.9307215
+   }
   },
   {
    "ts": 1796272304.9289646,
@@ -7514,7 +7544,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 501
+   "chars": 501,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988515.4625082
+   }
   },
   {
    "ts": 1796272361.6990426,
@@ -7531,7 +7567,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 968,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796988516.0562022
+   }
   },
   {
    "ts": 1796273516.549136,
@@ -7547,7 +7587,13 @@
    "url": "https://sports.yahoo.com/nba/articles/michael-porter-jr-mikel-brown-043019073.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 337
+   "chars": 337,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988516.5518544
+   }
   },
   {
    "ts": 1796274104.1832657,
@@ -7564,7 +7610,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1203,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796988517.049317
+   }
   },
   {
    "ts": 1796274671.588753,
@@ -7580,7 +7630,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 299
+   "chars": 299,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988517.6078444
+   }
   },
   {
    "ts": 1796274684.8715024,
@@ -7596,7 +7652,13 @@
    "url": "https://sports.yahoo.com/nba/article/formerly-2-win-bucks-top-knicks-for-third-straight-victory-after-beating-spurs-thunder-050515101.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 475
+   "chars": 475,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988518.089888
+   }
   },
   {
    "ts": 1796275282.9053166,
@@ -7612,7 +7674,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50672256/maxey-uses-dust-nuggets-gordon-key-blowout-win",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 464
+   "chars": 464,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988518.5948193
+   }
   },
   {
    "ts": 1796278308.9374535,
@@ -7644,7 +7712,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-mike-brown-flabbergasted-jalen-055113206.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 427
+   "chars": 427,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988519.107827
+   }
   },
   {
    "ts": 1796278884.9134881,
@@ -7660,7 +7734,13 @@
    "url": "https://basketball.realgm.com/wiretap/288421/Tyrese-Haliburton-Pacers-Taking-A-Phase-In-Approach-For-Return",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 644
+   "chars": 644,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988519.6127355
+   }
   },
   {
    "ts": 1796279486.907308,
@@ -7676,7 +7756,13 @@
    "url": "https://sports.yahoo.com/nba/articles/bucks-114-knicks-103-scenes-035947243.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 417
+   "chars": 417,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988520.1434226
+   }
   },
   {
    "ts": 1796280731.46259,
@@ -7692,7 +7778,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 400
+   "chars": 400,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988520.6928105
+   }
   },
   {
    "ts": 1796280743.9408877,
@@ -7708,7 +7800,13 @@
    "url": "https://basketball.realgm.com/wiretap/288378/NBA-Thanksgiving-Eve-Tripleheader-Averages-157M-Viewers-Down-25-perc-From-Last-Year",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 582
+   "chars": 582,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988521.18438
+   }
   },
   {
    "ts": 1796282489.8841505,
@@ -7724,7 +7822,13 @@
    "url": "https://basketball.realgm.com/wiretap/288432/Darko-Rajakovic-Fined-$25K-For-Criticizing-Officials",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 634
+   "chars": 634,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988521.759734
+   }
   },
   {
    "ts": 1796282505.2152016,
@@ -7740,7 +7844,13 @@
    "url": "https://basketball.realgm.com/wiretap/288433/Zach-LaVine-Out-2-More-Weeks-With-Knee-Injury",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 480
+   "chars": 480,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988522.2576504
+   }
   },
   {
    "ts": 1796282519.4412591,
@@ -7756,7 +7866,13 @@
    "url": "https://basketball.realgm.com/wiretap/288434/Jalen-Duren-Out-Another-Week-After-Spraining-Ankle-During-Rehab",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 439
+   "chars": 439,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988522.7628787
+   }
   },
   {
    "ts": 1796283087.638483,
@@ -7772,7 +7888,13 @@
    "url": "https://basketball.realgm.com/wiretap/288427/Jamal-Murray-Arrived-To-Camp-Extremely-Motivated-And-In-Shape",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 787
+   "chars": 787,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988523.2712398
+   }
   },
   {
    "ts": 1796283689.1094525,
@@ -7788,7 +7910,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-draws-first-071712097.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 470
+   "chars": 470,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988523.9616385
+   }
   },
   {
    "ts": 1796287293.7657804,
@@ -7804,7 +7932,13 @@
    "url": "https://sports.yahoo.com/nba/articles/bones-hyland-game-winner-bones-082947104.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 261
+   "chars": 261,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988524.460297
+   }
   },
   {
    "ts": 1796295744.587852,
@@ -7820,7 +7954,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 427
+   "chars": 427,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988524.9633243
+   }
   },
   {
    "ts": 1796299865.219399,
@@ -7836,7 +7976,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nurse-wins-seasons-1st-eastern-121123525.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 314
+   "chars": 314,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988525.4775813
+   }
   },
   {
    "ts": 1796302899.5208075,
@@ -7853,7 +7999,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1430,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796988525.980656
+   }
   },
   {
    "ts": 1796303619.3242626,
@@ -7869,7 +8019,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 316
+   "chars": 316,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988526.4834538
+   }
   },
   {
    "ts": 1796304094.7289052,
@@ -7885,7 +8041,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-draws-first-071712097.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 471
+   "chars": 471,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988526.9904766
+   }
   },
   {
    "ts": 1796304699.4039752,
@@ -7902,7 +8064,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 2121,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1796988527.4793777
+   }
   },
   {
    "ts": 1796306504.3327317,
@@ -7918,7 +8084,13 @@
    "url": "https://sports.yahoo.com/nba/articles/paul-george-temperature-check-joe-115200264.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 337
+   "chars": 337,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988528.0766397
+   }
   },
   {
    "ts": 1796307692.6211772,
@@ -7934,7 +8106,13 @@
    "url": "https://www.cbssports.com/nfl/news/mahomes-stafford-nfl-lebron-nba-miami-national-signing-day/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 525
+   "chars": 525,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988528.6222763
+   }
   },
   {
    "ts": 1796307712.306828,
@@ -7950,7 +8128,13 @@
    "url": "https://basketball.realgm.com/wiretap/288468/Suns-Not-Expected-To-Have-Interest-In-Anthony-Davis",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 585
+   "chars": 585,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988529.2424939
+   }
   },
   {
    "ts": 1796309489.154487,
@@ -7966,7 +8150,13 @@
    "url": "https://sports.yahoo.com/nba/articles/bucks-114-knicks-103-got-123543366.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 411
+   "chars": 411,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988529.7563026
+   }
   },
   {
    "ts": 1796316094.8381197,
@@ -8030,7 +8220,13 @@
    "url": "https://sports.yahoo.com/nba/article/will-suns-swap-of-jalen-green-for-dejounte-murray-change-anything-in-the-west-181615456.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 407
+   "chars": 407,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988530.4105227
+   }
   },
   {
    "ts": 1796325708.6109111,
@@ -8046,7 +8242,13 @@
    "url": "https://basketball.realgm.com/wiretap/288485/Blazers-Accuse-Portland-Of-Changing-Terms-In-Moda-Center-Arena-Deal",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 871
+   "chars": 871,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988530.8908594
+   }
   },
   {
    "ts": 1796325724.7442029,
@@ -8062,7 +8264,13 @@
    "url": "https://basketball.realgm.com/wiretap/288433/Zach-LaVine-Out-Two-More-Weeks-With-Knee-Injury",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 601
+   "chars": 601,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988531.420295
+   }
   },
   {
    "ts": 1796328116.4025223,
@@ -8094,7 +8302,13 @@
    "url": "https://sports.yahoo.com/nba/articles/sixers-present-future-great-hands-171814627.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 418
+   "chars": 418,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988531.8951132
+   }
   },
   {
    "ts": 1796329293.4434838,
@@ -8110,7 +8324,13 @@
    "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 940
+   "chars": 940,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988532.3453934
+   }
   },
   {
    "ts": 1796330545.79639,
@@ -8126,7 +8346,13 @@
    "url": "https://sports.yahoo.com/nba/articles/kings-coach-firing-highlights-warriors-201247602.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 412
+   "chars": 412,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988532.816749
+   }
   },
   {
    "ts": 1796332874.2617388,
@@ -8142,7 +8368,13 @@
    "url": "https://basketball.realgm.com/wiretap/288487/Kings-To-Shop-LaVine-Sabonis-Monk-As-Rebuild-Centers-On-Darius-Acuff-Jr",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 926
+   "chars": 926,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1796988533.2887099
+   }
   },
   {
    "ts": 1796332890.922963,
