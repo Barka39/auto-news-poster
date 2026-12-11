@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795619479.449232,
-   "fb_id": "736504959542737_122195501486935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "What does life after Kevin Durant look like for the Rockets?",
-   "url": "https://sports.yahoo.com/nba/articles/does-life-kevin-durant-look-123629736.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 382,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795752039.3394017
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796333142.556842
-   }
-  },
-  {
    "ts": 1795620081.0687428,
    "fb_id": "736504959542737_122195502020935957",
    "ig_id": "",
@@ -12483,6 +12455,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 462
+  },
+  {
+   "ts": 1797005504.5639856,
+   "fb_id": "122197892810935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Rock bottom for Cavaliers? Cleveland holds team meeting, will 'look at everything' after 50-point loss to Heat",
+   "url": "https://www.cbssports.com/nba/news/cavaliers-rock-bottom-team-meeting-james-harden-kenny-atkinson/",
+   "scheduled_for": 1797120000,
+   "slot": "2026-12-13 08:00",
+   "chars": 958
   }
  ]
 }
