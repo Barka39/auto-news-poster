@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795615444.961227,
-   "fb_id": "736504959542737_122195495864935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 175,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795752036.2165892
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796333139.488064
-   }
-  },
-  {
    "ts": 1795615883.5969555,
    "fb_id": "736504959542737_122195496554935957",
    "ig_id": "",
@@ -12333,6 +12305,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 600
+  },
+  {
+   "ts": 1796984482.31353,
+   "fb_id": "736504959542737_122197853060935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers ‘do enough to win’ in all-too-familiar collapse",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-enough-win-too-familiar-074937702.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 359
   }
  ]
 }
