@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795638376.5113006,
-   "fb_id": "736504959542737_122195533982935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 309,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795752043.3295214
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796333145.7647867
-   }
-  },
-  {
    "ts": 1795639873.819138,
    "fb_id": "122195536370935957",
    "ig_id": "",
@@ -12387,6 +12359,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 985
+  },
+  {
+   "ts": 1797020488.7562366,
+   "fb_id": "122197918748935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "NBA Lottery Reform Could Reshape Trade Deadline Sellers",
+   "url": "https://basketball.realgm.com/wiretap/288781/NBA-Lottery-Reform-Could-Reshape-Trade-Deadline-Sellers",
+   "scheduled_for": 1797148800,
+   "slot": "2026-12-13 16:00",
+   "chars": 812
   }
  ]
 }
