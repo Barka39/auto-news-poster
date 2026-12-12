@@ -7025,7 +7025,13 @@
    "url": "https://basketball.realgm.com/wiretap/288486/Kings-Plan-Extensive-Coaching-Search-Tom-Thibodeau-Considered-Top-Candidate",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 744
+   "chars": 744,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075989.3933337
+   }
   },
   {
    "ts": 1796334144.2495692,
@@ -7041,7 +7047,13 @@
    "url": "https://basketball.realgm.com/wiretap/288432/Darko-Rajakovic-Fined-$25K-For-Criticizing-Officials",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 676
+   "chars": 676,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075990.148109
+   }
   },
   {
    "ts": 1796342503.3386376,
@@ -7058,7 +7070,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1560,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797075990.888163
+   }
   },
   {
    "ts": 1796343138.3516412,
@@ -7090,7 +7106,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-remain-222634927.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 340
+   "chars": 340,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075991.5377605
+   }
   },
   {
    "ts": 1796348478.3952482,
@@ -7106,7 +7128,13 @@
    "url": "https://ikon.mn/opinion/3s3y",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 687
+   "chars": 687,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075992.1917756
+   }
   },
   {
    "ts": 1796351898.9875975,
@@ -7138,7 +7166,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 368
+   "chars": 368,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075992.8553445
+   }
   },
   {
    "ts": 1796353319.7490127,
@@ -7154,7 +7188,13 @@
    "url": "https://24tsag.mn/a/249646",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 602
+   "chars": 602,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075993.5394878
+   }
   },
   {
    "ts": 1796356285.53963,
@@ -7170,7 +7210,13 @@
    "url": "https://basketball.realgm.com/wiretap/288489/Caitlin-Clark-Earned-$19M-From-Endorsements-In-2026-$579K-From-WNBA",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 638
+   "chars": 638,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075994.2568638
+   }
   },
   {
    "ts": 1796360709.319083,
@@ -7187,7 +7233,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1123,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797075994.8446226
+   }
   },
   {
    "ts": 1796360759.550488,
@@ -7204,7 +7254,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1189,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797075995.483516
+   }
   },
   {
    "ts": 1796362764.455654,
@@ -7220,7 +7274,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 1139
+   "chars": 1139,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075996.2062423
+   }
   },
   {
    "ts": 1796364096.4575682,
@@ -7236,7 +7296,13 @@
    "url": "https://sports.yahoo.com/nba/articles/2014-15-nets-somehow-still-013600869.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 511
+   "chars": 511,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075996.919266
+   }
   },
   {
    "ts": 1796364722.7058864,
@@ -7252,7 +7318,13 @@
    "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 772
+   "chars": 772,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075997.5966556
+   }
   },
   {
    "ts": 1796365299.3153088,
@@ -7268,7 +7340,13 @@
    "url": "https://basketball.realgm.com/wiretap/288490/Klay-Thompson-Passes-Ray-Allen-In-Career-3s-Moves-Into-Third-Place-All-Time",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 725
+   "chars": 725,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075998.2546787
+   }
   },
   {
    "ts": 1796373087.5491042,
@@ -7284,7 +7362,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-3-point-defense-gone-011932512.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 281
+   "chars": 281,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075999.076794
+   }
   },
   {
    "ts": 1796373101.3695176,
@@ -7300,7 +7384,13 @@
    "url": "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-square-off-033837224.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 218
+   "chars": 218,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797075999.7287588
+   }
   },
   {
    "ts": 1796373115.3465486,
@@ -7316,7 +7406,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-trying-break-inexplicable-funk-011038558.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 305
+   "chars": 305,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076000.411144
+   }
   },
   {
    "ts": 1796379685.5416996,
@@ -7332,7 +7428,13 @@
    "url": "https://sports.yahoo.com/nba/articles/why-many-people-celebrating-struggles-100043917.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 312
+   "chars": 312,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076001.0541534
+   }
   },
   {
    "ts": 1796384480.2030835,
@@ -7348,7 +7450,13 @@
    "url": "https://sports.yahoo.com/nba/articles/recap-wizards-lose-heat-125-031953199.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 271
+   "chars": 271,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076001.6990037
+   }
   },
   {
    "ts": 1796386279.5731785,
@@ -7364,7 +7472,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 362
+   "chars": 362,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076002.3723557
+   }
   },
   {
    "ts": 1796386877.591936,
@@ -7380,7 +7494,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 388
+   "chars": 388,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076003.07961
+   }
   },
   {
    "ts": 1796387487.0520768,
@@ -7396,7 +7516,13 @@
    "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 279
+   "chars": 279,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076003.7618816
+   }
   },
   {
    "ts": 1796389303.286065,
@@ -7413,7 +7539,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1270,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797076004.3563344
+   }
   },
   {
    "ts": 1796390493.7485821,
@@ -7429,7 +7559,13 @@
    "url": "https://basketball.realgm.com/wiretap/288493/Nuggets-Say-Nikola-Jokic-Extension-Is-No-Brainer-League-Monitoring-For-Possible-Shift",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 727
+   "chars": 727,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076005.1531389
+   }
   },
   {
    "ts": 1796391125.086235,
@@ -7446,7 +7582,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 2070,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797076005.9435399
+   }
   },
   {
    "ts": 1796394100.3618724,
@@ -7462,7 +7602,13 @@
    "url": "https://sports.yahoo.com/nba/articles/sixers-face-hawks-nba-cup-120000162.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 224
+   "chars": 224,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076006.6610246
+   }
   },
   {
    "ts": 1796397689.2809522,
@@ -7478,7 +7624,13 @@
    "url": "https://basketball.realgm.com/wiretap/288494/Jalen-Brunson-We-Havent-Been-The-Team-We-Know-We-Could-Be",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 867
+   "chars": 867,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076007.3069017
+   }
   },
   {
    "ts": 1796397707.9710767,
@@ -7494,7 +7646,13 @@
    "url": "https://basketball.realgm.com/wiretap/288495/Pelicans-Not-Looking-At-Roster-Teardown",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 845
+   "chars": 845,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076008.00004
+   }
   },
   {
    "ts": 1796401298.699158,
@@ -7558,7 +7716,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 364
+   "chars": 364,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076008.679896
+   }
   },
   {
    "ts": 1796406676.214848,
@@ -7574,7 +7738,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ll-tell-153500526.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 381
+   "chars": 381,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076009.35708
+   }
   },
   {
    "ts": 1796407886.712457,
@@ -7590,7 +7760,13 @@
    "url": "https://sports.yahoo.com/nba/articles/defense-only-thing-matters-cavs-175327246.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 401
+   "chars": 401,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076010.0502255
+   }
   },
   {
    "ts": 1796408541.4735372,
@@ -7606,7 +7782,13 @@
    "url": "https://basketball.realgm.com/wiretap/288499/Kevin-Love-Calls-Himself-Semi-Retired-Describes-Free-Agency-As-Humbling-Holding-Pattern",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 677
+   "chars": 677,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076010.7208095
+   }
   },
   {
    "ts": 1796409091.4480665,
@@ -7622,7 +7804,13 @@
    "url": "https://sports.yahoo.com/nba/articles/deandre-ayton-struggles-becoming-impossible-161500029.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 565
+   "chars": 565,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076011.3847551
+   }
   },
   {
    "ts": 1796413868.9248192,
@@ -7638,7 +7826,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 209
+   "chars": 209,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076012.023153
+   }
   },
   {
    "ts": 1796421682.7636318,
@@ -7670,7 +7864,13 @@
    "url": "https://basketball.realgm.com/wiretap/288502/Walmart-Heiress-Nancy-Walton-Laurie-Expected-To-Win-Las-Vegas-NBA-Expansion-Team",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 737
+   "chars": 737,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076012.6853616
+   }
   },
   {
    "ts": 1796424125.9139733,
@@ -7686,7 +7886,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 266
+   "chars": 266,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076013.3264143
+   }
   },
   {
    "ts": 1796426468.3393047,
@@ -7718,7 +7924,13 @@
    "url": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 584
+   "chars": 584,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076013.9721847
+   }
   },
   {
    "ts": 1796428267.6516507,
@@ -7734,7 +7946,13 @@
    "url": "https://sports.yahoo.com/nba/articles/credits-planes-trains-automobiles-211908895.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 325
+   "chars": 325,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076014.7420495
+   }
   },
   {
    "ts": 1796428281.6508257,
@@ -7750,7 +7968,13 @@
    "url": "https://sports.yahoo.com/nba/articles/phoenix-biggest-problem-isn-t-210000705.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 263
+   "chars": 263,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797076015.516941
+   }
   },
   {
    "ts": 1796428894.6071618,
@@ -7767,7 +7991,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1902,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797076016.0809014
+   }
   },
   {
    "ts": 1796429489.6980474,
