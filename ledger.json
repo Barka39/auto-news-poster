@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795789277.5609865,
-   "fb_id": "736504959542737_122195755508935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "De'Aaron Fox, Dylan Harper Upgraded To Questionable For Friday's Game Against Lakers",
-   "url": "https://basketball.realgm.com/wiretap/288258/DeAaron-Fox-Dylan-Harper-Upgraded-To-Questionable-For-Fridays-Game-Against-Lakers",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 539,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795920916.3470254
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796441354.070424
-   }
-  },
-  {
    "ts": 1795789813.9897115,
    "fb_id": "736504959542737_122195756258935957",
    "ig_id": "",
@@ -12170,6 +12142,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 732
+  },
+  {
+   "ts": 1797105706.2113008,
+   "fb_id": "122198060630935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Kyrie Irving suffers fractured thumb, but Mavericks get good news",
+   "url": "https://sports.yahoo.com/nba/articles/kyrie-irving-suffers-fractured-thumb-194020356.html",
+   "scheduled_for": 1797235200,
+   "slot": "2026-12-14 16:00",
+   "chars": 340
   }
  ]
 }
