@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795764684.2111714,
-   "fb_id": "736504959542737_122195713658935957",
-   "ig_id": "",
-   "kind": "mn",
-   "card": "news",
-   "video": false,
-   "score": 10,
-   "category": "mn_basketball",
-   "source": "ikon.mn",
-   "title": "ФОТО: Шинэхэн гавьяатаар удирдуулсан Монголын шигшээ баг Индонезыг 72:64-өөр буулгаж авлаа",
-   "url": "https://ikon.mn/n/3ryr",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 748,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795920914.7848735
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381919.047444
-   }
-  },
-  {
    "ts": 1795777887.8472767,
    "fb_id": "736504959542737_122195731208935957",
    "ig_id": "",
@@ -12224,6 +12196,22 @@
    "scheduled_for": 1797206400,
    "slot": "2026-12-14 08:00",
    "chars": 910
+  },
+  {
+   "ts": 1797094891.5351093,
+   "fb_id": "122198039402935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Baylor Scheierman points to Hinkle Fieldhouse after Cup breakout: ‘It was good to me’",
+   "url": "https://sports.yahoo.com/nba/articles/baylor-scheierman-points-hinkle-fieldhouse-145143499.html",
+   "scheduled_for": 1797217200,
+   "slot": "2026-12-14 11:00",
+   "chars": 322
   }
  ]
 }
