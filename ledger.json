@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795699895.799316,
-   "fb_id": "828746100324372_122156007663084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Цахилгаан соронзон хорио — Төгсгөл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1975,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1795837697.2711134
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796333154.3194873
-   }
-  },
-  {
    "ts": 1795700574.61247,
    "fb_id": "736504959542737_122195622284935957",
    "ig_id": "",
@@ -12160,6 +12135,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 569
+  },
+  {
+   "ts": 1797042098.3343248,
+   "fb_id": "736504959542737_122197951730935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+   "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 481
   }
  ]
 }
