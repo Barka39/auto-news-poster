@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795792874.2550297,
-   "fb_id": "736504959542737_122195760470935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Canada, Australia Qualify For 2027 FIBA World Cup",
-   "url": "https://basketball.realgm.com/wiretap/288261/Canada-Australia-Qualify-For-2027-FIBA-World-Cup",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 786,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795920917.5440066
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796441355.4996872
-   }
-  },
-  {
-   "ts": 1795792886.8992543,
-   "fb_id": "736504959542737_122195760554935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Jabari Parker Set To Sign With Shenzhen In China",
-   "url": "https://basketball.realgm.com/wiretap/288260/Jabari-Parker-Set-To-Sign-With-Shenzhen-In-China",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 529,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795920917.8379934
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796441355.932043
-   }
-  },
-  {
    "ts": 1795794671.2412384,
    "fb_id": "736504959542737_122195763416935957",
    "ig_id": "",
@@ -12134,6 +12078,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 405
+  },
+  {
+   "ts": 1797114077.6210403,
+   "fb_id": "736504959542737_122198074346935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Kyrie Irving To Play Through Fractured Left Thumb",
+   "url": "https://basketball.realgm.com/wiretap/288794/Kyrie-Irving-To-Play-Through-Fractured-Left-Thumb",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 465
+  },
+  {
+   "ts": 1797114091.4809816,
+   "fb_id": "736504959542737_122198074430935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Jayson Tatum, Victor Wembanyama Headline NBA Cup All-Tournament Team",
+   "url": "https://basketball.realgm.com/wiretap/288795/Jayson-Tatum-Victor-Wembanyama-Headline-NBA-Cup-All-Tournament-Team",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 624
   }
  ]
 }
