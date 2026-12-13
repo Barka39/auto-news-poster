@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795809144.3904426,
-   "fb_id": "736504959542737_122195787914935957",
-   "ig_id": "",
-   "kind": "digest",
-   "card": "",
-   "video": false,
-   "score": 0,
-   "category": "",
-   "source": "",
-   "title": "",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 142,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1795920919.2476633
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796441357.3023934
-   }
-  },
-  {
    "ts": 1795809690.1131628,
    "fb_id": "122195788808935957",
    "ig_id": "",
@@ -12087,6 +12059,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 626
+  },
+  {
+   "ts": 1797121274.0834405,
+   "fb_id": "736504959542737_122198084210935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Tobias Harris Set For Spurs Debut On Sunday",
+   "url": "https://basketball.realgm.com/wiretap/288797/Tobias-Harris-Set-For-Spurs-Debut-On-Sunday",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 536
   }
  ]
 }
