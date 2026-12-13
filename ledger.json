@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795843280.369923,
-   "fb_id": "736504959542737_122195841722935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Who’s got Cup fever?! Sixers dominate Pacers, win Group B, advance to knockout stage",
-   "url": "https://sports.yahoo.com/nba/articles/got-cup-fever-sixers-dominate-025937720.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 379,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796008548.5627487
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526387.1259866
-   }
-  },
-  {
-   "ts": 1795843888.6663063,
-   "fb_id": "736504959542737_122195842970935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 10.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
-   "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 301,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796008548.826705
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526387.709489
-   }
-  },
-  {
    "ts": 1795843903.32924,
    "fb_id": "736504959542737_122195843096935957",
    "ig_id": "",
@@ -12164,6 +12108,38 @@
    "scheduled_for": 1797310800,
    "slot": "2026-12-15 13:00",
    "chars": 249
+  },
+  {
+   "ts": 1797200475.0614407,
+   "fb_id": "122198234054935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "De'Aaron Fox To Miss Several Weeks Due To Right Hamstring Strain",
+   "url": "https://basketball.realgm.com/wiretap/288803/DeAaron-Fox-To-Miss-Several-Weeks-Due-To-Right-Hamstring-Strain",
+   "scheduled_for": 1797321600,
+   "slot": "2026-12-15 16:00",
+   "chars": 585
+  },
+  {
+   "ts": 1797200488.7786248,
+   "fb_id": "736504959542737_122198234114935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers star brings up girlfriend after fan’s bizarre pregnancy request",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-star-brings-girlfriend-fan-220140646.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 414
   }
  ]
 }
