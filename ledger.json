@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795959084.136893,
-   "fb_id": "736504959542737_122196026534935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "It’s a process, it’s a process, it’s a process",
-   "url": "https://sports.yahoo.com/nba/articles/process-process-process-110000544.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 399,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796121218.9018428
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613154.4376829
-   }
-  },
-  {
    "ts": 1795959139.8348043,
    "fb_id": "828746100324372_122156348229084055",
    "ig_id": "",
@@ -12299,6 +12271,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 372
+  },
+  {
+   "ts": 1797283310.3446825,
+   "fb_id": "736504959542737_122198354624935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN NBA",
+   "title": "Sources: 76ers' Brown targeting Thursday vs. Mavs for return",
+   "url": "https://www.espn.com/nba/story/_/id/50783027/sources76ers-brown-targeting-thursday-vs-mavs-return",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 236
   }
  ]
 }
