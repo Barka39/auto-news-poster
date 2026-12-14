@@ -8292,7 +8292,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1215,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242971.4753592
+   }
   },
   {
    "ts": 1796712082.6554115,
@@ -8308,7 +8312,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 363
+   "chars": 363,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242971.868063
+   }
   },
   {
    "ts": 1796714483.5402362,
@@ -8324,7 +8334,13 @@
    "url": "https://basketball.realgm.com/wiretap/288642/Steve-Kerr-Calls-Steph-Curry-A-National-Treasure-After-Scoring-47-Points-In-Return",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 698
+   "chars": 698,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242972.2495017
+   }
   },
   {
    "ts": 1796715127.224446,
@@ -8340,7 +8356,13 @@
    "url": "https://basketball.realgm.com/wiretap/288644/Dereck-Lively-II-Making-Progress-In-Practice-Will-Be-Re-Evaluated-In-2-Weeks",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 426
+   "chars": 426,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242972.58975
+   }
   },
   {
    "ts": 1796715140.7107055,
@@ -8356,7 +8378,13 @@
    "url": "https://basketball.realgm.com/wiretap/288645/Lu-Dort-Diagnosed-With-AC-Joint-Sprain-Will-Be-Re-Evaluated-In-7-10-Days",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 286
+   "chars": 286,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242972.942913
+   }
   },
   {
    "ts": 1796717499.2133071,
@@ -8372,7 +8400,13 @@
    "url": "https://sports.yahoo.com/nba/articles/trump-given-nba-championship-ring-075448605.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 301
+   "chars": 301,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242973.2836416
+   }
   },
   {
    "ts": 1796727085.0569692,
@@ -8388,7 +8422,13 @@
    "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 463
+   "chars": 463,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242973.6278915
+   }
   },
   {
    "ts": 1796731881.506846,
@@ -8404,7 +8444,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 311
+   "chars": 311,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242973.9701355
+   }
   },
   {
    "ts": 1796734914.5214965,
@@ -8421,7 +8467,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1507,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242974.3032308
+   }
   },
   {
    "ts": 1796735479.8519852,
@@ -8437,7 +8487,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 504
+   "chars": 504,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242974.6504426
+   }
   },
   {
    "ts": 1796736711.746381,
@@ -8454,7 +8510,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1773,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242975.0333555
+   }
   },
   {
    "ts": 1796741612.853869,
@@ -8470,7 +8530,13 @@
    "url": "https://basketball.realgm.com/wiretap/288647/Pelicans-Entertaining-Offers-For-Trey-Murphy-Herb-Jones-Bennedict-Mathurin-Jordan-Poole",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 702
+   "chars": 702,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242975.4140723
+   }
   },
   {
    "ts": 1796746480.0924761,
@@ -8518,7 +8584,13 @@
    "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 453
+   "chars": 453,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242975.7744515
+   }
   },
   {
    "ts": 1796749872.3458636,
@@ -8550,7 +8622,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 589
+   "chars": 589,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242976.1274564
+   }
   },
   {
    "ts": 1796752534.6368887,
@@ -8566,7 +8644,13 @@
    "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-news-ahead-154433951.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 380
+   "chars": 380,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242976.5187547
+   }
   },
   {
    "ts": 1796753642.9666584,
@@ -8582,7 +8666,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 460
+   "chars": 460,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242976.8641176
+   }
   },
   {
    "ts": 1796755288.4053504,
@@ -8598,7 +8688,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 285
+   "chars": 285,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242977.2312655
+   }
   },
   {
    "ts": 1796757700.4745765,
@@ -8614,7 +8710,13 @@
    "url": "https://sports.yahoo.com/nba/articles/dejounte-murray-fit-goes-beyond-170000987.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 242
+   "chars": 242,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242977.5972123
+   }
   },
   {
    "ts": 1796760680.5160248,
@@ -8646,7 +8748,13 @@
    "url": "https://basketball.realgm.com/wiretap/288658/Georgia-Lands-AJ-Williams-Highest-Ranked-Recruit-Since-Anthony-Edwards",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 771
+   "chars": 771,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242977.9563951
+   }
   },
   {
    "ts": 1796764880.6962717,
@@ -8662,7 +8770,13 @@
    "url": "https://basketball.realgm.com/wiretap/288659/Becky-Bonner-Leaving-Magic-To-Become-Indiana-Fever-General-Manager",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 630
+   "chars": 630,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242978.3404982
+   }
   },
   {
    "ts": 1796767887.574583,
@@ -8678,7 +8792,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-injury-updates-key-players-215028816.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 259
+   "chars": 259,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242979.7562838
+   }
   },
   {
    "ts": 1796768269.6939,
@@ -8694,7 +8814,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 479
+   "chars": 479,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242980.199103
+   }
   },
   {
    "ts": 1796769094.9333851,
@@ -8710,7 +8836,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-coach-dishes-whether-ownership-221615934.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 467
+   "chars": 467,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242980.547266
+   }
   },
   {
    "ts": 1796770899.969851,
@@ -8742,7 +8874,13 @@
    "url": "https://sports.yahoo.com/sports-business/articles/jj-redick-comments-bob-iger-231913857.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 475
+   "chars": 475,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242980.9256184
+   }
   },
   {
    "ts": 1796774500.0441751,
@@ -8759,7 +8897,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1689,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242981.3058658
+   }
   },
   {
    "ts": 1796775672.3349621,
@@ -8775,7 +8917,13 @@
    "url": "https://sports.yahoo.com/nba/articles/steph-curry-glorious-return-made-235941328.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 306
+   "chars": 306,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242981.6731489
+   }
   },
   {
    "ts": 1796776879.1277957,
@@ -8791,7 +8939,13 @@
    "url": "https://sports.yahoo.com/nba/articles/spurs-young-core-looking-scarier-223429309.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 382
+   "chars": 382,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242982.10269
+   }
   },
   {
    "ts": 1796777473.298143,
@@ -8807,7 +8961,13 @@
    "url": "https://sports.yahoo.com/sports-business/articles/continuance-issued-jeanie-buss-lawsuit-003130136.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 299
+   "chars": 299,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242982.4777758
+   }
   },
   {
    "ts": 1796779893.485957,
@@ -8839,7 +8999,13 @@
    "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 333
+   "chars": 333,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242982.8353465
+   }
   },
   {
    "ts": 1796781084.716951,
@@ -8855,7 +9021,13 @@
    "url": "https://sports.yahoo.com/nba/articles/mean-one-mr-dolan-230120032.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 434
+   "chars": 434,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242983.195697
+   }
   },
   {
    "ts": 1796782280.8073285,
@@ -8871,7 +9043,13 @@
    "url": "https://sports.yahoo.com/nba/articles/og-anunoby-likely-return-gives-014346381.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 278
+   "chars": 278,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242983.5601523
+   }
   },
   {
    "ts": 1796785310.4870048,
@@ -8887,7 +9065,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-tatums-024622461.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 370
+   "chars": 370,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242983.8992343
+   }
   },
   {
    "ts": 1796786475.8770423,
@@ -8903,7 +9087,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 319
+   "chars": 319,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242984.2700627
+   }
   },
   {
    "ts": 1796789475.7524562,
@@ -8919,7 +9109,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 240
+   "chars": 240,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242984.6418903
+   }
   },
   {
    "ts": 1796790722.7589104,
@@ -8936,7 +9132,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 935,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242985.0259392
+   }
   },
   {
    "ts": 1796792486.7559996,
@@ -8953,7 +9153,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1196,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242985.3847098
+   }
   },
   {
    "ts": 1796793070.913939,
@@ -8969,7 +9173,13 @@
    "url": "https://sports.yahoo.com/nba/articles/espn-exec-believes-inside-nba-045035199.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 306
+   "chars": 306,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242985.734263
+   }
   },
   {
    "ts": 1796811502.5375252,
@@ -8985,7 +9195,13 @@
    "url": "https://sports.yahoo.com/nba/articles/spurs-fend-off-feisty-grizzlies-080000254.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 352
+   "chars": 352,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242986.0988145
+   }
   },
   {
    "ts": 1796818285.1567943,
@@ -9001,7 +9217,13 @@
    "url": "https://sports.yahoo.com/nba/articles/spurs-grizzlies-game-delayed-fan-034127122.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 289
+   "chars": 289,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242986.4749146
+   }
   },
   {
    "ts": 1796821318.94847,
@@ -9018,7 +9240,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1469,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242986.8112206
+   }
   },
   {
    "ts": 1796823197.3291898,
