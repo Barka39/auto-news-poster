@@ -7111,6 +7111,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797154303.8219018
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797242111.516293
    }
   },
   {
@@ -7133,6 +7137,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154304.4567714
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242111.973093
    }
   },
   {
@@ -7154,6 +7164,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797154305.1629076
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797242112.4991522
    }
   },
   {
@@ -7176,6 +7190,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154305.775594
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242112.8790708
    }
   },
   {
@@ -7198,6 +7218,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154306.386913
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242113.2731664
    }
   },
   {
@@ -7268,6 +7294,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154306.950073
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242113.6554754
    }
   },
   {
@@ -7290,6 +7322,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154307.5425677
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242114.075115
    }
   },
   {
@@ -7312,6 +7350,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154308.2399516
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242114.451495
    }
   },
   {
@@ -7334,6 +7378,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154308.9375575
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242114.8220541
    }
   },
   {
@@ -7387,6 +7437,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797154309.5612493
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797242115.163237
    }
   },
   {
@@ -7409,6 +7463,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154310.264917
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242115.5494397
    }
   },
   {
@@ -7479,6 +7539,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154310.8882582
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242115.9294634
    }
   },
   {
@@ -7501,6 +7567,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154311.5880897
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242116.2973394
    }
   },
   {
@@ -7523,6 +7595,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154312.2035189
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242116.6939507
    }
   },
   {
@@ -7545,6 +7623,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154312.8439536
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242117.096773
    }
   },
   {
@@ -7567,6 +7651,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797154313.4603908
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242117.480082
    }
   },
   {
@@ -7583,7 +7673,13 @@
    "url": "https://basketball.realgm.com/wiretap/288594/Sixers-Keeping-Tabs-On-Kevin-Love",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 440
+   "chars": 440,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242117.8734176
+   }
   },
   {
    "ts": 1796617895.698813,
@@ -7599,7 +7695,13 @@
    "url": "https://basketball.realgm.com/wiretap/288591/Bennedict-Mathurin-Expected-To-Emerge-As-Trade-Candidate-",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 461
+   "chars": 461,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242118.3220978
+   }
   },
   {
    "ts": 1796617914.065925,
@@ -7616,7 +7718,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1120,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797242118.9099097
+   }
   },
   {
    "ts": 1796619688.747281,
@@ -7633,7 +7739,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1169,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797242119.244488
+   }
   },
   {
    "ts": 1796620881.995505,
@@ -7649,7 +7759,13 @@
    "url": "https://sports.yahoo.com/nba/articles/cavs-still-support-kenny-atkinson-034553389.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 609
+   "chars": 609,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242119.6307127
+   }
   },
   {
    "ts": 1796622683.6067739,
@@ -7665,7 +7781,13 @@
    "url": "https://sports.yahoo.com/nba/articles/where-could-d-angelo-russell-053435782.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 385
+   "chars": 385,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242120.1099527
+   }
   },
   {
    "ts": 1796645486.8613424,
@@ -7681,7 +7803,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 425
+   "chars": 425,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242120.4986203
+   }
   },
   {
    "ts": 1796648520.9489958,
@@ -7698,7 +7826,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1207,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242120.831839
+   }
   },
   {
    "ts": 1796649094.0795093,
@@ -7714,7 +7846,13 @@
    "url": "https://sports.yahoo.com/nba/articles/michael-jordan-donates-20-million-130151493.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 377
+   "chars": 377,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242121.2155445
+   }
   },
   {
    "ts": 1796649734.2028763,
@@ -7730,7 +7868,13 @@
    "url": "https://basketball.realgm.com/wiretap/288618/NBA-Turns-To-Individual-EuroLeague-Clubs-After-Rejecting-Counteroffer",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 799
+   "chars": 799,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242121.6170752
+   }
   },
   {
    "ts": 1796650343.3468914,
@@ -7747,7 +7891,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 2250,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242122.08589
+   }
   },
   {
    "ts": 1796652691.5860603,
@@ -7763,7 +7911,13 @@
    "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-news-injury-140000483.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 236
+   "chars": 236,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242122.4644074
+   }
   },
   {
    "ts": 1796663186.536487,
@@ -7827,7 +7981,13 @@
    "url": "https://sports.yahoo.com/nba/articles/fan-hospitalized-falling-lower-section-185700620.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 333
+   "chars": 333,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242122.9409256
+   }
   },
   {
    "ts": 1796674278.138421,
@@ -7859,7 +8019,13 @@
    "url": "https://basketball.realgm.com/wiretap/288637/Franz-Wagner-Alperen-Sengun-Named-NBAs-Players-Of-Week-7",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 574
+   "chars": 574,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242123.3365643
+   }
   },
   {
    "ts": 1796686885.8779132,
@@ -7892,7 +8058,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1849,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242123.672529
+   }
   },
   {
    "ts": 1796689531.732489,
@@ -7908,7 +8078,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 215
+   "chars": 215,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242124.0844684
+   }
   },
   {
    "ts": 1796689901.748039,
@@ -7924,7 +8100,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 463
+   "chars": 463,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242124.4913146
+   }
   },
   {
    "ts": 1796689914.6996603,
@@ -7940,7 +8122,13 @@
    "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-star-000501130.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 400
+   "chars": 400,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242124.8847709
+   }
   },
   {
    "ts": 1796690479.5386667,
@@ -7956,7 +8144,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 312
+   "chars": 312,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242125.3215573
+   }
   },
   {
    "ts": 1796692913.9046197,
@@ -7972,7 +8166,13 @@
    "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-injury-warriors-011146894.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 370
+   "chars": 370,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242125.7140522
+   }
   },
   {
    "ts": 1796694672.33765,
@@ -8004,7 +8204,13 @@
    "url": "https://basketball.realgm.com/wiretap/288640/Michael-Jordan-Donates-$20M-To-Support-Former-NBA-ABA-Players",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 891
+   "chars": 891,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242126.0990782
+   }
   },
   {
    "ts": 1796701274.1126933,
@@ -8020,7 +8226,13 @@
    "url": "https://sports.yahoo.com/sports-business/articles/buss-family-drama-nears-stunning-033209578.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 424
+   "chars": 424,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242126.5621822
+   }
   },
   {
    "ts": 1796703013.017716,
@@ -8036,7 +8248,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 365
+   "chars": 365,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797242126.9449844
+   }
   },
   {
    "ts": 1796704334.3649914,
@@ -8053,7 +8271,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1096,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797242127.2819958
+   }
   },
   {
    "ts": 1796706100.9793866,
