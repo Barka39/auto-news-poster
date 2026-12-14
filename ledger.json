@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795875089.5005598,
-   "fb_id": "736504959542737_122195894720935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Observations after Sixers smoke Pacers, advance to NBA Cup quarterfinals",
-   "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 339,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796008551.339281
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526391.5203338
-   }
-  },
-  {
    "ts": 1795875706.126622,
    "fb_id": "736504959542737_122195895992935957",
    "ig_id": "",
@@ -12051,6 +12023,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 280
+  },
+  {
+   "ts": 1797214890.8065934,
+   "fb_id": "736504959542737_122198253896935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 10.0,
+   "category": "mn_basketball",
+   "source": "ikon.mn",
+   "title": "БӨРТЭ ЧОНО 2026: Шилдгийн шилдэг тамирчнаар Л.Энхрийлэн тодорлоо",
+   "url": "https://ikon.mn/n/3sar",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 562
   }
  ]
 }
