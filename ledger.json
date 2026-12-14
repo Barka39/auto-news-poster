@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795963877.6098993,
-   "fb_id": "736504959542737_122196035444935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "CBS Sports NBA",
-   "title": "Wizards coaching candidates: Where Washington could turn next after firing Brian Keefe",
-   "url": "https://www.cbssports.com/nba/news/wizards-coaching-candidates-brian-keefe-fired/",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 743,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796121220.1169481
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613155.8112452
-   }
-  },
-  {
    "ts": 1795967478.8895102,
    "fb_id": "736504959542737_122196040346935957",
    "ig_id": "",
@@ -12254,6 +12226,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 378
+  },
+  {
+   "ts": 1797286883.2853587,
+   "fb_id": "736504959542737_122198366486935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "PGA Tour cards, Masters invites earned; LeBron James nabs first hole-in-one; notable hosts going away in 2028?",
+   "url": "https://www.cbssports.com/golf/news/pga-tour-cards-masters-invites-lebron-james-hole-in-one/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 721
   }
  ]
 }
