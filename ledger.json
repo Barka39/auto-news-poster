@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795987885.4227824,
-   "fb_id": "736504959542737_122196092330935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Dwight Howard reveals his biggest regret about his year with Kobe Bryant’s Lakers",
-   "url": "https://sports.yahoo.com/nba/articles/dwight-howard-reveals-biggest-regret-212045122.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 484,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381921.8209217
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613157.5904024
-   }
-  },
-  {
    "ts": 1795989691.0645092,
    "fb_id": "736504959542737_122196094994935957",
    "ig_id": "",
@@ -12195,6 +12167,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 182
+  },
+  {
+   "ts": 1797293493.3385916,
+   "fb_id": "736504959542737_122198378336935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Spurs will get glimpse at future with Dylan Harper, Stephon Castle as they navigate life without De'Aaron Fox",
+   "url": "https://www.cbssports.com/nba/news/spurs-future-dylan-harper-stephon-castle-life-without-deaaron-fox/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 765
   }
  ]
 }
