@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796013127.34031,
-   "fb_id": "828746100324372_122156402739084055",
-   "ig_id": "",
-   "kind": "page_confession",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хуримын бөгжний сүүдэр доорх тэмүүлэл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1223,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796381931.4327362
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796714948.4526136
-   }
-  },
-  {
    "ts": 1796014902.298033,
    "fb_id": "736504959542737_122196133850935957",
    "ig_id": "",
@@ -12020,6 +11995,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 311
+  },
+  {
+   "ts": 1797314500.4078214,
+   "fb_id": "736504959542737_122198407676935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Anthony Davis trolled by Celtics announcers over injury history",
+   "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trolled-celtics-announcers-054234203.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 410
   }
  ]
 }
