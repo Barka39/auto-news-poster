@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796083383.4304264,
-   "fb_id": "846498595210295_122153497689086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.12.01",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1543,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796526397.1353152
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796714957.375503
-   }
-  },
-  {
    "ts": 1796084485.02836,
    "fb_id": "736504959542737_122196249344935957",
    "ig_id": "",
@@ -11898,6 +11873,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 645
+  },
+  {
+   "ts": 1797362500.939877,
+   "fb_id": "736504959542737_122198472290935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Devin Booker made history while everyone else made mock trades",
+   "url": "https://sports.yahoo.com/nba/articles/devin-booker-made-history-while-170000743.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 340
   }
  ]
 }
