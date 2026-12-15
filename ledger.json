@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796011289.2584183,
-   "fb_id": "736504959542737_122196128438935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Scottie Barnes is Batman, puts Joker away as Raptors crush Nuggets at home",
-   "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 302,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381930.183951
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796714947.9311
-   }
-  },
-  {
    "ts": 1796012474.2519686,
    "fb_id": "736504959542737_122196130406935957",
    "ig_id": "",
@@ -12043,6 +12015,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 339
+  },
+  {
+   "ts": 1797310919.152992,
+   "fb_id": "846498595210295_122154902781086375",
+   "ig_id": "",
+   "kind": "page_spirit",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Сарны хэмнэлээр амьдралаа төлөвлөхүй",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1278,
+   "page": "suns"
   }
  ]
 }
