@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796019685.7190483,
-   "fb_id": "736504959542737_122196139562935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Kings Believed To Be Willing To Trade Zach LaVine",
-   "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 656,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381933.7675009
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796714949.5530467
-   }
-  },
-  {
    "ts": 1796019698.8909733,
    "fb_id": "736504959542737_122196139652935957",
    "ig_id": "",
@@ -11978,6 +11950,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 280
+  },
+  {
+   "ts": 1797318104.4001353,
+   "fb_id": "736504959542737_122198411798935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Knicks bench Andre Drummond for James Wiseman — and it pays off immediately",
+   "url": "https://sports.yahoo.com/nba/articles/knicks-bench-andre-drummond-james-064405369.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 218
   }
  ]
 }
