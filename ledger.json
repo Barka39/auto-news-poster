@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795996893.8420727,
-   "fb_id": "846498595210295_122153408121086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.11.30",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1647,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796381924.7474766
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796613159.4063878
-   }
-  },
-  {
    "ts": 1795997495.6037579,
    "fb_id": "736504959542737_122196103574935957",
    "ig_id": "",
@@ -12135,6 +12110,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 289
+  },
+  {
+   "ts": 1797301892.8323522,
+   "fb_id": "736504959542737_122198392172935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Celtics roll out new-look starting lineup against Wizards",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-roll-look-starting-lineup-001117690.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 210
   }
  ]
 }
