@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796084485.02836,
-   "fb_id": "736504959542737_122196249344935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "LeBron, Embiid not listed on injury report as Sixers kick off Memphis-Denver back-to-back",
-   "url": "https://sports.yahoo.com/nba/articles/lebron-embiid-not-listed-injury-220409232.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 373,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526397.4885745
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796714957.667096
-   }
-  },
-  {
    "ts": 1796084499.2002804,
    "fb_id": "736504959542737_122196249470935957",
    "ig_id": "",
@@ -11889,6 +11861,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 340
+  },
+  {
+   "ts": 1797363092.221394,
+   "fb_id": "736504959542737_122198473568935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "CBS Sports NBA",
+   "title": "Cooper Flagg getting comfortable with the uncomfortable has him playing like an All-Star in second season",
+   "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-sophomore-season-comfortability/",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 927
   }
  ]
 }
