@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796091687.9967225,
-   "fb_id": "736504959542737_122196263768935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Michael Winger Called Wizards 'Soft' In Speech To Team Before Brian Keefe Firing",
-   "url": "https://basketball.realgm.com/wiretap/288292/Michael-Winger-Called-Wizards-Soft-In-Speech-To-Team-Before-Brian-Keefe-Firing",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 831,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526400.0766847
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798000.3346343
-   }
-  },
-  {
    "ts": 1796094128.626256,
    "fb_id": "736504959542737_122196267260935957",
    "ig_id": "",
@@ -11805,6 +11777,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 366
+  },
+  {
+   "ts": 1797373900.3098764,
+   "fb_id": "736504959542737_122198489594935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Celtics injury report reveals team could be without two key players vs. Wizards",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-injury-report-reveals-team-201609070.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 234
   }
  ]
 }
