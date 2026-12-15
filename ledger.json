@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795980073.9772725,
-   "fb_id": "736504959542737_122196079466935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "The Timberwolves are balling without Edwards thanks in part to Kuminga",
-   "url": "https://sports.yahoo.com/nba/articles/timberwolves-balling-without-edwards-thanks-165137904.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 388,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381920.73928
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613156.86805
-   }
-  },
-  {
    "ts": 1795983074.4162877,
    "fb_id": "122196084164935957",
    "ig_id": "",
@@ -12218,6 +12190,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 506
+  },
+  {
+   "ts": 1797292899.8086677,
+   "fb_id": "846498595210295_122154882909086375",
+   "ig_id": "",
+   "kind": "page_zurhai",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "suns",
+   "source": "Сүнсний код",
+   "title": "Өнөөдрийн зурхай 2026.12.15",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 1626,
+   "page": "suns"
   }
  ]
 }
