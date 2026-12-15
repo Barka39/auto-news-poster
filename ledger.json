@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796045544.218819,
-   "fb_id": "828746100324372_122156440533084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хуучин захидлын нууц — 4-р хэсэг",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1932,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796441362.9789062
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796714950.6679897
-   }
-  },
-  {
    "ts": 1796048477.75137,
    "fb_id": "736504959542737_122196182810935957",
    "ig_id": "",
@@ -11933,6 +11908,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 374
+  },
+  {
+   "ts": 1797319891.2883422,
+   "fb_id": "736504959542737_122198413964935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "Pacers Make Jarace Walker, Ben Sheppard Available In Trade Talks",
+   "url": "https://basketball.realgm.com/wiretap/288843/Pacers-Make-Jarace-Walker-Ben-Sheppard-Available-In-Trade-Talks",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 441
   }
  ]
 }
