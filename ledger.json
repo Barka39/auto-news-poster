@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795983074.4162877,
-   "fb_id": "122196084164935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Lakers assign Bronny James to G League affiliate again for Sunday's Tip-Off Tournament opener",
-   "url": "https://sports.yahoo.com/nba/article/lakers-assign-bronny-james-to-g-league-affiliate-again-for-sundays-tip-off-tournament-opener-200810186.html",
-   "scheduled_for": 1796112000,
-   "slot": "2026-12-01 16:00",
-   "chars": 262
-  },
-  {
-   "ts": 1795983673.3766592,
-   "fb_id": "736504959542737_122196085622935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Wizards President Michael Winger Expresses Belief In Trae Young",
-   "url": "https://basketball.realgm.com/wiretap/288277/Wizards-President-Michael-Winger-Expresses-Belief-In-Trae-Young",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 702,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381921.266302
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613157.2554243
-   }
-  },
-  {
    "ts": 1795987885.4227824,
    "fb_id": "736504959542737_122196092330935957",
    "ig_id": "",
@@ -12207,6 +12163,38 @@
    "slot": "",
    "chars": 1626,
    "page": "suns"
+  },
+  {
+   "ts": 1797293237.999104,
+   "fb_id": "736504959542737_122198377892935957",
+   "ig_id": "",
+   "kind": "standings",
+   "card": "standings",
+   "video": false,
+   "score": 0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "NBA standings ЗҮҮН БҮС 2026.12.15",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 172
+  },
+  {
+   "ts": 1797293242.5807078,
+   "fb_id": "736504959542737_122198377952935957",
+   "ig_id": "",
+   "kind": "standings",
+   "card": "standings",
+   "video": false,
+   "score": 0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "NBA standings БАРУУН БҮС 2026.12.15",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 182
   }
  ]
 }
