@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796083370.740086,
-   "fb_id": "736504959542737_122196247712935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "CBS Sports NBA",
-   "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
-   "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 857,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526396.6205802
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796714957.1840715
-   }
-  },
-  {
    "ts": 1796083383.4304264,
    "fb_id": "846498595210295_122153497689086375",
    "ig_id": "",
@@ -11910,6 +11882,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 398
+  },
+  {
+   "ts": 1797360823.6431413,
+   "fb_id": "736504959542737_122198469530935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Fantasy Basketball: Nerves starting to kick in over Luka Dončić's latest calf ailment, and more injury notes for every N",
+   "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 645
   }
  ]
 }
