@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796005314.8784695,
-   "fb_id": "736504959542737_122196116018935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "San Antonio vs. Boston, Final Score: Spurs secure another quality win against Celtics, 126-105",
-   "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-boston-final-234101361.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 413,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381927.135618
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613160.8622313
-   }
-  },
-  {
-   "ts": 1796005902.196815,
-   "fb_id": "736504959542737_122196117410935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "ESPN NBA",
-   "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
-   "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 349,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796381928.3180168
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613161.2363658
-   }
-  },
-  {
    "ts": 1796008878.6410527,
    "fb_id": "736504959542737_122196125438935957",
    "ig_id": "",
@@ -12090,6 +12034,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 284
+  },
+  {
+   "ts": 1797307306.072098,
+   "fb_id": "736504959542737_122198399678935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 10.0,
+   "category": "mn_basketball",
+   "source": "24tsag Спорт",
+   "title": "Монголын сагсан бөмбөгийн удирдлагууд EABA-ийн дээд удирдлагын бүрэлдэхүүнд сонгогдлоо",
+   "url": "https://24tsag.mn/a/249853",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 809
+  },
+  {
+   "ts": 1797307318.7185123,
+   "fb_id": "736504959542737_122198399768935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Mavs' P.J. Washington, Bucks' Ryan Rollins ejected after fight that spills into the stands",
+   "url": "https://sports.yahoo.com/nba/article/mavs-pj-washington-bucks-ryan-rollins-ejected-after-fight-that-spills-into-the-stands-034712201.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 335
   }
  ]
 }
