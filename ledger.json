@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796056897.860679,
-   "fb_id": "122196196640935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Stephen Curry IDs target date for Warriors return from oblique injury",
-   "url": "https://sports.yahoo.com/nba/articles/stephen-curry-ids-target-date-163204747.html",
-   "scheduled_for": 1796180400,
-   "slot": "2026-12-02 11:00",
-   "chars": 359
-  },
-  {
    "ts": 1796058690.9747128,
    "fb_id": "122196198518935957",
    "ig_id": "",
@@ -11876,6 +11860,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 434
+  },
+  {
+   "ts": 1797331896.0291214,
+   "fb_id": "736504959542737_122198427428935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "mn_basketball",
+   "source": "Asia-Basket Mongolia",
+   "title": "Stephen Giwa (ex Human Warriors) agreed terms with Handlova",
+   "url": "https://www.asia-basket.com/Mongolia/news/1047197/Stephen-Giwa-ex-Human-Warriors-agreed-terms-with-Handlova",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 610
   }
  ]
 }
