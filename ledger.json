@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796145171.5609787,
-   "fb_id": "122196368348935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Sixers’ ultimate goals far more important than Embiid-Jokic matchup",
-   "url": "https://sports.yahoo.com/nba/articles/sixers-ultimate-goals-far-more-144358536.html",
-   "scheduled_for": 1796274000,
-   "slot": "2026-12-03 13:00",
-   "chars": 408
-  },
-  {
-   "ts": 1796146729.895434,
-   "fb_id": "736504959542737_122196370382935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "ESPN",
-   "title": "Nurse rejects narrative that Embiid avoids matchups vs. Jokic",
-   "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 421,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615144.2902675
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798010.9559407
-   }
-  },
-  {
    "ts": 1796146879.168822,
    "fb_id": "736504959542737_122196370724935957",
    "ig_id": "",
@@ -11532,6 +11488,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 411
+  },
+  {
+   "ts": 1797405622.6476762,
+   "fb_id": "736504959542737_122198530436935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "RealGM Wiretap",
+   "title": "CJ McCollum Making Progress From Calf Strain, Will Be Re-Evaluated In 10-14 Days",
+   "url": "https://basketball.realgm.com/wiretap/288860/CJ-McCollum-Making-Progress-From-Calf-Strain-Will-Be-Re-Evaluated-In-10-14-Days",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 335
+  },
+  {
+   "ts": 1797405634.6789956,
+   "fb_id": "736504959542737_122198530526935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
+   "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-gets-first-win-051128311.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 301
   }
  ]
 }
