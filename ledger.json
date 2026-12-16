@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796148108.728102,
-   "fb_id": "736504959542737_122196372512935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Steph Curry’s wife Ayesha claps back at troll questioning her family absence",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/steph-curry-wife-ayesha-claps-173441678.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 678,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615145.913035
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798011.8132322
-   }
-  },
-  {
    "ts": 1796155901.1355548,
    "fb_id": "122196385274935957",
    "ig_id": "",
@@ -11736,6 +11708,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 542
+  },
+  {
+   "ts": 1797416479.0184515,
+   "fb_id": "736504959542737_122198546570935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 10,
+   "category": "mn_basketball",
+   "source": "Asia-Basket Mongolia",
+   "title": "MBL Round 19 (Regular Season): Darkhan beats Xac Broncos by two after a very close game",
+   "url": "https://www.asia-basket.com/Mongolia/news/1047421/MBL-Round-19-Regular-Season-Darkhan-beats-Xac-Broncos-by-two-after-a-very-close-game",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 694
   }
  ]
 }
