@@ -5737,6 +5737,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242975.7744515
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414278.5111127
    }
   },
   {
@@ -5775,6 +5781,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242976.1274564
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414279.2648323
    }
   },
   {
@@ -5797,6 +5809,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242976.5187547
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414280.0163014
    }
   },
   {
@@ -5819,6 +5837,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242976.8641176
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414280.7714725
    }
   },
   {
@@ -5841,6 +5865,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242977.2312655
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414281.4714882
    }
   },
   {
@@ -5863,6 +5893,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242977.5972123
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414282.1479256
    }
   },
   {
@@ -5901,6 +5937,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242977.9563951
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414282.9195404
    }
   },
   {
@@ -5923,6 +5965,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242978.3404982
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414283.7624211
    }
   },
   {
@@ -5945,6 +5993,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242979.7562838
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414284.5004647
    }
   },
   {
@@ -5967,6 +6021,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242980.199103
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414285.2034857
    }
   },
   {
@@ -5989,6 +6049,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242980.547266
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414285.9109251
    }
   },
   {
@@ -6027,6 +6093,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242980.9256184
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414286.604517
    }
   },
   {
@@ -6048,6 +6120,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797242981.3058658
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797414287.350871
    }
   },
   {
@@ -6070,6 +6146,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242981.6731489
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414288.0448031
    }
   },
   {
@@ -6092,6 +6174,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242982.10269
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414288.7835336
    }
   },
   {
@@ -6114,6 +6202,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242982.4777758
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414289.5515592
    }
   },
   {
@@ -6152,6 +6246,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242982.8353465
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414290.2278705
    }
   },
   {
@@ -6174,6 +6274,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242983.195697
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414290.9706907
    }
   },
   {
@@ -6196,6 +6302,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242983.5601523
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414291.698408
    }
   },
   {
@@ -6218,6 +6330,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242983.8992343
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414292.3835282
    }
   },
   {
@@ -6240,6 +6358,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242984.2700627
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414293.0903442
    }
   },
   {
@@ -6262,6 +6386,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242984.6418903
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414293.851174
    }
   },
   {
@@ -6283,6 +6413,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797242985.0259392
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797414294.5185153
    }
   },
   {
@@ -6304,6 +6438,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797242985.3847098
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797414295.2024164
    }
   },
   {
@@ -6326,6 +6464,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797242985.734263
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414295.9299002
    }
   },
   {
@@ -6690,7 +6834,13 @@
    "url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-leaves-lakers-204449960.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 375
+   "chars": 375,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414296.6570613
+   }
   },
   {
    "ts": 1796850681.8838208,
@@ -6706,7 +6856,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 329
+   "chars": 329,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414297.3542056
+   }
   },
   {
    "ts": 1796854333.8029928,
@@ -6722,7 +6878,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 316
+   "chars": 316,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414298.040447
+   }
   },
   {
    "ts": 1796854907.361048,
@@ -6738,7 +6900,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50735327/dejounte-murray-make-suns-debut-thursday-vs-thunder",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 276
+   "chars": 276,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414298.7483354
+   }
   },
   {
    "ts": 1796859088.028402,
@@ -6771,7 +6939,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1701,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797414299.4226034
+   }
   },
   {
    "ts": 1796863282.9183471,
@@ -6787,7 +6959,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-remains-vs-pistons-221251436.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 344
+   "chars": 344,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414300.0437071
+   }
   },
   {
    "ts": 1796863297.0717502,
@@ -6803,7 +6981,13 @@
    "url": "https://sports.yahoo.com/nba/articles/47-point-performance-quentin-grimes-234515830.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 448
+   "chars": 448,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414300.737328
+   }
   },
   {
    "ts": 1796865670.8147318,
@@ -6819,7 +7003,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-insider-hints-kings-interest-010058411.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 397
+   "chars": 397,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414301.450696
+   }
   },
   {
    "ts": 1796867491.8081727,
@@ -6851,7 +7041,13 @@
    "url": "https://sports.yahoo.com/nba/articles/luka-don-vs-jazz-calf-014234213.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 244
+   "chars": 244,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414302.1091843
+   }
   },
   {
    "ts": 1796876488.9534857,
@@ -6867,7 +7063,13 @@
    "url": "https://basketball.realgm.com/wiretap/288674/Hornets-Expected-To-Be-Open-To-Trading-Naz-Reid-Before-Deadline",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 802
+   "chars": 802,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414302.7901168
+   }
   },
   {
    "ts": 1796876504.6847165,
@@ -6883,7 +7085,13 @@
    "url": "https://basketball.realgm.com/wiretap/288675/Bulls-Would-Seek-First-Round-Pick-In-Any-Jalen-Smith-Trade",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 794
+   "chars": 794,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414303.4759495
+   }
   },
   {
    "ts": 1796877118.4825826,
@@ -6900,7 +7108,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1306,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797414304.1510417
+   }
   },
   {
    "ts": 1796878893.529948,
@@ -6916,7 +7128,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-revamped-ownership-driving-force-044603461.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 288
+   "chars": 288,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414304.8642507
+   }
   },
   {
    "ts": 1796878906.1603975,
@@ -6933,7 +7151,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1086,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797414305.5188818
+   }
   },
   {
    "ts": 1796880082.2907171,
@@ -6949,7 +7171,13 @@
    "url": "https://sports.yahoo.com/general/articles/greg-dickerson-celtics-sideline-reporter-050410544.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 399
+   "chars": 399,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797414306.1314135
+   }
   },
   {
    "ts": 1796905320.762021,
