@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796142249.0799327,
-   "fb_id": "736504959542737_122196364496935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Quickley using criticism to quiet doubters ahead of matchup vs. Houston",
-   "url": "https://sports.yahoo.com/nba/articles/quickley-using-criticism-quiet-doubters-131900357.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 447,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615142.8094351
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798010.5491705
-   }
-  },
-  {
    "ts": 1796145171.5609787,
    "fb_id": "122196368348935957",
    "ig_id": "",
@@ -11544,6 +11516,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 801
+  },
+  {
+   "ts": 1797404505.5150201,
+   "fb_id": "736504959542737_122198528780935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 10.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Nikola Jokić, Ja Morant ejected for fighting late after errant groin kick in Nuggets' win over Trail Blazers",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 411
   }
  ]
 }
