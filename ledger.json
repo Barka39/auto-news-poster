@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796131899.0539992,
-   "fb_id": "828746100324372_122156568579084055",
-   "ig_id": "",
-   "kind": "page_story",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "udesh",
-   "source": "Үдшийн шивнээ",
-   "title": "Хуучин захидлын нууц — Төгсгөл",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 2367,
-   "page": "udesh",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796615139.9434247
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796798008.7256587
-   }
-  },
-  {
    "ts": 1796134255.646126,
    "fb_id": "736504959542737_122196342902935957",
    "ig_id": "",
@@ -11587,6 +11562,23 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 720
+  },
+  {
+   "ts": 1797395486.281385,
+   "fb_id": "828746100324372_122158275351084055",
+   "ig_id": "",
+   "kind": "page_confession",
+   "card": "mystic",
+   "video": false,
+   "score": 0,
+   "category": "udesh",
+   "source": "Үдшийн шивнээ",
+   "title": "Дэлгэц дээрх галзуу дурлал",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 848,
+   "page": "udesh"
   }
  ]
 }
