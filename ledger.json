@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796146879.168822,
-   "fb_id": "736504959542737_122196370724935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Highlights: Shorthanded Spurs drain 24 threes in shootout against Bucks",
-   "url": "https://sports.yahoo.com/nba/articles/highlights-shorthanded-spurs-drain-24-150308583.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 324,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615145.1041682
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798011.3910165
-   }
-  },
-  {
    "ts": 1796148108.728102,
    "fb_id": "736504959542737_122196372512935957",
    "ig_id": "",
@@ -11520,6 +11492,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 301
+  },
+  {
+   "ts": 1797409283.8519247,
+   "fb_id": "736504959542737_122198535140935957",
+   "ig_id": "",
+   "kind": "mn",
+   "card": "news",
+   "video": false,
+   "score": 10,
+   "category": "mn_basketball",
+   "source": "ikon.mn",
+   "title": "ОУОХ: Брисбений олимпын хөтөлбөрт багтах эхний 38 спортыг танилцууллаа",
+   "url": "https://ikon.mn/n/3sd2",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 542
   }
  ]
 }
