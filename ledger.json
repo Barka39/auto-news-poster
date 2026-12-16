@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796095901.711092,
-   "fb_id": "736504959542737_122196269612935957",
-   "ig_id": "",
-   "kind": "mn",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "mn_basketball",
-   "source": "ikon.mn",
-   "title": "NBA-гийн 2028 оны Бүх оддын тоглолт Майамид болно",
-   "url": "https://ikon.mn/n/3s18",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 727,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796526402.0551167
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798002.501802
-   }
-  },
-  {
-   "ts": 1796096486.4432783,
-   "fb_id": "736504959542737_122196270302935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Lakers stars go cold as Rockets expose troubling second-half trend",
-   "url": "https://sports.yahoo.com/nba/articles/lakers-stars-cold-rockets-expose-032011431.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 380,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796613161.5889013
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798002.938717
-   }
-  },
-  {
    "ts": 1796097079.3392916,
    "fb_id": "736504959542737_122196270842935957",
    "ig_id": "",
@@ -11746,6 +11690,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 997
+  },
+  {
+   "ts": 1797382300.6460407,
+   "fb_id": "736504959542737_122198499938935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "ESPN NBA",
+   "title": "Sources: Jokic is Nuggets' only untouchable in trade talks",
+   "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 397
+  },
+  {
+   "ts": 1797382313.9645312,
+   "fb_id": "736504959542737_122198500034935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "news",
+   "video": false,
+   "score": 8.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Lakers blast Charter Communications' plans to back out of TV rights deal",
+   "url": "https://sports.yahoo.com/sports-business/articles/lakers-blast-companys-plans-back-234246340.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 426
   }
  ]
 }
