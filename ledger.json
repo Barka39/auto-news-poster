@@ -7888,6 +7888,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556736.001361
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642405.261064
    }
   },
   {
@@ -7926,6 +7932,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556736.3835957
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642405.7484293
    }
   },
   {
@@ -7948,6 +7960,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556736.754283
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642406.1523356
    }
   },
   {
@@ -7970,6 +7988,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556737.1410828
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642406.5630202
    }
   },
   {
@@ -7991,6 +8015,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797556737.4735043
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797642406.9989836
    }
   },
   {
@@ -8013,6 +8041,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556737.8548417
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642407.4538
    }
   },
   {
@@ -8035,6 +8069,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556738.2515426
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642408.5469038
    }
   },
   {
@@ -8057,6 +8097,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556738.6604636
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642408.9490955
    }
   },
   {
@@ -8079,6 +8125,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556739.0465758
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642409.469058
    }
   },
   {
@@ -8100,6 +8152,10 @@
    "m24": {
     "engagement": 0.0,
     "fetched_at": 1797556739.5877547
+   },
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797642410.0786984
    }
   },
   {
@@ -8122,6 +8178,12 @@
     "shares": 0,
     "engagement": 0.0,
     "fetched_at": 1797556740.0065958
+   },
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642410.4751947
    }
   },
   {
@@ -8170,7 +8232,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 418
+   "chars": 418,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642410.8967702
+   }
   },
   {
    "ts": 1796968336.9419045,
@@ -8186,7 +8254,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 394
+   "chars": 394,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642411.3144834
+   }
   },
   {
    "ts": 1796971897.6213763,
@@ -8202,7 +8276,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-blow-18-point-lead-062000200.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 352
+   "chars": 352,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642411.7480419
+   }
   },
   {
    "ts": 1796973688.713225,
@@ -8218,7 +8298,13 @@
    "url": "https://basketball.realgm.com/wiretap/288695/Pelicans-Entertaining-Offers-For-Herb-Jones-Bennedict-Mathurin",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 600
+   "chars": 600,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642412.1822007
+   }
   },
   {
    "ts": 1796984482.31353,
@@ -8234,7 +8320,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-enough-win-too-familiar-074937702.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 359
+   "chars": 359,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642412.5978038
+   }
   },
   {
    "ts": 1796987498.1003015,
@@ -8250,7 +8342,13 @@
    "url": "https://www.asia-basket.com/Mongolia/news/1046447/MBL-Round-18-Regular-Season-Leader-Apes-lose-to-Xac-Broncos",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 766
+   "chars": 766,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642412.988076
+   }
   },
   {
    "ts": 1796994100.5044844,
@@ -8267,7 +8365,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1347,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797642413.4049604
+   }
   },
   {
    "ts": 1796995906.407738,
@@ -8284,7 +8386,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1779,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797642413.8092158
+   }
   },
   {
    "ts": 1797002495.3596346,
@@ -8300,7 +8406,13 @@
    "url": "https://basketball.realgm.com/wiretap/288699/Kenny-Atkinson-On-Fixing-Cavs-Slide-Everything-Is-On-The-Table",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 652
+   "chars": 652,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642414.3240218
+   }
   },
   {
    "ts": 1797002511.0913262,
@@ -8316,7 +8428,13 @@
    "url": "https://basketball.realgm.com/wiretap/288698/Nets-May-View-Domantas-Sabonis-Expiring-27-28-Contract-As-Asset-In-Potential-Trade",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 767
+   "chars": 767,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642414.7645414
+   }
   },
   {
    "ts": 1797002524.099186,
@@ -8332,7 +8450,13 @@
    "url": "https://sports.yahoo.com/nba/articles/devastating-matisse-thybulles-second-straight-150038533.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 462
+   "chars": 462,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642415.1675487
+   }
   },
   {
    "ts": 1797005504.5639856,
@@ -8380,7 +8504,13 @@
    "url": "https://sports.yahoo.com/nba/articles/refs-shed-light-controversial-play-161228871.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 338
+   "chars": 338,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642415.5963545
+   }
   },
   {
    "ts": 1797006712.436044,
@@ -8396,7 +8526,13 @@
    "url": "https://sports.yahoo.com/nba/articles/warriors-dominate-home-search-consistency-161501392.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 400
+   "chars": 400,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642416.005086
+   }
   },
   {
    "ts": 1797007292.590279,
@@ -8412,7 +8548,13 @@
    "url": "https://sports.yahoo.com/nba/articles/stephen-currys-absence-might-given-161953631.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 354
+   "chars": 354,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642416.5154076
+   }
   },
   {
    "ts": 1797009685.5045726,
@@ -8444,7 +8586,13 @@
    "url": "https://basketball.realgm.com/wiretap/288697/Norman-Powells-Trade-Value-Pegged-At-Bunch-Of-Second-Round-Picks",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 800
+   "chars": 800,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642416.9483402
+   }
   },
   {
    "ts": 1797010890.5032842,
@@ -8460,7 +8608,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jake-laravia-says-lakers-stop-153323044.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 341
+   "chars": 341,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642417.390475
+   }
   },
   {
    "ts": 1797014880.0006216,
@@ -8476,7 +8630,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 491
+   "chars": 491,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642417.8131335
+   }
   },
   {
    "ts": 1797016278.0928824,
@@ -8492,7 +8652,13 @@
    "url": "https://sports.yahoo.com/nba/articles/credits-one-battle-another-170029333.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 305
+   "chars": 305,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642418.2460687
+   }
   },
   {
    "ts": 1797017029.9434543,
@@ -8508,7 +8674,13 @@
    "url": "https://basketball.realgm.com/wiretap/288780/Tyler-Herro-Viewed-By-Rival-Execs-As-Sixth-Man-Ahead-Of-Free-Agency",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 985
+   "chars": 985,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642418.659094
+   }
   },
   {
    "ts": 1797020488.7562366,
@@ -8540,7 +8712,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50752523/trades-opponents-game-day",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 432
+   "chars": 432,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642419.1002924
+   }
   },
   {
    "ts": 1797021522.02367,
@@ -8556,7 +8734,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 237
+   "chars": 237,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642419.556098
+   }
   },
   {
    "ts": 1797023497.6986158,
@@ -8572,7 +8756,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-little-bit-idiot-190000280.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 424
+   "chars": 424,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642419.9898756
+   }
   },
   {
    "ts": 1797023511.627499,
@@ -8588,7 +8778,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-fan-completely-crashes-jazz-195422017.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 492
+   "chars": 492,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642420.4442728
+   }
   },
   {
    "ts": 1797023525.165217,
@@ -8604,7 +8800,13 @@
    "url": "https://sports.yahoo.com/nba/articles/warriors-guard-not-named-steph-192417375.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 411
+   "chars": 411,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642420.8780408
+   }
   },
   {
    "ts": 1797024084.945673,
@@ -8620,7 +8822,13 @@
    "url": "https://basketball.realgm.com/wiretap/288785/Fanatics-Offering-$1M-Card-Prize-To-Lure-Players-To-Dunk-Contest",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 684
+   "chars": 684,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642421.309062
+   }
   },
   {
    "ts": 1797024098.610434,
@@ -8636,7 +8844,13 @@
    "url": "https://www.yahoo.com/news/us/articles/court-orders-dwyane-wade-son-205445873.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 675
+   "chars": 675,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642421.7601504
+   }
   },
   {
    "ts": 1797024784.4472368,
@@ -8652,7 +8866,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 1094
+   "chars": 1094,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642422.159455
+   }
   },
   {
    "ts": 1797025879.0831282,
@@ -8668,7 +8888,13 @@
    "url": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 793
+   "chars": 793,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642422.597736
+   }
   },
   {
    "ts": 1797025893.0705078,
@@ -8684,7 +8910,13 @@
    "url": "https://www.cbssports.com/nba/news/nba-slam-dunk-contest-incentive-draw-stars-back/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 770
+   "chars": 770,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797642423.0412722
+   }
   },
   {
    "ts": 1797029488.7618608,
