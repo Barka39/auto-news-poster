@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796169712.794549,
-   "fb_id": "846498595210295_122153588649086375",
-   "ig_id": "",
-   "kind": "page_zurhai",
-   "card": "mystic",
-   "video": false,
-   "score": 0,
-   "category": "suns",
-   "source": "Сүнсний код",
-   "title": "Өнөөдрийн зурхай 2026.12.02",
-   "url": "",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 1770,
-   "page": "suns",
-   "m24": {
-    "engagement": 0.0,
-    "fetched_at": 1796615153.3440554
-   },
-   "m7d": {
-    "engagement": 0.0,
-    "fetched_at": 1796798014.8680801
-   }
-  },
-  {
    "ts": 1796172675.7014272,
    "fb_id": "736504959542737_122196407954935957",
    "ig_id": "",
@@ -12569,6 +12544,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 324
+  },
+  {
+   "ts": 1797791544.364516,
+   "fb_id": "122199086072935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "",
+   "video": false,
+   "score": 7.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "One of Lakers’ best ‘film players’ saves the day against Nuggets",
+   "url": "https://sports.yahoo.com/nba/articles/one-lakers-best-film-players-172826880.html",
+   "scheduled_for": 1797811200,
+   "slot": "2026-12-21 08:00",
+   "chars": 655
   }
  ]
 }
