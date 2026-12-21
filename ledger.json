@@ -1,62 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796178697.4399295,
-   "fb_id": "736504959542737_122196417314935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 7.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Tyrese Haliburton has quiet return from 16-game absence, but Pacers hand reeling Cavs another loss",
-   "url": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-has-quiet-return-from-16-game-absence-but-pacers-hand-reeling-cavs-another-loss-022523002.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 458,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615155.5111516
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798016.1297617
-   }
-  },
-  {
-   "ts": 1796179882.0268455,
-   "fb_id": "736504959542737_122196419612935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 8.0,
-   "category": "basketball",
-   "source": "Yahoo NBA",
-   "title": "Lakers starter lands on injury report after first left-handed dunk",
-   "url": "https://sports.yahoo.com/nba/articles/lakers-starter-lands-injury-report-022618510.html",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 344,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615156.3014145
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796798016.5359688
-   }
-  },
-  {
    "ts": 1796179896.1838791,
    "fb_id": "736504959542737_122196419714935957",
    "ig_id": "",
@@ -12992,6 +12936,38 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 740
+  },
+  {
+   "ts": 1797861446.0195172,
+   "fb_id": "736504959542737_122199177026935957",
+   "ig_id": "",
+   "kind": "standings",
+   "card": "standings",
+   "video": false,
+   "score": 0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "NBA standings ЗҮҮН БҮС 2026.12.21",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 172
+  },
+  {
+   "ts": 1797861449.6336706,
+   "fb_id": "736504959542737_122199177086935957",
+   "ig_id": "",
+   "kind": "standings",
+   "card": "standings",
+   "video": false,
+   "score": 0,
+   "category": "basketball",
+   "source": "ESPN",
+   "title": "NBA standings БАРУУН БҮС 2026.12.21",
+   "url": "",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 182
   }
  ]
 }
