@@ -9825,7 +9825,13 @@
    "url": "https://basketball.realgm.com/wiretap/288796/DayRon-Sharpe-Drawing-Trade-Interest-For-Nets",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 626
+   "chars": 626,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814929.010217
+   }
   },
   {
    "ts": 1797121274.0834405,
@@ -9841,7 +9847,13 @@
    "url": "https://basketball.realgm.com/wiretap/288797/Tobias-Harris-Set-For-Spurs-Debut-On-Sunday",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 536
+   "chars": 536,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814929.4484167
+   }
   },
   {
    "ts": 1797123688.4172227,
@@ -9857,7 +9869,13 @@
    "url": "https://sports.yahoo.com/nba/articles/draymond-green-disses-giannis-two-004718521.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 486
+   "chars": 486,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814929.9024138
+   }
   },
   {
    "ts": 1797124270.904518,
@@ -9873,7 +9891,13 @@
    "url": "https://sports.yahoo.com/nba/articles/luka-don-gifts-lakers-teammates-005950771.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 374
+   "chars": 374,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814930.313953
+   }
   },
   {
    "ts": 1797130277.0414598,
@@ -9905,7 +9929,13 @@
    "url": "https://sports.yahoo.com/nba/articles/grizzlies-136-bucks-103-one-004534178.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 594
+   "chars": 594,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814930.7641425
+   }
   },
   {
    "ts": 1797136294.8041606,
@@ -9921,7 +9951,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 254
+   "chars": 254,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814931.1726623
+   }
   },
   {
    "ts": 1797136350.2248905,
@@ -9938,7 +9974,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 935,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797814931.630162
+   }
   },
   {
    "ts": 1797138089.8564067,
@@ -9955,7 +9995,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1175,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797814931.9572892
+   }
   },
   {
    "ts": 1797141705.8833115,
@@ -9971,7 +10015,13 @@
    "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-steph-curry-lead-033635092.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 248
+   "chars": 248,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814932.3557184
+   }
   },
   {
    "ts": 1797165674.1321578,
@@ -9987,7 +10037,13 @@
    "url": "https://sports.yahoo.com/nba/articles/plaschke-surprise-columnist-knows-lakers-120000571.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 286
+   "chars": 286,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814932.7534819
+   }
   },
   {
    "ts": 1797166900.5632205,
@@ -10004,7 +10060,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1405,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797814933.0069478
+   }
   },
   {
    "ts": 1797168085.117845,
@@ -10020,7 +10080,13 @@
    "url": "https://basketball.realgm.com/wiretap/288798/Donovan-Mitchell-Downplays-Viral-Bench-Exchange-With-James-Harden",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 867
+   "chars": 867,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814933.4770727
+   }
   },
   {
    "ts": 1797168730.2620163,
@@ -10037,7 +10103,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1830,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797814933.8636284
+   }
   },
   {
    "ts": 1797182473.271659,
@@ -10085,7 +10155,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 322
+   "chars": 322,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814934.3364553
+   }
   },
   {
    "ts": 1797190623.9198382,
@@ -10101,7 +10177,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 801
+   "chars": 801,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814934.7862163
+   }
   },
   {
    "ts": 1797198669.793687,
@@ -10149,7 +10231,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-star-brings-girlfriend-fan-220140646.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 414
+   "chars": 414,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814935.2233305
+   }
   },
   {
    "ts": 1797201081.7987711,
@@ -10165,7 +10253,13 @@
    "url": "https://sports.yahoo.com/nba/articles/celtics-announce-surprise-starting-lineup-194542548.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 361
+   "chars": 361,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814935.6014905
+   }
   },
   {
    "ts": 1797202273.3798947,
@@ -10181,7 +10275,13 @@
    "url": "https://sports.yahoo.com/golf/articles/lebron-james-makes-first-hole-222347998.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 258
+   "chars": 258,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814936.0616274
+   }
   },
   {
    "ts": 1797202286.6206293,
@@ -10197,7 +10297,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jj-redick-says-one-area-223743531.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 298
+   "chars": 298,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814936.4942832
+   }
   },
   {
    "ts": 1797203492.5104463,
@@ -10229,7 +10335,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 315
+   "chars": 315,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814936.8878086
+   }
   },
   {
    "ts": 1797204076.5046914,
@@ -10245,7 +10357,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-focus-refining-long-range-225525332.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 385
+   "chars": 385,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814937.3257754
+   }
   },
   {
    "ts": 1797206489.7078931,
@@ -10262,7 +10380,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1606,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1797814937.5600455
+   }
   },
   {
    "ts": 1797208894.8459466,
@@ -10278,7 +10400,13 @@
    "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-ruled-222818516.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 280
+   "chars": 280,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814937.9836786
+   }
   },
   {
    "ts": 1797214890.8065934,
@@ -10294,7 +10422,13 @@
    "url": "https://ikon.mn/n/3sar",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 562
+   "chars": 562,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814938.4423575
+   }
   },
   {
    "ts": 1797216719.1830046,
@@ -10326,7 +10460,13 @@
    "url": "https://sports.yahoo.com/nba/articles/lakers-aren-t-worried-3-011210739.html",
    "scheduled_for": 1797341400,
    "slot": "2026-12-15 21:30",
-   "chars": 385
+   "chars": 385,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814938.7267373
+   }
   },
   {
    "ts": 1797222731.0296712,
@@ -10343,7 +10483,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1056,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797814938.9835253
+   }
   },
   {
    "ts": 1797224535.5399659,
@@ -10359,7 +10503,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 429
+   "chars": 429,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814939.2657065
+   }
   },
   {
    "ts": 1797228700.8207529,
@@ -10375,7 +10525,13 @@
    "url": "https://sports.yahoo.com/nba/articles/luka-don-miss-second-straight-035700886.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 292
+   "chars": 292,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814939.7305691
+   }
   },
   {
    "ts": 1797228731.7890813,
@@ -10392,7 +10548,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1016,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797814939.982432
+   }
   },
   {
    "ts": 1797229277.3549879,
@@ -10408,7 +10568,13 @@
    "url": "https://sports.yahoo.com/nba/articles/knicks-miles-mcbride-miss-second-055518581.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 324
+   "chars": 324,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814940.4340727
+   }
   },
   {
    "ts": 1797232884.6343534,
@@ -10424,7 +10590,13 @@
    "url": "https://basketball.realgm.com/wiretap/288805/Adam-Silver-New-WNBA-Commissioner-To-Be-Named-In-Early-2027",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 622
+   "chars": 622,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814940.879143
+   }
   },
   {
    "ts": 1797233490.2507188,
@@ -10440,7 +10612,13 @@
    "url": "https://sports.yahoo.com/nba/articles/podziemski-most-efficient-back-back-050725660.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 439
+   "chars": 439,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814941.3040874
+   }
   },
   {
    "ts": 1797234071.616018,
@@ -10456,7 +10634,13 @@
    "url": "https://sports.yahoo.com/nba/articles/even-trade-nets-draft-haul-052600229.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 331
+   "chars": 331,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814941.7067924
+   }
   },
   {
    "ts": 1797236502.7451074,
@@ -10472,7 +10656,13 @@
    "url": "https://ikon.mn/n/3sb7",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 776
+   "chars": 776,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814942.0704024
+   }
   },
   {
    "ts": 1797247274.6290205,
@@ -10488,7 +10678,13 @@
    "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-turns-20-week-110607638.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 339
+   "chars": 339,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814942.5235395
+   }
   },
   {
    "ts": 1797249718.5184965,
@@ -10504,7 +10700,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 304
+   "chars": 304,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814943.0115142
+   }
   },
   {
    "ts": 1797253302.4634798,
@@ -10521,7 +10723,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1258,
-   "page": "suns"
+   "page": "suns",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797814943.219186
+   }
   },
   {
    "ts": 1797255097.7219229,
@@ -10538,7 +10744,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1950,
-   "page": "udesh"
+   "page": "udesh",
+   "m24": {
+    "engagement": 0.0,
+    "fetched_at": 1797814943.5689023
+   }
   },
   {
    "ts": 1797261102.9468577,
@@ -10554,7 +10764,13 @@
    "url": "https://sports.yahoo.com/nba/articles/trey-murphy-iii-sees-vision-145435614.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 444
+   "chars": 444,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814944.0545745
+   }
   },
   {
    "ts": 1797261117.1667566,
@@ -10570,7 +10786,13 @@
    "url": "https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15-2026/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 814
+   "chars": 814,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1797814944.4474883
+   }
   },
   {
    "ts": 1797261721.8961728,
