@@ -12468,7 +12468,13 @@
    "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 645
+   "chars": 645,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078821.5109026
+   }
   },
   {
    "ts": 1797362500.939877,
@@ -12484,7 +12490,13 @@
    "url": "https://sports.yahoo.com/nba/articles/devin-booker-made-history-while-170000743.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 340
+   "chars": 340,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078822.1366162
+   }
   },
   {
    "ts": 1797363092.221394,
@@ -12500,7 +12512,13 @@
    "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-sophomore-season-comfortability/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 927
+   "chars": 927,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078822.7826529
+   }
   },
   {
    "ts": 1797363707.5122428,
@@ -12516,7 +12534,13 @@
    "url": "https://basketball.realgm.com/wiretap/288853/Darryn-Peterson-Expected-To-Miss-1-2-Weeks-With-Strained-Groin",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 630
+   "chars": 630,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078823.3780887
+   }
   },
   {
    "ts": 1797366685.6535413,
@@ -12548,7 +12572,13 @@
    "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 285
+   "chars": 285,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078824.0140347
+   }
   },
   {
    "ts": 1797367319.1402473,
@@ -12564,7 +12594,13 @@
    "url": "https://sports.yahoo.com/wnba/articles/pacers-assistant-jenny-boucek-isn-201605343.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 593
+   "chars": 593,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078824.645797
+   }
   },
   {
    "ts": 1797370294.1003277,
@@ -12580,7 +12616,13 @@
    "url": "https://basketball.realgm.com/wiretap/288856/Nuggets-Could-Listen-To-Jamal-Murray-Trade-Offers",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 596
+   "chars": 596,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078825.340205
+   }
   },
   {
    "ts": 1797370308.8902194,
@@ -12596,7 +12638,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 444
+   "chars": 444,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078825.9758716
+   }
   },
   {
    "ts": 1797370890.4602225,
@@ -12612,7 +12660,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 366
+   "chars": 366,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078826.5984802
+   }
   },
   {
    "ts": 1797373900.3098764,
@@ -12628,7 +12682,13 @@
    "url": "https://sports.yahoo.com/nba/articles/celtics-injury-report-reveals-team-201609070.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 234
+   "chars": 234,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078827.1612635
+   }
   },
   {
    "ts": 1797378094.4985905,
@@ -12661,7 +12721,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1746,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1798078827.8834262
+   }
   },
   {
    "ts": 1797379763.7211647,
@@ -12677,7 +12741,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 403
+   "chars": 403,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078828.4562976
+   }
   },
   {
    "ts": 1797382211.5595002,
@@ -12693,7 +12763,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 997
+   "chars": 997,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078829.0479634
+   }
   },
   {
    "ts": 1797382300.6460407,
@@ -12709,7 +12785,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 397
+   "chars": 397,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078829.652378
+   }
   },
   {
    "ts": 1797382313.9645312,
@@ -12725,7 +12807,13 @@
    "url": "https://sports.yahoo.com/sports-business/articles/lakers-blast-companys-plans-back-234246340.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 426
+   "chars": 426,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078830.3231497
+   }
   },
   {
    "ts": 1797384107.0914297,
@@ -12741,7 +12829,13 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-010446014.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 536
+   "chars": 536,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078830.8990815
+   }
   },
   {
    "ts": 1797387710.5894752,
@@ -12773,7 +12867,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 370
+   "chars": 370,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078831.4972317
+   }
   },
   {
    "ts": 1797389493.3931882,
@@ -12789,7 +12889,13 @@
    "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 335
+   "chars": 335,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078832.110905
+   }
   },
   {
    "ts": 1797390097.808976,
@@ -12805,7 +12911,13 @@
    "url": "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 767
+   "chars": 767,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078832.7788827
+   }
   },
   {
    "ts": 1797391269.958928,
@@ -12821,7 +12933,13 @@
    "url": "https://sports.yahoo.com/nba/articles/u-vs-world-back-star-010000844.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 285
+   "chars": 285,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078833.4129994
+   }
   },
   {
    "ts": 1797391890.9499707,
@@ -12837,7 +12955,13 @@
    "url": "https://basketball.realgm.com/wiretap/288849/Joel-Embiid-Cant-Recall-76ers-Ever-Being-This-Bad-After-Loss-To-Magic",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 692
+   "chars": 692,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078834.0458274
+   }
   },
   {
    "ts": 1797392479.881823,
@@ -12853,7 +12977,13 @@
    "url": "https://basketball.realgm.com/wiretap/288857/Pacers-Assistant-Jenny-Boucek-Not-A-Candidate-For-Fever-Head-Coach-Opening",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 769
+   "chars": 769,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078834.8195274
+   }
   },
   {
    "ts": 1797393707.1271505,
@@ -12869,7 +12999,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-goes-off-late-for-spurs-to-deliver-another-tough-loss-to-cavaliers-034931156.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 416
+   "chars": 416,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078835.430227
+   }
   },
   {
    "ts": 1797394875.6088128,
@@ -12885,7 +13021,13 @@
    "url": "https://sports.yahoo.com/nba/articles/cavs-fight-hard-succumb-wemby-035144811.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 331
+   "chars": 331,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078836.1143672
+   }
   },
   {
    "ts": 1797394893.5415964,
@@ -12901,7 +13043,13 @@
    "url": "https://basketball.realgm.com/wiretap/288859/Warriors-Weighing-Anthony-Davis-Path-As-They-Shop-Kristaps-Porzingis",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 798
+   "chars": 798,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078837.0465152
+   }
   },
   {
    "ts": 1797394913.1393156,
@@ -12917,7 +13065,13 @@
    "url": "https://basketball.realgm.com/wiretap/288858/Gayle-Benson-Confirms-Pelicans-Talks-With-Kentucky-Governor",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 720
+   "chars": 720,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078837.6281178
+   }
   },
   {
    "ts": 1797395486.281385,
@@ -12934,7 +13088,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 848,
-   "page": "udesh"
+   "page": "udesh",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1798078838.2571204
+   }
   },
   {
    "ts": 1797397178.6550086,
@@ -12950,7 +13108,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 468
+   "chars": 468,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078838.881884
+   }
   },
   {
    "ts": 1797397294.6579218,
@@ -12967,7 +13131,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 1137,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1798078839.4511766
+   }
   },
   {
    "ts": 1797402691.953726,
@@ -12983,7 +13151,13 @@
    "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-cleveland-final-041011361.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 355
+   "chars": 355,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078840.094055
+   }
   },
   {
    "ts": 1797403274.5573401,
@@ -12999,7 +13173,13 @@
    "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 318
+   "chars": 318,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078840.741488
+   }
   },
   {
    "ts": 1797403898.2099214,
@@ -13015,7 +13195,13 @@
    "url": "https://basketball.realgm.com/wiretap/288854/Damian-Lillard-Under-NBA-Panel-Review-For-Possible-New-Blood-Clot",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 801
+   "chars": 801,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078841.3054113
+   }
   },
   {
    "ts": 1797404505.5150201,
@@ -13031,7 +13217,13 @@
    "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 411
+   "chars": 411,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078841.91862
+   }
   },
   {
    "ts": 1797405622.6476762,
@@ -13047,7 +13239,13 @@
    "url": "https://basketball.realgm.com/wiretap/288860/CJ-McCollum-Making-Progress-From-Calf-Strain-Will-Be-Re-Evaluated-In-10-14-Days",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 335
+   "chars": 335,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078842.5242343
+   }
   },
   {
    "ts": 1797405634.6789956,
@@ -13063,7 +13261,13 @@
    "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-gets-first-win-051128311.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 301
+   "chars": 301,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078843.2404208
+   }
   },
   {
    "ts": 1797409283.8519247,
@@ -13079,7 +13283,13 @@
    "url": "https://ikon.mn/n/3sd2",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 542
+   "chars": 542,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078843.8321905
+   }
   },
   {
    "ts": 1797416479.0184515,
@@ -13095,7 +13305,13 @@
    "url": "https://www.asia-basket.com/Mongolia/news/1047421/MBL-Round-19-Regular-Season-Darkhan-beats-Xac-Broncos-by-two-after-a-very-close-game",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 694
+   "chars": 694,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078844.4860556
+   }
   },
   {
    "ts": 1797420047.5475256,
@@ -13111,7 +13327,13 @@
    "url": "https://sports.yahoo.com/nba/articles/miami-vibes-heat-found-form-110843796.html",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 344
+   "chars": 344,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078845.1237457
+   }
   },
   {
    "ts": 1797423684.2287827,
@@ -13127,7 +13349,13 @@
    "url": "https://basketball.realgm.com/wiretap/288862/FutureSports-Launches-NBA-Team-Index-Futures-With-League-Approval",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 857
+   "chars": 857,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798078845.688681
+   }
   },
   {
    "ts": 1797433728.2108,
@@ -13144,7 +13372,11 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 820,
-   "page": "suns"
+   "page": "suns",
+   "m7d": {
+    "engagement": 0.0,
+    "fetched_at": 1798078846.2996016
+   }
   },
   {
    "ts": 1797506420.0135045,
