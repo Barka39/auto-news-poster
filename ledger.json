@@ -13336,7 +13336,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 926
+   "chars": 926,
+   "m7d": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165133.3170185
+   }
   },
   {
    "ts": 1797525629.467206,
@@ -13368,7 +13374,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 258
+   "chars": 258,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165133.6270638
+   }
   },
   {
    "ts": 1797675805.8673,
@@ -13384,7 +13396,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 859
+   "chars": 859,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165133.9252522
+   }
   },
   {
    "ts": 1797762592.9596763,
@@ -13400,7 +13418,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 324
+   "chars": 324,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165134.2534707
+   }
   },
   {
    "ts": 1797791544.364516,
@@ -13464,7 +13488,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 740
+   "chars": 740,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165134.5565732
+   }
   },
   {
    "ts": 1797861446.0195172,
@@ -13480,7 +13510,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 172
+   "chars": 172,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165134.8775036
+   }
   },
   {
    "ts": 1797861449.6336706,
@@ -13496,7 +13532,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 182
+   "chars": 182,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165135.1899261
+   }
   },
   {
    "ts": 1797941845.7970436,
@@ -13512,7 +13554,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 719
+   "chars": 719,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165135.510409
+   }
   },
   {
    "ts": 1797960174.1852915,
@@ -13560,7 +13608,13 @@
    "url": "",
    "scheduled_for": 0,
    "slot": "",
-   "chars": 258
+   "chars": 258,
+   "m24": {
+    "comments": 0,
+    "shares": 0,
+    "engagement": 0.0,
+    "fetched_at": 1798165135.781885
+   }
   },
   {
    "ts": 1798113599.186016,
