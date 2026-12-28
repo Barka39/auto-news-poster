@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796196091.0797703,
-   "fb_id": "736504959542737_122196443492935957",
-   "ig_id": "",
-   "kind": "news",
-   "card": "news",
-   "video": false,
-   "score": 9.0,
-   "category": "basketball",
-   "source": "RealGM Wiretap",
-   "title": "Luka Doncic Says Hot Start To Season Is 'Very Sustainable'",
-   "url": "https://basketball.realgm.com/wiretap/288377/Luka-Doncic-Says-Hot-Start-To-Season-Is-Very-Sustainable",
-   "scheduled_for": 0,
-   "slot": "",
-   "chars": 824,
-   "m24": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796615163.9467952
-   },
-   "m7d": {
-    "comments": 0,
-    "shares": 0,
-    "engagement": 0.0,
-    "fetched_at": 1796897751.1082702
-   }
-  },
-  {
    "ts": 1796196107.9297488,
    "fb_id": "736504959542737_122196443594935957",
    "ig_id": "",
@@ -13649,6 +13621,22 @@
    "scheduled_for": 0,
    "slot": "",
    "chars": 560
+  },
+  {
+   "ts": 1798443811.0560985,
+   "fb_id": "736504959542737_122200132208935957",
+   "ig_id": "",
+   "kind": "news",
+   "card": "",
+   "video": false,
+   "score": 10.0,
+   "category": "basketball",
+   "source": "Yahoo NBA",
+   "title": "Warriors Steph Curry OUT Monday against Suns with hyperextended right knee",
+   "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-monday-against-050129536.html",
+   "scheduled_for": 0,
+   "slot": "",
+   "chars": 327
   }
  ]
 }
